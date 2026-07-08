@@ -1,0 +1,1 @@
+/home/starry1n/WUTA-FSD/build/autoware_msgs/rosidl_generator_rs/autoware_msgs/rust/src/msg/rmw.rs

@@ -1,0 +1,165 @@
+[0.000000] (-) TimerEvent: {}
+[0.000120] (-) JobUnselected: {'identifier': 'autoware_msgs'}
+[0.000141] (-) JobUnselected: {'identifier': 'boundary_detector'}
+[0.000152] (-) JobUnselected: {'identifier': 'camera_detection'}
+[0.000160] (-) JobUnselected: {'identifier': 'cone_map_builder'}
+[0.000168] (-) JobUnselected: {'identifier': 'controller'}
+[0.000176] (-) JobUnselected: {'identifier': 'detection_fusion'}
+[0.000184] (-) JobUnselected: {'identifier': 'kiss_icp'}
+[0.000191] (-) JobUnselected: {'identifier': 'kiss_icp_wrapper'}
+[0.000198] (-) JobUnselected: {'identifier': 'lidar_detection'}
+[0.000206] (-) JobUnselected: {'identifier': 'mission_manager'}
+[0.000213] (-) JobUnselected: {'identifier': 'ndt_localization'}
+[0.000219] (-) JobUnselected: {'identifier': 'path_generator'}
+[0.000226] (-) JobUnselected: {'identifier': 'robot_localization'}
+[0.000233] (-) JobUnselected: {'identifier': 'wuta_msgs'}
+[0.000240] (-) JobUnselected: {'identifier': 'wuta_tools'}
+[0.000247] (localization_manager) JobQueued: {'identifier': 'localization_manager', 'dependencies': OrderedDict([('kiss_icp', '/home/starry1n/WUTA-FSD/install/kiss_icp'), ('robot_localization', '/home/starry1n/WUTA-FSD/install/robot_localization'), ('wuta_msgs', '/home/starry1n/WUTA-FSD/install/wuta_msgs')])}
+[0.000945] (localization_manager) JobStarted: {'identifier': 'localization_manager'}
+[0.016401] (localization_manager) JobProgress: {'identifier': 'localization_manager', 'progress': 'cmake'}
+[0.016922] (localization_manager) JobProgress: {'identifier': 'localization_manager', 'progress': 'build'}
+[0.017529] (localization_manager) Command: {'cmd': ['/home/starry1n/.local/cmake-3.30.5/bin/cmake', '--build', '/home/starry1n/WUTA-FSD/build/localization_manager', '--', '-j8', '-l8'], 'cwd': '/home/starry1n/WUTA-FSD/build/localization_manager', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'starry1n'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIT_EDITOR', ':'), ('GIO_MODULE_DIR', '/home/starry1n/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/starry1n/WUTA-FSD/install/wuta_msgs/lib:/home/starry1n/WUTA-FSD/install/robot_localization/lib:/home/starry1n/WUTA-FSD/install/kiss_icp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('COPILOT_AGENT', '1'), ('HOME', '/home/starry1n'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.127.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/248/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/starry1n/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/248/usr/share/code/code'), ('MANAGERPID', '2346'), ('SYSTEMD_EXEC_PID', '2539'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '33935'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'starry1n'), ('JOURNAL_STREAM', '8:30748'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'starry1n'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('PATH', '/home/starry1n/.local/cmake-3.30.5/bin:/opt/ros/humble/bin:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/starry1n-virtual-machine:@/tmp/.ICE-unix/2500,unix/starry1n-virtual-machine:/tmp/.ICE-unix/2500'), ('GTK_EXE_PREFIX', '/snap/code/248/usr'), ('INVOCATION_ID', '3f060483e22545889e39750c3d6894e0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/248/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/starry1n/snap/code/248/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.Z530R3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3eb47c7222.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/starry1n/snap/code/248/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/starry1n/WUTA-FSD/install/wuta_msgs:/home/starry1n/WUTA-FSD/install/robot_localization:/home/starry1n/WUTA-FSD/install/kiss_icp:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/starry1n/WUTA-FSD/build/localization_manager'), ('GIT_MERGE_AUTOEDIT', 'no'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'c0f392c2b7a52ce0c66991ce69f2be80'), ('XDG_DATA_DIRS', '/home/starry1n/snap/code/248/.local/share:/home/starry1n/snap/code/248:/snap/code/248/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages:/home/starry1n/WUTA-FSD/install/robot_localization/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/starry1n/WUTA-FSD/install/wuta_msgs:/home/starry1n/WUTA-FSD/install/robot_localization:/home/starry1n/WUTA-FSD/install/kiss_icp:/home/starry1n/.local/ros-overlay/opt/ros/humble:/home/starry1n/.local/geographiclib/usr:/opt/ros/humble')]), 'shell': False}
+[0.047879] (localization_manager) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/localization_manager_node.dir/src/localization_manager.cpp.o\x1b[0m\n'}
+[0.099823] (-) TimerEvent: {}
+[0.200144] (-) TimerEvent: {}
+[0.300450] (-) TimerEvent: {}
+[0.400794] (-) TimerEvent: {}
+[0.501144] (-) TimerEvent: {}
+[0.601433] (-) TimerEvent: {}
+[0.701858] (-) TimerEvent: {}
+[0.802331] (-) TimerEvent: {}
+[0.902697] (-) TimerEvent: {}
+[1.002999] (-) TimerEvent: {}
+[1.103347] (-) TimerEvent: {}
+[1.203660] (-) TimerEvent: {}
+[1.304021] (-) TimerEvent: {}
+[1.404373] (-) TimerEvent: {}
+[1.504941] (-) TimerEvent: {}
+[1.605326] (-) TimerEvent: {}
+[1.705882] (-) TimerEvent: {}
+[1.806256] (-) TimerEvent: {}
+[1.906686] (-) TimerEvent: {}
+[2.007092] (-) TimerEvent: {}
+[2.107426] (-) TimerEvent: {}
+[2.207746] (-) TimerEvent: {}
+[2.308057] (-) TimerEvent: {}
+[2.408575] (-) TimerEvent: {}
+[2.508968] (-) TimerEvent: {}
+[2.609410] (-) TimerEvent: {}
+[2.709924] (-) TimerEvent: {}
+[2.810245] (-) TimerEvent: {}
+[2.910583] (-) TimerEvent: {}
+[3.010934] (-) TimerEvent: {}
+[3.111384] (-) TimerEvent: {}
+[3.211761] (-) TimerEvent: {}
+[3.312115] (-) TimerEvent: {}
+[3.412437] (-) TimerEvent: {}
+[3.512916] (-) TimerEvent: {}
+[3.613259] (-) TimerEvent: {}
+[3.713614] (-) TimerEvent: {}
+[3.813968] (-) TimerEvent: {}
+[3.914298] (-) TimerEvent: {}
+[4.014619] (-) TimerEvent: {}
+[4.114969] (-) TimerEvent: {}
+[4.215340] (-) TimerEvent: {}
+[4.315763] (-) TimerEvent: {}
+[4.416280] (-) TimerEvent: {}
+[4.516596] (-) TimerEvent: {}
+[4.616935] (-) TimerEvent: {}
+[4.717288] (-) TimerEvent: {}
+[4.817613] (-) TimerEvent: {}
+[4.917960] (-) TimerEvent: {}
+[5.018315] (-) TimerEvent: {}
+[5.118684] (-) TimerEvent: {}
+[5.219160] (-) TimerEvent: {}
+[5.319697] (-) TimerEvent: {}
+[5.420012] (-) TimerEvent: {}
+[5.520382] (-) TimerEvent: {}
+[5.620777] (-) TimerEvent: {}
+[5.721293] (-) TimerEvent: {}
+[5.821733] (-) TimerEvent: {}
+[5.922126] (-) TimerEvent: {}
+[6.022493] (-) TimerEvent: {}
+[6.122906] (-) TimerEvent: {}
+[6.223386] (-) TimerEvent: {}
+[6.323813] (-) TimerEvent: {}
+[6.424409] (-) TimerEvent: {}
+[6.524908] (-) TimerEvent: {}
+[6.625471] (-) TimerEvent: {}
+[6.725844] (-) TimerEvent: {}
+[6.826335] (-) TimerEvent: {}
+[6.926835] (-) TimerEvent: {}
+[7.027313] (-) TimerEvent: {}
+[7.127838] (-) TimerEvent: {}
+[7.228179] (-) TimerEvent: {}
+[7.328509] (-) TimerEvent: {}
+[7.428814] (-) TimerEvent: {}
+[7.529119] (-) TimerEvent: {}
+[7.629421] (-) TimerEvent: {}
+[7.729784] (-) TimerEvent: {}
+[7.830193] (-) TimerEvent: {}
+[7.930552] (-) TimerEvent: {}
+[8.030955] (-) TimerEvent: {}
+[8.131323] (-) TimerEvent: {}
+[8.231659] (-) TimerEvent: {}
+[8.332140] (-) TimerEvent: {}
+[8.432597] (-) TimerEvent: {}
+[8.532994] (-) TimerEvent: {}
+[8.633747] (-) TimerEvent: {}
+[8.734217] (-) TimerEvent: {}
+[8.834580] (-) TimerEvent: {}
+[8.934906] (-) TimerEvent: {}
+[9.035322] (-) TimerEvent: {}
+[9.135695] (-) TimerEvent: {}
+[9.235997] (-) TimerEvent: {}
+[9.336406] (-) TimerEvent: {}
+[9.436737] (-) TimerEvent: {}
+[9.537067] (-) TimerEvent: {}
+[9.637448] (-) TimerEvent: {}
+[9.737744] (-) TimerEvent: {}
+[9.838078] (-) TimerEvent: {}
+[9.938396] (-) TimerEvent: {}
+[10.072555] (-) TimerEvent: {}
+[10.173088] (-) TimerEvent: {}
+[10.273602] (-) TimerEvent: {}
+[10.373986] (-) TimerEvent: {}
+[10.474404] (-) TimerEvent: {}
+[10.574735] (-) TimerEvent: {}
+[10.675151] (-) TimerEvent: {}
+[10.775609] (-) TimerEvent: {}
+[10.876171] (-) TimerEvent: {}
+[10.972755] (localization_manager) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable localization_manager_node\x1b[0m\n'}
+[10.976296] (-) TimerEvent: {}
+[11.076694] (-) TimerEvent: {}
+[11.177143] (-) TimerEvent: {}
+[11.277585] (-) TimerEvent: {}
+[11.377988] (-) TimerEvent: {}
+[11.478447] (-) TimerEvent: {}
+[11.558874] (localization_manager) StdoutLine: {'line': b'[100%] Built target localization_manager_node\n'}
+[11.564206] (localization_manager) CommandEnded: {'returncode': 0}
+[11.565227] (localization_manager) JobProgress: {'identifier': 'localization_manager', 'progress': 'install'}
+[11.568910] (localization_manager) Command: {'cmd': ['/home/starry1n/.local/cmake-3.30.5/bin/cmake', '--install', '/home/starry1n/WUTA-FSD/build/localization_manager'], 'cwd': '/home/starry1n/WUTA-FSD/build/localization_manager', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'starry1n'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIT_EDITOR', ':'), ('GIO_MODULE_DIR', '/home/starry1n/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/starry1n/WUTA-FSD/install/wuta_msgs/lib:/home/starry1n/WUTA-FSD/install/robot_localization/lib:/home/starry1n/WUTA-FSD/install/kiss_icp/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('COPILOT_AGENT', '1'), ('HOME', '/home/starry1n'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.127.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/248/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/starry1n/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/248/usr/share/code/code'), ('MANAGERPID', '2346'), ('SYSTEMD_EXEC_PID', '2539'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '33935'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'starry1n'), ('JOURNAL_STREAM', '8:30748'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'starry1n'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('PATH', '/home/starry1n/.local/cmake-3.30.5/bin:/opt/ros/humble/bin:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/starry1n-virtual-machine:@/tmp/.ICE-unix/2500,unix/starry1n-virtual-machine:/tmp/.ICE-unix/2500'), ('GTK_EXE_PREFIX', '/snap/code/248/usr'), ('INVOCATION_ID', '3f060483e22545889e39750c3d6894e0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/248/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/starry1n/snap/code/248/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.Z530R3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3eb47c7222.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/starry1n/snap/code/248/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/starry1n/WUTA-FSD/install/wuta_msgs:/home/starry1n/WUTA-FSD/install/robot_localization:/home/starry1n/WUTA-FSD/install/kiss_icp:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/starry1n/WUTA-FSD/build/localization_manager'), ('GIT_MERGE_AUTOEDIT', 'no'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'c0f392c2b7a52ce0c66991ce69f2be80'), ('XDG_DATA_DIRS', '/home/starry1n/snap/code/248/.local/share:/home/starry1n/snap/code/248:/snap/code/248/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages:/home/starry1n/WUTA-FSD/install/robot_localization/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/starry1n/WUTA-FSD/install/wuta_msgs:/home/starry1n/WUTA-FSD/install/robot_localization:/home/starry1n/WUTA-FSD/install/kiss_icp:/home/starry1n/.local/ros-overlay/opt/ros/humble:/home/starry1n/.local/geographiclib/usr:/opt/ros/humble')]), 'shell': False}
+[11.570747] (localization_manager) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[11.571042] (localization_manager) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[11.571245] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/lib/localization_manager/localization_manager_node\n'}
+[11.574506] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/localization_manager/ekf.yaml\n'}
+[11.577360] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/localization_manager/localization.launch.py\n'}
+[11.578551] (-) TimerEvent: {}
+[11.580068] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/ament_index/resource_index/package_run_dependencies/localization_manager\n'}
+[11.582699] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/ament_index/resource_index/parent_prefix_path/localization_manager\n'}
+[11.585249] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/localization_manager/environment/ament_prefix_path.sh\n'}
+[11.588042] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/localization_manager/environment/ament_prefix_path.dsv\n'}
+[11.590691] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/localization_manager/environment/path.sh\n'}
+[11.593886] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/localization_manager/environment/path.dsv\n'}
+[11.596642] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/localization_manager/local_setup.bash\n'}
+[11.599584] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/localization_manager/local_setup.sh\n'}
+[11.602775] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/localization_manager/local_setup.zsh\n'}
+[11.606006] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/localization_manager/local_setup.dsv\n'}
+[11.610162] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/localization_manager/package.dsv\n'}
+[11.614114] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/ament_index/resource_index/packages/localization_manager\n'}
+[11.616975] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/localization_manager/cmake/localization_managerConfig.cmake\n'}
+[11.620437] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/localization_manager/cmake/localization_managerConfig-version.cmake\n'}
+[11.623085] (localization_manager) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/localization_manager/share/localization_manager/package.xml\n'}
+[11.628231] (localization_manager) CommandEnded: {'returncode': 0}
+[11.642017] (localization_manager) JobEnded: {'identifier': 'localization_manager', 'rc': 0}
+[11.643192] (-) EventReactorShutdown: {}

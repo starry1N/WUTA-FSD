@@ -1,0 +1,1 @@
+/home/starry1n/WUTA-FSD/build/camera_detection/ament_cmake_environment_hooks/local_setup.zsh

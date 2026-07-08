@@ -1,0 +1,1 @@
+/home/starry1n/WUTA-FSD/build/kiss_icp_wrapper/ament_cmake_environment_hooks/local_setup.sh

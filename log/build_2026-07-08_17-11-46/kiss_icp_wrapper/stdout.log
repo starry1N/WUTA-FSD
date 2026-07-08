@@ -1,0 +1,18 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/starry1n/WUTA-FSD/install/kiss_icp_wrapper/share/kiss_icp_wrapper/config/kiss_icp_hesai128.yaml
+-- Symlinking: /home/starry1n/WUTA-FSD/install/kiss_icp_wrapper/share/ament_index/resource_index/package_run_dependencies/kiss_icp_wrapper
+-- Symlinking: /home/starry1n/WUTA-FSD/install/kiss_icp_wrapper/share/ament_index/resource_index/parent_prefix_path/kiss_icp_wrapper
+-- Symlinking: /home/starry1n/WUTA-FSD/install/kiss_icp_wrapper/share/kiss_icp_wrapper/environment/ament_prefix_path.sh
+-- Symlinking: /home/starry1n/WUTA-FSD/install/kiss_icp_wrapper/share/kiss_icp_wrapper/environment/ament_prefix_path.dsv
+-- Symlinking: /home/starry1n/WUTA-FSD/install/kiss_icp_wrapper/share/kiss_icp_wrapper/environment/path.sh
+-- Symlinking: /home/starry1n/WUTA-FSD/install/kiss_icp_wrapper/share/kiss_icp_wrapper/environment/path.dsv
+-- Symlinking: /home/starry1n/WUTA-FSD/install/kiss_icp_wrapper/share/kiss_icp_wrapper/local_setup.bash
+-- Symlinking: /home/starry1n/WUTA-FSD/install/kiss_icp_wrapper/share/kiss_icp_wrapper/local_setup.sh
+-- Symlinking: /home/starry1n/WUTA-FSD/install/kiss_icp_wrapper/share/kiss_icp_wrapper/local_setup.zsh
+-- Symlinking: /home/starry1n/WUTA-FSD/install/kiss_icp_wrapper/share/kiss_icp_wrapper/local_setup.dsv
+-- Symlinking: /home/starry1n/WUTA-FSD/install/kiss_icp_wrapper/share/kiss_icp_wrapper/package.dsv
+-- Symlinking: /home/starry1n/WUTA-FSD/install/kiss_icp_wrapper/share/ament_index/resource_index/packages/kiss_icp_wrapper
+-- Symlinking: /home/starry1n/WUTA-FSD/install/kiss_icp_wrapper/share/kiss_icp_wrapper/cmake/kiss_icp_wrapperConfig.cmake
+-- Symlinking: /home/starry1n/WUTA-FSD/install/kiss_icp_wrapper/share/kiss_icp_wrapper/cmake/kiss_icp_wrapperConfig-version.cmake
+-- Symlinking: /home/starry1n/WUTA-FSD/install/kiss_icp_wrapper/share/kiss_icp_wrapper/package.xml

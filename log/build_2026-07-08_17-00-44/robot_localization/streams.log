@@ -1,0 +1,54 @@
+[0.023s] Invoking command in '/home/starry1n/WUTA-FSD/build/robot_localization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/starry1n/.local/cmake-3.30.5/bin/cmake /home/starry1n/WUTA-FSD/ros2_ws/src/localization/robot_localization -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/starry1n/WUTA-FSD/install/robot_localization
+[0.034s] -- robot_localization: You did not request a specific build type: selecting 'RelWithDebInfo'.
+[0.034s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.559s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.581s] -- Found angles: 1.15.0 (/opt/ros/humble/share/angles/cmake)
+[0.582s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.609s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.611s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.616s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.624s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.635s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.666s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.667s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.807s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.872s] -- Found diagnostic_msgs: 4.9.1 (/opt/ros/humble/share/diagnostic_msgs/cmake)
+[0.888s] -- Found diagnostic_updater: 4.0.7 (/home/starry1n/.local/ros-overlay/opt/ros/humble/share/diagnostic_updater/cmake)
+[0.905s] -- Found geographic_msgs: 1.0.6 (/home/starry1n/.local/ros-overlay/opt/ros/humble/share/geographic_msgs/cmake)
+[1.036s] -- Found message_filters: 4.3.18 (/opt/ros/humble/share/message_filters/cmake)
+[1.041s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.092s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.125s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.166s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[1.188s] -- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)
+[1.197s] -- Found tf2_eigen: 0.25.20 (/opt/ros/humble/share/tf2_eigen/cmake)
+[1.459s] -- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[1.473s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.473s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.487s] [33mCMake Warning (dev) at CMakeLists.txt:34 (find_package):
+[1.487s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[1.487s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[1.487s]   set the policy and suppress this warning.
+[1.487s] 
+[1.487s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.487s] [0m
+[1.498s] -- Found yaml_cpp_vendor: 8.0.2 (/opt/ros/humble/share/yaml_cpp_vendor/cmake)
+[1.522s] -- Configuring incomplete, errors occurred!
+[1.522s] [31mCMake Error at CMakeLists.txt:39 (find_package):
+[1.522s]   By not providing "FindGeographicLib.cmake" in CMAKE_MODULE_PATH this
+[1.522s]   project has asked CMake to find a package configuration file provided by
+[1.522s]   "GeographicLib", but CMake did not find one.
+[1.522s] 
+[1.522s]   Could not find a package configuration file provided by "GeographicLib"
+[1.522s]   with any of the following names:
+[1.522s] 
+[1.522s]     GeographicLibConfig.cmake
+[1.522s]     geographiclib-config.cmake
+[1.522s] 
+[1.522s]   Add the installation prefix of "GeographicLib" to CMAKE_PREFIX_PATH or set
+[1.522s]   "GeographicLib_DIR" to a directory containing one of the above files.  If
+[1.522s]   "GeographicLib" provides a separate development package or SDK, be sure it
+[1.522s]   has been installed.
+[1.522s] 
+[1.522s] [0m
+[1.552s] Invoked command in '/home/starry1n/WUTA-FSD/build/robot_localization' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/starry1n/.local/cmake-3.30.5/bin/cmake /home/starry1n/WUTA-FSD/ros2_ws/src/localization/robot_localization -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/starry1n/WUTA-FSD/install/robot_localization

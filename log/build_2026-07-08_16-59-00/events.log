@@ -1,0 +1,647 @@
+[0.000000] (-) TimerEvent: {}
+[0.001483] (autoware_msgs) JobQueued: {'identifier': 'autoware_msgs', 'dependencies': OrderedDict()}
+[0.001537] (kiss_icp) JobQueued: {'identifier': 'kiss_icp', 'dependencies': OrderedDict()}
+[0.001565] (robot_localization) JobQueued: {'identifier': 'robot_localization', 'dependencies': OrderedDict()}
+[0.001676] (wuta_msgs) JobQueued: {'identifier': 'wuta_msgs', 'dependencies': OrderedDict()}
+[0.001700] (boundary_detector) JobQueued: {'identifier': 'boundary_detector', 'dependencies': OrderedDict([('wuta_msgs', '/home/starry1n/WUTA-FSD/install/wuta_msgs')])}
+[0.001713] (camera_detection) JobQueued: {'identifier': 'camera_detection', 'dependencies': OrderedDict([('wuta_msgs', '/home/starry1n/WUTA-FSD/install/wuta_msgs')])}
+[0.001722] (cone_map_builder) JobQueued: {'identifier': 'cone_map_builder', 'dependencies': OrderedDict([('wuta_msgs', '/home/starry1n/WUTA-FSD/install/wuta_msgs')])}
+[0.001729] (controller) JobQueued: {'identifier': 'controller', 'dependencies': OrderedDict([('autoware_msgs', '/home/starry1n/WUTA-FSD/install/autoware_msgs'), ('wuta_msgs', '/home/starry1n/WUTA-FSD/install/wuta_msgs')])}
+[0.001737] (detection_fusion) JobQueued: {'identifier': 'detection_fusion', 'dependencies': OrderedDict([('wuta_msgs', '/home/starry1n/WUTA-FSD/install/wuta_msgs')])}
+[0.001745] (kiss_icp_wrapper) JobQueued: {'identifier': 'kiss_icp_wrapper', 'dependencies': OrderedDict([('wuta_msgs', '/home/starry1n/WUTA-FSD/install/wuta_msgs')])}
+[0.001754] (lidar_detection) JobQueued: {'identifier': 'lidar_detection', 'dependencies': OrderedDict([('wuta_msgs', '/home/starry1n/WUTA-FSD/install/wuta_msgs')])}
+[0.001761] (localization_manager) JobQueued: {'identifier': 'localization_manager', 'dependencies': OrderedDict([('kiss_icp', '/home/starry1n/WUTA-FSD/install/kiss_icp'), ('robot_localization', '/home/starry1n/WUTA-FSD/install/robot_localization'), ('wuta_msgs', '/home/starry1n/WUTA-FSD/install/wuta_msgs')])}
+[0.001770] (mission_manager) JobQueued: {'identifier': 'mission_manager', 'dependencies': OrderedDict([('wuta_msgs', '/home/starry1n/WUTA-FSD/install/wuta_msgs')])}
+[0.001777] (ndt_localization) JobQueued: {'identifier': 'ndt_localization', 'dependencies': OrderedDict([('wuta_msgs', '/home/starry1n/WUTA-FSD/install/wuta_msgs')])}
+[0.001785] (path_generator) JobQueued: {'identifier': 'path_generator', 'dependencies': OrderedDict([('wuta_msgs', '/home/starry1n/WUTA-FSD/install/wuta_msgs')])}
+[0.001792] (wuta_tools) JobQueued: {'identifier': 'wuta_tools', 'dependencies': OrderedDict([('wuta_msgs', '/home/starry1n/WUTA-FSD/install/wuta_msgs')])}
+[0.001802] (wuta_msgs) JobStarted: {'identifier': 'wuta_msgs'}
+[0.006635] (autoware_msgs) JobStarted: {'identifier': 'autoware_msgs'}
+[0.009991] (kiss_icp) JobStarted: {'identifier': 'kiss_icp'}
+[0.012584] (robot_localization) JobStarted: {'identifier': 'robot_localization'}
+[0.018382] (wuta_msgs) JobProgress: {'identifier': 'wuta_msgs', 'progress': 'cmake'}
+[0.019442] (wuta_msgs) JobProgress: {'identifier': 'wuta_msgs', 'progress': 'build'}
+[0.019590] (wuta_msgs) Command: {'cmd': ['/home/starry1n/.local/cmake-3.30.5/bin/cmake', '--build', '/home/starry1n/WUTA-FSD/build/wuta_msgs', '--', '-j8', '-l8'], 'cwd': '/home/starry1n/WUTA-FSD/build/wuta_msgs', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'starry1n'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIT_EDITOR', ':'), ('GIO_MODULE_DIR', '/home/starry1n/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('COPILOT_AGENT', '1'), ('HOME', '/home/starry1n'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.127.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/248/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/starry1n/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/248/usr/share/code/code'), ('MANAGERPID', '2346'), ('SYSTEMD_EXEC_PID', '2539'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '33935'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'starry1n'), ('JOURNAL_STREAM', '8:30748'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'starry1n'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('PATH', '/home/starry1n/.local/cmake-3.30.5/bin:/opt/ros/humble/bin:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/starry1n-virtual-machine:@/tmp/.ICE-unix/2500,unix/starry1n-virtual-machine:/tmp/.ICE-unix/2500'), ('GTK_EXE_PREFIX', '/snap/code/248/usr'), ('INVOCATION_ID', '3f060483e22545889e39750c3d6894e0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/248/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/starry1n/snap/code/248/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.Z530R3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3eb47c7222.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/starry1n/snap/code/248/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/starry1n/.local/ros-overlay/opt/ros/humble:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/starry1n/WUTA-FSD/build/wuta_msgs'), ('GIT_MERGE_AUTOEDIT', 'no'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'c0f392c2b7a52ce0c66991ce69f2be80'), ('XDG_DATA_DIRS', '/home/starry1n/snap/code/248/.local/share:/home/starry1n/snap/code/248:/snap/code/248/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/starry1n/.local/ros-overlay/opt/ros/humble::/opt/ros/humble')]), 'shell': False}
+[0.031522] (autoware_msgs) JobProgress: {'identifier': 'autoware_msgs', 'progress': 'cmake'}
+[0.034069] (autoware_msgs) JobProgress: {'identifier': 'autoware_msgs', 'progress': 'build'}
+[0.034125] (autoware_msgs) Command: {'cmd': ['/home/starry1n/.local/cmake-3.30.5/bin/cmake', '--build', '/home/starry1n/WUTA-FSD/build/autoware_msgs', '--', '-j8', '-l8'], 'cwd': '/home/starry1n/WUTA-FSD/build/autoware_msgs', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'starry1n'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIT_EDITOR', ':'), ('GIO_MODULE_DIR', '/home/starry1n/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('COPILOT_AGENT', '1'), ('HOME', '/home/starry1n'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.127.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/248/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/starry1n/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/248/usr/share/code/code'), ('MANAGERPID', '2346'), ('SYSTEMD_EXEC_PID', '2539'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '33935'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'starry1n'), ('JOURNAL_STREAM', '8:30748'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'starry1n'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('PATH', '/home/starry1n/.local/cmake-3.30.5/bin:/opt/ros/humble/bin:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/starry1n-virtual-machine:@/tmp/.ICE-unix/2500,unix/starry1n-virtual-machine:/tmp/.ICE-unix/2500'), ('GTK_EXE_PREFIX', '/snap/code/248/usr'), ('INVOCATION_ID', '3f060483e22545889e39750c3d6894e0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/248/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/starry1n/snap/code/248/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.Z530R3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3eb47c7222.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/starry1n/snap/code/248/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/starry1n/.local/ros-overlay/opt/ros/humble:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/starry1n/WUTA-FSD/build/autoware_msgs'), ('GIT_MERGE_AUTOEDIT', 'no'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'c0f392c2b7a52ce0c66991ce69f2be80'), ('XDG_DATA_DIRS', '/home/starry1n/snap/code/248/.local/share:/home/starry1n/snap/code/248:/snap/code/248/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/starry1n/.local/ros-overlay/opt/ros/humble::/opt/ros/humble')]), 'shell': False}
+[0.037558] (kiss_icp) JobProgress: {'identifier': 'kiss_icp', 'progress': 'cmake'}
+[0.037623] (kiss_icp) Command: {'cmd': ['/home/starry1n/.local/cmake-3.30.5/bin/cmake', '/home/starry1n/WUTA-FSD/ros2_ws/src/localization/kiss-icp/ros', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/starry1n/WUTA-FSD/install/kiss_icp'], 'cwd': '/home/starry1n/WUTA-FSD/build/kiss_icp', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'starry1n'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIT_EDITOR', ':'), ('GIO_MODULE_DIR', '/home/starry1n/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('COPILOT_AGENT', '1'), ('HOME', '/home/starry1n'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.127.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/248/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/starry1n/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/248/usr/share/code/code'), ('MANAGERPID', '2346'), ('SYSTEMD_EXEC_PID', '2539'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '33935'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'starry1n'), ('JOURNAL_STREAM', '8:30748'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'starry1n'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('PATH', '/home/starry1n/.local/cmake-3.30.5/bin:/opt/ros/humble/bin:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/starry1n-virtual-machine:@/tmp/.ICE-unix/2500,unix/starry1n-virtual-machine:/tmp/.ICE-unix/2500'), ('GTK_EXE_PREFIX', '/snap/code/248/usr'), ('INVOCATION_ID', '3f060483e22545889e39750c3d6894e0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/248/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/starry1n/snap/code/248/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.Z530R3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3eb47c7222.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/starry1n/snap/code/248/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/starry1n/.local/ros-overlay/opt/ros/humble:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/starry1n/WUTA-FSD/build/kiss_icp'), ('GIT_MERGE_AUTOEDIT', 'no'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'c0f392c2b7a52ce0c66991ce69f2be80'), ('XDG_DATA_DIRS', '/home/starry1n/snap/code/248/.local/share:/home/starry1n/snap/code/248:/snap/code/248/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/starry1n/.local/ros-overlay/opt/ros/humble::/opt/ros/humble')]), 'shell': False}
+[0.045237] (robot_localization) JobProgress: {'identifier': 'robot_localization', 'progress': 'cmake'}
+[0.045336] (robot_localization) Command: {'cmd': ['/home/starry1n/.local/cmake-3.30.5/bin/cmake', '/home/starry1n/WUTA-FSD/ros2_ws/src/localization/robot_localization', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/starry1n/WUTA-FSD/install/robot_localization'], 'cwd': '/home/starry1n/WUTA-FSD/build/robot_localization', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'starry1n'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIT_EDITOR', ':'), ('GIO_MODULE_DIR', '/home/starry1n/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('COPILOT_AGENT', '1'), ('HOME', '/home/starry1n'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.127.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/248/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/starry1n/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/248/usr/share/code/code'), ('MANAGERPID', '2346'), ('SYSTEMD_EXEC_PID', '2539'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '33935'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'starry1n'), ('JOURNAL_STREAM', '8:30748'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'starry1n'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('PATH', '/home/starry1n/.local/cmake-3.30.5/bin:/opt/ros/humble/bin:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/starry1n-virtual-machine:@/tmp/.ICE-unix/2500,unix/starry1n-virtual-machine:/tmp/.ICE-unix/2500'), ('GTK_EXE_PREFIX', '/snap/code/248/usr'), ('INVOCATION_ID', '3f060483e22545889e39750c3d6894e0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/248/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/starry1n/snap/code/248/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.Z530R3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3eb47c7222.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/starry1n/snap/code/248/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/starry1n/.local/ros-overlay/opt/ros/humble:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/starry1n/WUTA-FSD/build/robot_localization'), ('GIT_MERGE_AUTOEDIT', 'no'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'c0f392c2b7a52ce0c66991ce69f2be80'), ('XDG_DATA_DIRS', '/home/starry1n/snap/code/248/.local/share:/home/starry1n/snap/code/248:/snap/code/248/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/starry1n/.local/ros-overlay/opt/ros/humble::/opt/ros/humble')]), 'shell': False}
+[0.077356] (wuta_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wuta_msgs__rosidl_generator_c\x1b[0m\n'}
+[0.086258] (autoware_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target autoware_msgs__rosidl_generator_c\x1b[0m\n'}
+[0.092746] (wuta_msgs) StdoutLine: {'line': b'[  3%] Built target wuta_msgs__cpp\n'}
+[0.095478] (wuta_msgs) StdoutLine: {'line': b'[  3%] Built target wuta_msgs__rs\n'}
+[0.095671] (autoware_msgs) StdoutLine: {'line': b'[  2%] Built target autoware_msgs__rs\n'}
+[0.100052] (-) TimerEvent: {}
+[0.103996] (robot_localization) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.114332] (wuta_msgs) StdoutLine: {'line': b'[ 14%] Built target wuta_msgs__rosidl_generator_c\n'}
+[0.119505] (wuta_msgs) StdoutLine: {'line': b'[ 14%] Built target ament_cmake_python_symlink_wuta_msgs\n'}
+[0.120228] (kiss_icp) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.122482] (wuta_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wuta_msgs__rosidl_typesupport_cpp\x1b[0m\n'}
+[0.123844] (wuta_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wuta_msgs__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[0.126897] (wuta_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wuta_msgs__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[0.127046] (autoware_msgs) StdoutLine: {'line': b'[  4%] Built target autoware_msgs__cpp\n'}
+[0.127098] (autoware_msgs) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_symlink_autoware_msgs\n'}
+[0.127132] (autoware_msgs) StdoutLine: {'line': b'[ 14%] Built target autoware_msgs__rosidl_generator_c\n'}
+[0.135725] (wuta_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wuta_msgs__rosidl_typesupport_c\x1b[0m\n'}
+[0.146654] (autoware_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target autoware_msgs__rosidl_typesupport_cpp\x1b[0m\n'}
+[0.147916] (kiss_icp) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.149335] (wuta_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wuta_msgs__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[0.149444] (wuta_msgs) StdoutLine: {'line': b'[ 25%] Built target wuta_msgs__rosidl_typesupport_cpp\n'}
+[0.149889] (wuta_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wuta_msgs__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[0.157404] (autoware_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target autoware_msgs__rosidl_typesupport_fastrtps_cpp\x1b[0m\n'}
+[0.159042] (autoware_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target autoware_msgs__rosidl_typesupport_introspection_cpp\x1b[0m\n'}
+[0.172579] (wuta_msgs) StdoutLine: {'line': b'[ 35%] Built target wuta_msgs__rosidl_typesupport_c\n'}
+[0.178018] (wuta_msgs) StdoutLine: {'line': b'[ 46%] Built target wuta_msgs__rosidl_typesupport_introspection_cpp\n'}
+[0.180594] (autoware_msgs) StdoutLine: {'line': b'[ 25%] Built target autoware_msgs__rosidl_typesupport_introspection_cpp\n'}
+[0.184707] (autoware_msgs) StdoutLine: {'line': b'[ 35%] Built target autoware_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[0.184933] (wuta_msgs) StdoutLine: {'line': b'[ 57%] Built target wuta_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[0.188591] (wuta_msgs) StdoutLine: {'line': b'[ 67%] Built target wuta_msgs__rosidl_typesupport_introspection_c\n'}
+[0.191682] (autoware_msgs) StdoutLine: {'line': b'[ 45%] Built target autoware_msgs__rosidl_typesupport_cpp\n'}
+[0.192324] (robot_localization) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.195249] (autoware_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target autoware_msgs__rosidl_typesupport_fastrtps_c\x1b[0m\n'}
+[0.195482] (wuta_msgs) StdoutLine: {'line': b'[ 78%] Built target wuta_msgs__rosidl_typesupport_fastrtps_c\n'}
+[0.198412] (autoware_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target autoware_msgs__rosidl_typesupport_introspection_c\x1b[0m\n'}
+[0.200299] (-) TimerEvent: {}
+[0.205206] (autoware_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target autoware_msgs__rosidl_typesupport_c\x1b[0m\n'}
+[0.206834] (robot_localization) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.220459] (wuta_msgs) StdoutLine: {'line': b'[ 78%] Built target wuta_msgs\n'}
+[0.228220] (autoware_msgs) StdoutLine: {'line': b'[ 56%] Built target autoware_msgs__rosidl_typesupport_fastrtps_c\n'}
+[0.236598] (autoware_msgs) StdoutLine: {'line': b'[ 66%] Built target autoware_msgs__rosidl_typesupport_introspection_c\n'}
+[0.241256] (autoware_msgs) StdoutLine: {'line': b'[ 77%] Built target autoware_msgs__rosidl_typesupport_c\n'}
+[0.254932] (wuta_msgs) StdoutLine: {'line': b'[ 80%] Built target wuta_msgs__py\n'}
+[0.264153] (kiss_icp) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.269074] (autoware_msgs) StdoutLine: {'line': b'[ 77%] Built target autoware_msgs\n'}
+[0.275200] (wuta_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wuta_msgs__rosidl_generator_py\x1b[0m\n'}
+[0.282703] (kiss_icp) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.283151] (kiss_icp) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.284053] (kiss_icp) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.288111] (robot_localization) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.295934] (wuta_msgs) StdoutLine: {'line': b'[ 89%] Built target wuta_msgs__rosidl_generator_py\n'}
+[0.298111] (autoware_msgs) StdoutLine: {'line': b'[ 79%] Built target autoware_msgs__py\n'}
+[0.300421] (-) TimerEvent: {}
+[0.307730] (robot_localization) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.308009] (robot_localization) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.308063] (robot_localization) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.309167] (wuta_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wuta_msgs__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[0.310277] (autoware_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target autoware_msgs__rosidl_generator_py\x1b[0m\n'}
+[0.315860] (robot_localization) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.327265] (wuta_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wuta_msgs__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[0.327493] (autoware_msgs) StdoutLine: {'line': b'[ 87%] Built target autoware_msgs__rosidl_generator_py\n'}
+[0.331002] (wuta_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target wuta_msgs__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[0.339090] (wuta_msgs) StdoutLine: {'line': b'[ 92%] Built target wuta_msgs__rosidl_typesupport_c__pyext\n'}
+[0.342804] (autoware_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target autoware_msgs__rosidl_typesupport_c__pyext\x1b[0m\n'}
+[0.351906] (autoware_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target autoware_msgs__rosidl_typesupport_fastrtps_c__pyext\x1b[0m\n'}
+[0.354365] (wuta_msgs) StdoutLine: {'line': b'[ 96%] Built target wuta_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.361473] (autoware_msgs) StdoutLine: {'line': b'[ 91%] Built target autoware_msgs__rosidl_typesupport_c__pyext\n'}
+[0.361788] (wuta_msgs) StdoutLine: {'line': b'[100%] Built target wuta_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[0.363802] (autoware_msgs) StdoutLine: {'line': b'\x1b[35m\x1b[1mConsolidate compiler generated dependencies of target autoware_msgs__rosidl_typesupport_introspection_c__pyext\x1b[0m\n'}
+[0.365268] (wuta_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[0.365787] (wuta_msgs) StdoutLine: {'line': b'writing wuta_msgs.egg-info/PKG-INFO\n'}
+[0.366029] (wuta_msgs) StdoutLine: {'line': b'writing dependency_links to wuta_msgs.egg-info/dependency_links.txt\n'}
+[0.366334] (wuta_msgs) StdoutLine: {'line': b'writing top-level names to wuta_msgs.egg-info/top_level.txt\n'}
+[0.369287] (wuta_msgs) StdoutLine: {'line': b"reading manifest file 'wuta_msgs.egg-info/SOURCES.txt'\n"}
+[0.369493] (wuta_msgs) StdoutLine: {'line': b"writing manifest file 'wuta_msgs.egg-info/SOURCES.txt'\n"}
+[0.371847] (autoware_msgs) StdoutLine: {'line': b'[ 95%] Built target autoware_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[0.383881] (autoware_msgs) StdoutLine: {'line': b'[100%] Built target autoware_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[0.393707] (autoware_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[0.394038] (autoware_msgs) StdoutLine: {'line': b'writing autoware_msgs.egg-info/PKG-INFO\n'}
+[0.394416] (autoware_msgs) StdoutLine: {'line': b'writing dependency_links to autoware_msgs.egg-info/dependency_links.txt\n'}
+[0.394872] (autoware_msgs) StdoutLine: {'line': b'writing top-level names to autoware_msgs.egg-info/top_level.txt\n'}
+[0.398911] (autoware_msgs) StdoutLine: {'line': b"reading manifest file 'autoware_msgs.egg-info/SOURCES.txt'\n"}
+[0.399123] (autoware_msgs) StdoutLine: {'line': b"writing manifest file 'autoware_msgs.egg-info/SOURCES.txt'\n"}
+[0.399916] (wuta_msgs) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_wuta_msgs_egg\n'}
+[0.400896] (-) TimerEvent: {}
+[0.412712] (wuta_msgs) CommandEnded: {'returncode': 0}
+[0.413390] (wuta_msgs) JobProgress: {'identifier': 'wuta_msgs', 'progress': 'install'}
+[0.417852] (wuta_msgs) Command: {'cmd': ['/home/starry1n/.local/cmake-3.30.5/bin/cmake', '--install', '/home/starry1n/WUTA-FSD/build/wuta_msgs'], 'cwd': '/home/starry1n/WUTA-FSD/build/wuta_msgs', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'starry1n'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIT_EDITOR', ':'), ('GIO_MODULE_DIR', '/home/starry1n/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('COPILOT_AGENT', '1'), ('HOME', '/home/starry1n'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.127.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/248/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/starry1n/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/248/usr/share/code/code'), ('MANAGERPID', '2346'), ('SYSTEMD_EXEC_PID', '2539'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '33935'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'starry1n'), ('JOURNAL_STREAM', '8:30748'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'starry1n'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('PATH', '/home/starry1n/.local/cmake-3.30.5/bin:/opt/ros/humble/bin:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/starry1n-virtual-machine:@/tmp/.ICE-unix/2500,unix/starry1n-virtual-machine:/tmp/.ICE-unix/2500'), ('GTK_EXE_PREFIX', '/snap/code/248/usr'), ('INVOCATION_ID', '3f060483e22545889e39750c3d6894e0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/248/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/starry1n/snap/code/248/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.Z530R3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3eb47c7222.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/starry1n/snap/code/248/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/starry1n/.local/ros-overlay/opt/ros/humble:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/starry1n/WUTA-FSD/build/wuta_msgs'), ('GIT_MERGE_AUTOEDIT', 'no'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'c0f392c2b7a52ce0c66991ce69f2be80'), ('XDG_DATA_DIRS', '/home/starry1n/snap/code/248/.local/share:/home/starry1n/snap/code/248:/snap/code/248/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/starry1n/.local/ros-overlay/opt/ros/humble::/opt/ros/humble')]), 'shell': False}
+[0.420695] (wuta_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.421356] (wuta_msgs) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.421744] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/ament_index/resource_index/rosidl_interfaces/wuta_msgs\n'}
+[0.426982] (robot_localization) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.431059] (autoware_msgs) StdoutLine: {'line': b'[100%] Built target ament_cmake_python_build_autoware_msgs_egg\n'}
+[0.432911] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/cone.h\n'}
+[0.441405] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/cone_array.h\n'}
+[0.442637] (autoware_msgs) CommandEnded: {'returncode': 0}
+[0.444477] (autoware_msgs) JobProgress: {'identifier': 'autoware_msgs', 'progress': 'install'}
+[0.444549] (autoware_msgs) Command: {'cmd': ['/home/starry1n/.local/cmake-3.30.5/bin/cmake', '--install', '/home/starry1n/WUTA-FSD/build/autoware_msgs'], 'cwd': '/home/starry1n/WUTA-FSD/build/autoware_msgs', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'starry1n'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIT_EDITOR', ':'), ('GIO_MODULE_DIR', '/home/starry1n/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('COPILOT_AGENT', '1'), ('HOME', '/home/starry1n'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.127.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/248/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/starry1n/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/248/usr/share/code/code'), ('MANAGERPID', '2346'), ('SYSTEMD_EXEC_PID', '2539'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '33935'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'starry1n'), ('JOURNAL_STREAM', '8:30748'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'starry1n'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('PATH', '/home/starry1n/.local/cmake-3.30.5/bin:/opt/ros/humble/bin:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/starry1n-virtual-machine:@/tmp/.ICE-unix/2500,unix/starry1n-virtual-machine:/tmp/.ICE-unix/2500'), ('GTK_EXE_PREFIX', '/snap/code/248/usr'), ('INVOCATION_ID', '3f060483e22545889e39750c3d6894e0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/248/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/starry1n/snap/code/248/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.Z530R3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3eb47c7222.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/starry1n/snap/code/248/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/starry1n/.local/ros-overlay/opt/ros/humble:/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/starry1n/WUTA-FSD/build/autoware_msgs'), ('GIT_MERGE_AUTOEDIT', 'no'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'c0f392c2b7a52ce0c66991ce69f2be80'), ('XDG_DATA_DIRS', '/home/starry1n/snap/code/248/.local/share:/home/starry1n/snap/code/248:/snap/code/248/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/starry1n/.local/ros-overlay/opt/ros/humble::/opt/ros/humble')]), 'shell': False}
+[0.445414] (robot_localization) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.445499] (robot_localization) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.445972] (robot_localization) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.446808] (robot_localization) StdoutLine: {'line': b"-- robot_localization: You did not request a specific build type: selecting 'RelWithDebInfo'.\n"}
+[0.447138] (robot_localization) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.447464] (autoware_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.447527] (autoware_msgs) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[0.447562] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/ament_index/resource_index/rosidl_interfaces/autoware_msgs\n'}
+[0.449960] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/cone_map.h\n'}
+[0.458086] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/command.h\n'}
+[0.459830] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__functions.h\n'}
+[0.468528] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__struct.h\n'}
+[0.468791] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/command__functions.h\n'}
+[0.477845] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/command__struct.h\n'}
+[0.483156] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__type_support.h\n'}
+[0.486306] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/command__type_support.h\n'}
+[0.492784] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__functions.h\n'}
+[0.493902] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/lane__functions.h\n'}
+[0.501074] (-) TimerEvent: {}
+[0.505081] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__struct.h\n'}
+[0.505424] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/lane__struct.h\n'}
+[0.513496] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/lane__type_support.h\n'}
+[0.513669] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__type_support.h\n'}
+[0.521842] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/waypoint__functions.h\n'}
+[0.524682] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__functions.h\n'}
+[0.532202] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/waypoint__struct.h\n'}
+[0.532913] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__struct.h\n'}
+[0.540376] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/waypoint__type_support.h\n'}
+[0.541976] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__type_support.h\n'}
+[0.549417] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/lane.h\n'}
+[0.550121] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__functions.h\n'}
+[0.558523] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.559349] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__struct.h\n'}
+[0.566733] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__type_support.h\n'}
+[0.567405] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/waypoint.h\n'}
+[0.575391] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/mission_state.h\n'}
+[0.576660] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/environment/library_path.sh\n'}
+[0.583387] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[0.583976] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/environment/library_path.dsv\n'}
+[0.591841] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/environment/library_path.sh\n'}
+[0.593330] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/command__rosidl_typesupport_fastrtps_c.h\n'}
+[0.601460] (-) TimerEvent: {}
+[0.601986] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/lane__rosidl_typesupport_fastrtps_c.h\n'}
+[0.602990] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/environment/library_path.dsv\n'}
+[0.610364] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/waypoint__rosidl_typesupport_fastrtps_c.h\n'}
+[0.612443] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__rosidl_typesupport_fastrtps_c.h\n'}
+[0.618728] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.620797] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__rosidl_typesupport_fastrtps_c.h\n'}
+[0.629746] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/command__rosidl_typesupport_introspection_c.h\n'}
+[0.631367] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__rosidl_typesupport_fastrtps_c.h\n'}
+[0.638352] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__rosidl_typesupport_fastrtps_c.h\n'}
+[0.638762] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/lane__rosidl_typesupport_introspection_c.h\n'}
+[0.644528] (robot_localization) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[0.648560] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[0.649023] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/waypoint__rosidl_typesupport_introspection_c.h\n'}
+[0.653610] (robot_localization) StdoutLine: {'line': b'-- Found angles: 1.15.0 (/opt/ros/humble/share/angles/cmake)\n'}
+[0.654764] (robot_localization) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.656713] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__rosidl_typesupport_introspection_c.h\n'}
+[0.661266] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.667705] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__rosidl_typesupport_introspection_c.h\n'}
+[0.669474] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/command.hpp\n'}
+[0.675679] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__rosidl_typesupport_introspection_c.h\n'}
+[0.678390] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/command__builder.hpp\n'}
+[0.683223] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__rosidl_typesupport_introspection_c.h\n'}
+[0.683842] (robot_localization) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.686016] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/command__struct.hpp\n'}
+[0.686272] (robot_localization) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.690674] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[0.692900] (robot_localization) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.693371] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/command__traits.hpp\n'}
+[0.699994] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/cone.hpp\n'}
+[0.700214] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/command__type_support.hpp\n'}
+[0.701418] (robot_localization) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.701508] (-) TimerEvent: {}
+[0.708329] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/cone_array.hpp\n'}
+[0.708627] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/lane__builder.hpp\n'}
+[0.716326] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/lane__struct.hpp\n'}
+[0.716475] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/cone_map.hpp\n'}
+[0.717486] (robot_localization) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.723740] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/lane__traits.hpp\n'}
+[0.723983] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__builder.hpp\n'}
+[0.731917] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__struct.hpp\n'}
+[0.732613] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/lane__type_support.hpp\n'}
+[0.740659] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/waypoint__builder.hpp\n'}
+[0.741942] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__traits.hpp\n'}
+[0.748505] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__type_support.hpp\n'}
+[0.748766] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/waypoint__struct.hpp\n'}
+[0.754519] (robot_localization) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.757218] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/waypoint__traits.hpp\n'}
+[0.757580] (robot_localization) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.758417] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__builder.hpp\n'}
+[0.766718] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/waypoint__type_support.hpp\n'}
+[0.767048] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__struct.hpp\n'}
+[0.774375] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/lane.hpp\n'}
+[0.774765] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__traits.hpp\n'}
+[0.782661] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.783802] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__type_support.hpp\n'}
+[0.790506] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/waypoint.hpp\n'}
+[0.792144] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__builder.hpp\n'}
+[0.798918] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/command__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.799184] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__struct.hpp\n'}
+[0.801709] (-) TimerEvent: {}
+[0.807639] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__traits.hpp\n'}
+[0.807967] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/lane__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.815221] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__type_support.hpp\n'}
+[0.817315] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/waypoint__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.822772] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__builder.hpp\n'}
+[0.825021] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.832212] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__struct.hpp\n'}
+[0.833843] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/command__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.839494] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__traits.hpp\n'}
+[0.841971] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/lane__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.848409] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__type_support.hpp\n'}
+[0.849753] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/include/autoware_msgs/autoware_msgs/msg/detail/waypoint__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.851354] (robot_localization) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[0.856263] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/mission_state.hpp\n'}
+[0.857522] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/environment/pythonpath.sh\n'}
+[0.866881] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[0.867153] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/environment/pythonpath.dsv\n'}
+[0.874799] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.875128] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs-0.1.0-py3.10.egg-info/PKG-INFO\n'}
+[0.882558] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs-0.1.0-py3.10.egg-info/SOURCES.txt\n'}
+[0.882878] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.889994] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs-0.1.0-py3.10.egg-info/dependency_links.txt\n'}
+[0.890687] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.897718] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs-0.1.0-py3.10.egg-info/top_level.txt\n'}
+[0.898431] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[0.901947] (-) TimerEvent: {}
+[0.906117] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/__init__.py\n'}
+[0.906892] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[0.915217] (robot_localization) StdoutLine: {'line': b'-- Found diagnostic_msgs: 4.9.1 (/opt/ros/humble/share/diagnostic_msgs/cmake)\n'}
+[0.915626] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.915735] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/_autoware_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[0.923340] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/_autoware_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[0.923636] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.930558] (robot_localization) StdoutLine: {'line': b'-- Found diagnostic_updater: 4.0.7 (/home/starry1n/.local/ros-overlay/opt/ros/humble/share/diagnostic_updater/cmake)\n'}
+[0.932870] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/_autoware_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[0.933550] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.935501] (robot_localization) StdoutLine: {'line': b'-- Found geographic_msgs: 1.0.6 (/home/starry1n/.local/ros-overlay/opt/ros/humble/share/geographic_msgs/cmake)\n'}
+[0.941131] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/autoware_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.941713] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[0.949595] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/autoware_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.950685] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/environment/pythonpath.sh\n'}
+[0.958003] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/autoware_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[0.960398] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/environment/pythonpath.dsv\n'}
+[0.967738] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/libautoware_msgs__rosidl_generator_py.so\n'}
+[0.968484] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs-1.0.0-py3.10.egg-info/PKG-INFO\n'}
+[0.975994] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/msg/__init__.py\n'}
+[0.976935] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs-1.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[0.983958] (robot_localization) StdoutLine: {'line': b'-- Found message_filters: 4.3.18 (/opt/ros/humble/share/message_filters/cmake)\n'}
+[0.984243] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/msg/_command.py\n'}
+[0.984642] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs-1.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[0.986944] (robot_localization) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[0.992797] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/msg/_command_s.c\n'}
+[0.993407] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs-1.0.0-py3.10.egg-info/top_level.txt\n'}
+[1.000354] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/msg/_lane.py\n'}
+[1.002145] (-) TimerEvent: {}
+[1.002671] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/__init__.py\n'}
+[1.007103] (robot_localization) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.008087] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/msg/_lane_s.c\n'}
+[1.010160] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/_wuta_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[1.016013] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/msg/_waypoint.py\n'}
+[1.017477] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/_wuta_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[1.020195] (robot_localization) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.027421] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/msg/_waypoint_s.c\n'}
+[1.027677] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/_wuta_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[1.036175] (autoware_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/autoware_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.036361] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/libwuta_msgs__rosidl_generator_py.so\n'}
+[1.036722] (autoware_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/autoware_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.037274] (autoware_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/autoware_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.037702] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/ament_index/resource_index/rust_packages/autoware_msgs\n'}
+[1.045746] (robot_localization) StdoutLine: {'line': b'-- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[1.046820] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/rust/Cargo.toml\n'}
+[1.048937] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/__init__.py\n'}
+[1.053332] (robot_localization) StdoutLine: {'line': b'-- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)\n'}
+[1.055787] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/rust/build.rs\n'}
+[1.058434] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_cone.py\n'}
+[1.059413] (robot_localization) StdoutLine: {'line': b'-- Found tf2_eigen: 0.25.20 (/opt/ros/humble/share/tf2_eigen/cmake)\n'}
+[1.065069] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/rust/src/lib.rs\n'}
+[1.066454] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_cone_array.py\n'}
+[1.073418] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/rust/src/msg.rs\n'}
+[1.074235] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_cone_array_s.c\n'}
+[1.080593] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/rust/src/msg/rmw.rs\n'}
+[1.081683] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_cone_map.py\n'}
+[1.088990] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_cone_map_s.c\n'}
+[1.089400] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/msg/Waypoint.idl\n'}
+[1.098600] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_cone_s.c\n'}
+[1.098758] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/msg/Lane.idl\n'}
+[1.102323] (-) TimerEvent: {}
+[1.107637] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/msg/Command.idl\n'}
+[1.108155] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_mission_state.py\n'}
+[1.115343] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/msg/Waypoint.msg\n'}
+[1.118348] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_mission_state_s.c\n'}
+[1.123376] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/msg/Lane.msg\n'}
+[1.127139] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/wuta_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.133006] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/msg/Command.msg\n'}
+[1.136850] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/wuta_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.144878] (robot_localization) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[1.147676] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/ament_index/resource_index/package_run_dependencies/autoware_msgs\n'}
+[1.147963] (robot_localization) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[1.148160] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/wuta_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.150039] (robot_localization) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.153862] (robot_localization) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:34 (find_package):\n'}
+[1.154146] (robot_localization) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[1.154390] (robot_localization) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[1.154466] (robot_localization) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[1.154498] (robot_localization) StderrLine: {'line': b'\n'}
+[1.154527] (robot_localization) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[1.154554] (robot_localization) StderrLine: {'line': b'\x1b[0m\n'}
+[1.155902] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/ament_index/resource_index/parent_prefix_path/autoware_msgs\n'}
+[1.157370] (wuta_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/wuta_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.157502] (wuta_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/wuta_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.157545] (wuta_msgs) StdoutLine: {'line': b'-- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/wuta_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[1.158081] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/ament_index/resource_index/rust_packages/wuta_msgs\n'}
+[1.159400] (robot_localization) StdoutLine: {'line': b'-- Found yaml_cpp_vendor: 8.0.2 (/opt/ros/humble/share/yaml_cpp_vendor/cmake)\n'}
+[1.163541] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/environment/ament_prefix_path.sh\n'}
+[1.165839] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/rust/Cargo.toml\n'}
+[1.166851] (robot_localization) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:39 (find_package):\n'}
+[1.167132] (robot_localization) StderrLine: {'line': b'  By not providing "FindGeographicLib.cmake" in CMAKE_MODULE_PATH this\n'}
+[1.167264] (robot_localization) StderrLine: {'line': b'  project has asked CMake to find a package configuration file provided by\n'}
+[1.167337] (robot_localization) StderrLine: {'line': b'  "GeographicLib", but CMake did not find one.\n'}
+[1.167529] (robot_localization) StderrLine: {'line': b'\n'}
+[1.167599] (robot_localization) StderrLine: {'line': b'  Could not find a package configuration file provided by "GeographicLib"\n'}
+[1.167861] (robot_localization) StderrLine: {'line': b'  with any of the following names:\n'}
+[1.167920] (robot_localization) StderrLine: {'line': b'\n'}
+[1.168030] (robot_localization) StderrLine: {'line': b'    GeographicLibConfig.cmake\n'}
+[1.168094] (robot_localization) StderrLine: {'line': b'    geographiclib-config.cmake\n'}
+[1.168143] (robot_localization) StderrLine: {'line': b'\n'}
+[1.168304] (robot_localization) StderrLine: {'line': b'  Add the installation prefix of "GeographicLib" to CMAKE_PREFIX_PATH or set\n'}
+[1.168379] (robot_localization) StderrLine: {'line': b'  "GeographicLib_DIR" to a directory containing one of the above files.  If\n'}
+[1.168429] (robot_localization) StderrLine: {'line': b'  "GeographicLib" provides a separate development package or SDK, be sure it\n'}
+[1.168480] (robot_localization) StderrLine: {'line': b'  has been installed.\n'}
+[1.168532] (robot_localization) StderrLine: {'line': b'\n'}
+[1.168651] (robot_localization) StderrLine: {'line': b'\x1b[0m\n'}
+[1.168719] (robot_localization) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[1.171680] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/environment/ament_prefix_path.dsv\n'}
+[1.173820] (robot_localization) CommandEnded: {'returncode': 1}
+[1.176704] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/rust/build.rs\n'}
+[1.179618] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/environment/path.sh\n'}
+[1.183169] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/rust/src/lib.rs\n'}
+[1.187601] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/environment/path.dsv\n'}
+[1.191027] (robot_localization) JobEnded: {'identifier': 'robot_localization', 'rc': 1}
+[1.194309] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/rust/src/msg.rs\n'}
+[1.198754] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/local_setup.bash\n'}
+[1.202472] (-) TimerEvent: {}
+[1.203365] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/rust/src/msg/rmw.rs\n'}
+[1.206867] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/local_setup.sh\n'}
+[1.213376] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/msg/Cone.idl\n'}
+[1.214809] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/local_setup.zsh\n'}
+[1.220832] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/msg/ConeArray.idl\n'}
+[1.221954] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/local_setup.dsv\n'}
+[1.230125] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/msg/ConeMap.idl\n'}
+[1.232437] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/package.dsv\n'}
+[1.238988] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/msg/MissionState.idl\n'}
+[1.243274] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/ament_index/resource_index/packages/autoware_msgs\n'}
+[1.247063] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/msg/Cone.msg\n'}
+[1.251224] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[1.256617] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/msg/ConeArray.msg\n'}
+[1.259415] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[1.265150] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/msg/ConeMap.msg\n'}
+[1.266367] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[1.272723] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/msg/MissionState.msg\n'}
+[1.273836] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[1.280476] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/ament_index/resource_index/package_run_dependencies/wuta_msgs\n'}
+[1.281591] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[1.288876] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/ament_index/resource_index/parent_prefix_path/wuta_msgs\n'}
+[1.289123] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[1.296638] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[1.297118] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/environment/ament_prefix_path.sh\n'}
+[1.302600] (-) TimerEvent: {}
+[1.303946] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/environment/ament_prefix_path.dsv\n'}
+[1.304366] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[1.312414] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/environment/path.sh\n'}
+[1.313051] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/autoware_msgsConfig.cmake\n'}
+[1.320174] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/environment/path.dsv\n'}
+[1.321455] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/autoware_msgsConfig-version.cmake\n'}
+[1.328912] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/local_setup.bash\n'}
+[1.329711] (autoware_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/package.xml\n'}
+[1.336745] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/local_setup.sh\n'}
+[1.337327] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/lib/libautoware_msgs__rosidl_generator_c.so\n'}
+[1.337751] (autoware_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/autoware_msgs/lib/libautoware_msgs__rosidl_generator_c.so" to ""\n'}
+[1.337847] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/lib/libautoware_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[1.338425] (autoware_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/autoware_msgs/lib/libautoware_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[1.338533] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/lib/libautoware_msgs__rosidl_typesupport_introspection_c.so\n'}
+[1.339293] (autoware_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/autoware_msgs/lib/libautoware_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[1.339550] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/lib/libautoware_msgs__rosidl_typesupport_c.so\n'}
+[1.340055] (autoware_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/autoware_msgs/lib/libautoware_msgs__rosidl_typesupport_c.so" to ""\n'}
+[1.340159] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/lib/libautoware_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[1.340356] (autoware_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/autoware_msgs/lib/libautoware_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[1.340662] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/lib/libautoware_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[1.341145] (autoware_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/autoware_msgs/lib/libautoware_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[1.341417] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/lib/libautoware_msgs__rosidl_typesupport_cpp.so\n'}
+[1.341782] (autoware_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/autoware_msgs/lib/libautoware_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[1.345231] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/local_setup.zsh\n'}
+[1.353243] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/local_setup.dsv\n'}
+[1.361231] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/package.dsv\n'}
+[1.369509] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/ament_index/resource_index/packages/wuta_msgs\n'}
+[1.371305] (autoware_msgs) StdoutLine: {'line': b"Listing '/home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs'...\n"}
+[1.371436] (autoware_msgs) StdoutLine: {'line': b"Compiling '/home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/__init__.py'...\n"}
+[1.371490] (autoware_msgs) StdoutLine: {'line': b"Listing '/home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/msg'...\n"}
+[1.371525] (autoware_msgs) StdoutLine: {'line': b"Compiling '/home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/msg/__init__.py'...\n"}
+[1.371559] (autoware_msgs) StdoutLine: {'line': b"Compiling '/home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/msg/_command.py'...\n"}
+[1.371585] (autoware_msgs) StdoutLine: {'line': b"Compiling '/home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/msg/_lane.py'...\n"}
+[1.371610] (autoware_msgs) StdoutLine: {'line': b"Compiling '/home/starry1n/WUTA-FSD/install/autoware_msgs/local/lib/python3.10/dist-packages/autoware_msgs/msg/_waypoint.py'...\n"}
+[1.375075] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/lib/libautoware_msgs__rosidl_generator_py.so\n'}
+[1.375624] (autoware_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/autoware_msgs/lib/libautoware_msgs__rosidl_generator_py.so" to ""\n'}
+[1.376069] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/export_autoware_msgs__rosidl_generator_cExport.cmake\n'}
+[1.381895] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/export_autoware_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[1.382332] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/export_autoware_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[1.382415] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/export_autoware_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[1.382454] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/autoware_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[1.382485] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/autoware_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[1.382515] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/autoware_msgs__rosidl_typesupport_cExport.cmake\n'}
+[1.382870] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[1.383285] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/autoware_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[1.383509] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/export_autoware_msgs__rosidl_generator_cppExport.cmake\n'}
+[1.383557] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/export_autoware_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[1.383596] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/export_autoware_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[1.383636] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/autoware_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[1.383674] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/autoware_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[1.383714] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/autoware_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[1.383752] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/autoware_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[1.383786] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/export_autoware_msgs__rosidl_generator_pyExport.cmake\n'}
+[1.383820] (autoware_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/autoware_msgs/share/autoware_msgs/cmake/export_autoware_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[1.385346] (autoware_msgs) JobEnded: {'identifier': 'autoware_msgs', 'rc': 'SIGINT'}
+[1.393028] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[1.401637] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[1.402691] (-) TimerEvent: {}
+[1.409448] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[1.418148] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[1.427139] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[1.435007] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[1.442752] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake\n'}
+[1.450435] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgsConfig.cmake\n'}
+[1.458936] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgsConfig-version.cmake\n'}
+[1.465927] (wuta_msgs) StdoutLine: {'line': b'-- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/package.xml\n'}
+[1.473957] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_generator_c.so\n'}
+[1.474815] (wuta_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_generator_c.so" to ""\n'}
+[1.474912] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[1.475085] (wuta_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[1.475139] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_introspection_c.so\n'}
+[1.475353] (wuta_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[1.475583] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_c.so\n'}
+[1.475914] (wuta_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_c.so" to ""\n'}
+[1.476110] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[1.476172] (wuta_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[1.476225] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[1.476741] (wuta_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[1.476829] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_cpp.so\n'}
+[1.476873] (wuta_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[1.502820] (-) TimerEvent: {}
+[1.507538] (wuta_msgs) StdoutLine: {'line': b"Listing '/home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs'...\n"}
+[1.507680] (wuta_msgs) StdoutLine: {'line': b"Compiling '/home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/__init__.py'...\n"}
+[1.507719] (wuta_msgs) StdoutLine: {'line': b"Listing '/home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg'...\n"}
+[1.507753] (wuta_msgs) StdoutLine: {'line': b"Compiling '/home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/__init__.py'...\n"}
+[1.507781] (wuta_msgs) StdoutLine: {'line': b"Compiling '/home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_cone.py'...\n"}
+[1.507806] (wuta_msgs) StdoutLine: {'line': b"Compiling '/home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_cone_array.py'...\n"}
+[1.507830] (wuta_msgs) StdoutLine: {'line': b"Compiling '/home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_cone_map.py'...\n"}
+[1.507855] (wuta_msgs) StdoutLine: {'line': b"Compiling '/home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_mission_state.py'...\n"}
+[1.511972] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_generator_py.so\n'}
+[1.512268] (wuta_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_generator_py.so" to ""\n'}
+[1.512351] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_generator_cExport.cmake\n'}
+[1.512616] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[1.512692] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[1.512784] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[1.512853] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[1.512902] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[1.513125] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_cExport.cmake\n'}
+[1.513395] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[1.513507] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_generator_cppExport.cmake\n'}
+[1.513557] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[1.513608] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[1.513755] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[1.513832] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[1.513888] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[1.513959] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[1.514034] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_generator_pyExport.cmake\n'}
+[1.514289] (wuta_msgs) StdoutLine: {'line': b'-- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[1.515887] (wuta_msgs) JobEnded: {'identifier': 'wuta_msgs', 'rc': 'SIGINT'}
+[1.602947] (-) TimerEvent: {}
+[1.703306] (-) TimerEvent: {}
+[1.803647] (-) TimerEvent: {}
+[1.903963] (-) TimerEvent: {}
+[2.004418] (-) TimerEvent: {}
+[2.104922] (-) TimerEvent: {}
+[2.205594] (-) TimerEvent: {}
+[2.305976] (-) TimerEvent: {}
+[2.406305] (-) TimerEvent: {}
+[2.506653] (-) TimerEvent: {}
+[2.607072] (-) TimerEvent: {}
+[2.707663] (-) TimerEvent: {}
+[2.808152] (-) TimerEvent: {}
+[2.908697] (-) TimerEvent: {}
+[3.009143] (-) TimerEvent: {}
+[3.109645] (-) TimerEvent: {}
+[3.210018] (-) TimerEvent: {}
+[3.310408] (-) TimerEvent: {}
+[3.410813] (-) TimerEvent: {}
+[3.511256] (-) TimerEvent: {}
+[3.611773] (-) TimerEvent: {}
+[3.712219] (-) TimerEvent: {}
+[3.812647] (-) TimerEvent: {}
+[3.913273] (-) TimerEvent: {}
+[4.013846] (-) TimerEvent: {}
+[4.114290] (-) TimerEvent: {}
+[4.214763] (-) TimerEvent: {}
+[4.315287] (-) TimerEvent: {}
+[4.415665] (-) TimerEvent: {}
+[4.515999] (-) TimerEvent: {}
+[4.616659] (-) TimerEvent: {}
+[4.717244] (-) TimerEvent: {}
+[4.817765] (-) TimerEvent: {}
+[4.918413] (-) TimerEvent: {}
+[5.019250] (-) TimerEvent: {}
+[5.119738] (-) TimerEvent: {}
+[5.220222] (-) TimerEvent: {}
+[5.320759] (-) TimerEvent: {}
+[5.421093] (-) TimerEvent: {}
+[5.521494] (-) TimerEvent: {}
+[5.621935] (-) TimerEvent: {}
+[5.722356] (-) TimerEvent: {}
+[5.822799] (-) TimerEvent: {}
+[5.923322] (-) TimerEvent: {}
+[6.023950] (-) TimerEvent: {}
+[6.124589] (-) TimerEvent: {}
+[6.225431] (-) TimerEvent: {}
+[6.326163] (-) TimerEvent: {}
+[6.426489] (-) TimerEvent: {}
+[6.526826] (-) TimerEvent: {}
+[6.627280] (-) TimerEvent: {}
+[6.727601] (-) TimerEvent: {}
+[6.827974] (-) TimerEvent: {}
+[6.928391] (-) TimerEvent: {}
+[7.028827] (-) TimerEvent: {}
+[7.129215] (-) TimerEvent: {}
+[7.229697] (-) TimerEvent: {}
+[7.330173] (-) TimerEvent: {}
+[7.430496] (-) TimerEvent: {}
+[7.530907] (-) TimerEvent: {}
+[7.631342] (-) TimerEvent: {}
+[7.731765] (-) TimerEvent: {}
+[7.788504] (kiss_icp) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[7.796384] (kiss_icp) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[7.832014] (-) TimerEvent: {}
+[7.851431] (kiss_icp) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[7.864980] (kiss_icp) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[7.865345] (kiss_icp) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[7.865629] (kiss_icp) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[7.932198] (-) TimerEvent: {}
+[8.032505] (-) TimerEvent: {}
+[8.132821] (-) TimerEvent: {}
+[8.233195] (-) TimerEvent: {}
+[8.333516] (-) TimerEvent: {}
+[8.433824] (-) TimerEvent: {}
+[8.534243] (-) TimerEvent: {}
+[8.634753] (-) TimerEvent: {}
+[8.735265] (-) TimerEvent: {}
+[8.835661] (-) TimerEvent: {}
+[8.936067] (-) TimerEvent: {}
+[9.036404] (-) TimerEvent: {}
+[9.136786] (-) TimerEvent: {}
+[9.237210] (-) TimerEvent: {}
+[9.337628] (-) TimerEvent: {}
+[9.438049] (-) TimerEvent: {}
+[9.538381] (-) TimerEvent: {}
+[9.638676] (-) TimerEvent: {}
+[9.739164] (-) TimerEvent: {}
+[9.839570] (-) TimerEvent: {}
+[9.939927] (-) TimerEvent: {}
+[10.012690] (kiss_icp) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[10.040129] (-) TimerEvent: {}
+[10.133506] (kiss_icp) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter\n'}
+[10.140255] (-) TimerEvent: {}
+[10.180886] (kiss_icp) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[10.199759] (kiss_icp) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[10.228331] (kiss_icp) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[10.231780] (kiss_icp) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[10.239597] (kiss_icp) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[10.240338] (-) TimerEvent: {}
+[10.250348] (kiss_icp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[10.263506] (kiss_icp) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[10.300763] (kiss_icp) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[10.319117] (kiss_icp) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[10.340596] (-) TimerEvent: {}
+[10.350232] (kiss_icp) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[10.352119] (kiss_icp) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[10.440781] (-) TimerEvent: {}
+[10.445960] (kiss_icp) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")\n'}
+[10.475118] (kiss_icp) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include\n'}
+[10.514099] (kiss_icp) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[10.520099] (kiss_icp) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[10.540915] (-) TimerEvent: {}
+[10.591548] (kiss_icp) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[10.592851] (kiss_icp) StdoutLine: {'line': b'-- Found Threads: TRUE\n'}
+[10.633749] (kiss_icp) StdoutLine: {'line': b'-- Found rclcpp_components: 16.0.19 (/opt/ros/humble/share/rclcpp_components/cmake)\n'}
+[10.641068] (-) TimerEvent: {}
+[10.657605] (kiss_icp) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[10.675533] (kiss_icp) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[10.741471] (-) TimerEvent: {}
+[10.742378] (kiss_icp) StdoutLine: {'line': b'-- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[10.799260] (kiss_icp) StdoutLine: {'line': b'-- Configuring done (10.8s)\n'}
+[10.830790] (kiss_icp) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[10.834584] (kiss_icp) StdoutLine: {'line': b'-- Build files have been written to: /home/starry1n/WUTA-FSD/build/kiss_icp\n'}
+[10.841738] (-) TimerEvent: {}
+[10.843861] (kiss_icp) JobEnded: {'identifier': 'kiss_icp', 'rc': 'SIGINT'}
+[10.854611] (boundary_detector) JobSkipped: {'identifier': 'boundary_detector'}
+[10.854669] (camera_detection) JobSkipped: {'identifier': 'camera_detection'}
+[10.854681] (cone_map_builder) JobSkipped: {'identifier': 'cone_map_builder'}
+[10.854690] (controller) JobSkipped: {'identifier': 'controller'}
+[10.854697] (detection_fusion) JobSkipped: {'identifier': 'detection_fusion'}
+[10.854705] (kiss_icp_wrapper) JobSkipped: {'identifier': 'kiss_icp_wrapper'}
+[10.854883] (lidar_detection) JobSkipped: {'identifier': 'lidar_detection'}
+[10.854911] (localization_manager) JobSkipped: {'identifier': 'localization_manager'}
+[10.854922] (mission_manager) JobSkipped: {'identifier': 'mission_manager'}
+[10.854931] (ndt_localization) JobSkipped: {'identifier': 'ndt_localization'}
+[10.854938] (path_generator) JobSkipped: {'identifier': 'path_generator'}
+[10.854945] (wuta_tools) JobSkipped: {'identifier': 'wuta_tools'}
+[10.854955] (-) EventReactorShutdown: {}

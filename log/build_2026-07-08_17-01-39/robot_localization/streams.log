@@ -1,0 +1,240 @@
+[0.027s] Invoking command in '/home/starry1n/WUTA-FSD/build/robot_localization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/starry1n/.local/cmake-3.30.5/bin/cmake /home/starry1n/WUTA-FSD/ros2_ws/src/localization/robot_localization -DCMAKE_MODULE_PATH=/home/starry1n/.local/cmake-modules -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/starry1n/WUTA-FSD/install/robot_localization
+[0.045s] -- robot_localization: You did not request a specific build type: selecting 'RelWithDebInfo'.
+[0.045s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.448s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.466s] -- Found angles: 1.15.0 (/opt/ros/humble/share/angles/cmake)
+[0.469s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.530s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.536s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.548s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.573s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.604s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.687s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.691s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.904s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.047s] -- Found diagnostic_msgs: 4.9.1 (/opt/ros/humble/share/diagnostic_msgs/cmake)
+[1.082s] -- Found diagnostic_updater: 4.0.7 (/home/starry1n/.local/ros-overlay/opt/ros/humble/share/diagnostic_updater/cmake)
+[1.094s] -- Found geographic_msgs: 1.0.6 (/home/starry1n/.local/ros-overlay/opt/ros/humble/share/geographic_msgs/cmake)
+[1.189s] -- Found message_filters: 4.3.18 (/opt/ros/humble/share/message_filters/cmake)
+[1.194s] -- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)
+[1.245s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[1.267s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.311s] -- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)
+[1.331s] -- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)
+[1.340s] -- Found tf2_eigen: 0.25.20 (/opt/ros/humble/share/tf2_eigen/cmake)
+[1.543s] -- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[1.549s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[1.551s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.555s] [33mCMake Warning (dev) at CMakeLists.txt:34 (find_package):
+[1.555s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[1.555s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[1.555s]   set the policy and suppress this warning.
+[1.555s] 
+[1.555s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.555s] [0m
+[1.560s] -- Found yaml_cpp_vendor: 8.0.2 (/opt/ros/humble/share/yaml_cpp_vendor/cmake)
+[1.562s] -- Found GeographicLib: /home/starry1n/.local/geographiclib/usr/include
+[2.218s] -- Found ament_cmake_cppcheck: 0.12.15 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)
+[2.221s] -- Found ament_cmake_cpplint: 0.12.15 (/opt/ros/humble/share/ament_cmake_cpplint/cmake)
+[2.225s] -- Found ament_cmake_uncrustify: 0.12.15 (/opt/ros/humble/share/ament_cmake_uncrustify/cmake)
+[2.230s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[4.120s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.939s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.950s] [33mCMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):
+[4.950s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[4.950s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[4.950s]   the cmake_policy command to set the policy and suppress this warning.
+[4.950s] 
+[4.951s] Call Stack (most recent call first):
+[4.951s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[4.951s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[4.951s]   CMakeLists.txt:43 (rosidl_generate_interfaces)
+[4.951s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[4.952s] [0m
+[4.992s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6")
+[4.996s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[5.001s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):
+[5.001s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[5.001s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[5.001s]   the cmake_policy command to set the policy and suppress this warning.
+[5.001s] 
+[5.002s] Call Stack (most recent call first):
+[5.002s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[5.002s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[5.002s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[5.002s]   CMakeLists.txt:43 (rosidl_generate_interfaces)
+[5.002s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[5.002s] [0m
+[5.035s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):
+[5.036s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[5.036s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[5.036s]   the cmake_policy command to set the policy and suppress this warning.
+[5.036s] 
+[5.036s] Call Stack (most recent call first):
+[5.036s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[5.036s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[5.036s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[5.036s]   CMakeLists.txt:43 (rosidl_generate_interfaces)
+[5.036s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[5.037s] [0m
+[5.046s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5")
+[5.046s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[5.046s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[5.046s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[5.088s] -- Found PythonExtra: .so
+[5.271s] -- Found ament_cmake_flake8: 0.12.15 (/opt/ros/humble/share/ament_cmake_flake8/cmake)
+[5.275s] -- Found ament_cmake_pep257: 0.12.15 (/opt/ros/humble/share/ament_cmake_pep257/cmake)
+[5.886s] -- Found ament_cmake_lint_cmake: 0.12.15 (/opt/ros/humble/share/ament_cmake_lint_cmake/cmake)
+[5.890s] -- Found launch_testing_ament_cmake: 1.0.14 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)
+[5.891s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):
+[5.892s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[5.892s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[5.892s]   the cmake_policy command to set the policy and suppress this warning.
+[5.892s] 
+[5.892s] Call Stack (most recent call first):
+[5.892s]   /opt/ros/humble/share/launch_testing_ament_cmake/cmake/launch_testing_ament_cmake-extras.cmake:18 (find_package)
+[5.892s]   /opt/ros/humble/share/launch_testing_ament_cmake/cmake/launch_testing_ament_cmakeConfig.cmake:41 (include)
+[5.892s]   CMakeLists.txt:172 (find_package)
+[5.892s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[5.892s] [0m
+[5.940s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):
+[5.941s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[5.941s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[5.942s]   the cmake_policy command to set the policy and suppress this warning.
+[5.942s] 
+[5.943s] Call Stack (most recent call first):
+[5.943s]   /opt/ros/humble/share/launch_testing_ament_cmake/cmake/launch_testing_ament_cmake-extras.cmake:18 (find_package)
+[5.943s]   /opt/ros/humble/share/launch_testing_ament_cmake/cmake/launch_testing_ament_cmakeConfig.cmake:41 (include)
+[5.943s]   CMakeLists.txt:172 (find_package)
+[5.944s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[5.944s] [0m
+[5.944s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[5.944s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[5.944s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[5.951s] -- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[6.021s] -- Configuring done (6.0s)
+[6.408s] -- Generating done (0.4s)
+[6.483s] -- Build files have been written to: /home/starry1n/WUTA-FSD/build/robot_localization
+[6.504s] Invoked command in '/home/starry1n/WUTA-FSD/build/robot_localization' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/starry1n/.local/cmake-3.30.5/bin/cmake /home/starry1n/WUTA-FSD/ros2_ws/src/localization/robot_localization -DCMAKE_MODULE_PATH=/home/starry1n/.local/cmake-modules -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/starry1n/WUTA-FSD/install/robot_localization
+[6.505s] Invoking command in '/home/starry1n/WUTA-FSD/build/robot_localization': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/starry1n/.local/cmake-3.30.5/bin/cmake --build /home/starry1n/WUTA-FSD/build/robot_localization -- -j8 -l8
+[6.584s] [  1%] [34m[1mGenerating C code for ROS interfaces[0m
+[6.596s] [  2%] [34m[1mGenerating Rust code for ROS interfaces[0m
+[6.610s] [  3%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[6.613s] [  3%] Built target ament_cmake_python_symlink_robot_localization
+[6.620s] [  4%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[6.620s] [  5%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[7.290s] running egg_info
+[7.292s] creating robot_localization.egg-info
+[7.294s] writing robot_localization.egg-info/PKG-INFO
+[7.294s] writing dependency_links to robot_localization.egg-info/dependency_links.txt
+[7.298s] writing top-level names to robot_localization.egg-info/top_level.txt
+[7.301s] writing manifest file 'robot_localization.egg-info/SOURCES.txt'
+[7.311s] reading manifest file 'robot_localization.egg-info/SOURCES.txt'
+[7.317s] writing manifest file 'robot_localization.egg-info/SOURCES.txt'
+[7.363s] [  5%] Built target robot_localization__rs
+[7.363s] [  5%] Built target ament_cmake_python_build_robot_localization_egg
+[7.840s] [  6%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/srv/detail/from_ll__functions.c.o[0m
+[7.840s] [  8%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/srv/detail/set_pose__functions.c.o[0m
+[7.842s] [  7%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/srv/detail/set_datum__functions.c.o[0m
+[7.843s] [  7%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/srv/detail/get_state__functions.c.o[0m
+[7.870s] [  9%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/srv/detail/toggle_filter_processing__functions.c.o[0m
+[8.171s] [  9%] Built target robot_localization__cpp
+[8.200s] [  9%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[8.275s] [ 10%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/srv/detail/to_ll__functions.c.o[0m
+[8.287s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[8.293s] [ 12%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[8.583s] [ 13%] [32m[1mLinking C shared library librobot_localization__rosidl_generator_c.so[0m
+[8.656s] [ 13%] Built target robot_localization__rosidl_generator_c
+[8.684s] [ 14%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[8.684s] [ 14%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[8.693s] [ 15%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[9.046s] [ 16%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[9.137s] [ 16%] Built target gtest_main
+[9.161s] [ 16%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/srv/from_ll__type_support.cpp.o[0m
+[9.182s] [ 17%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/srv/get_state__type_support.cpp.o[0m
+[9.266s] [ 18%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/srv/detail/from_ll__type_support.cpp.o[0m
+[9.357s] [ 19%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/srv/detail/dds_fastrtps/from_ll__type_support.cpp.o[0m
+[9.769s] [ 20%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/srv/from_ll__type_support.cpp.o[0m
+[9.899s] [ 22%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/srv/get_state__type_support.cpp.o[0m
+[9.899s] [ 22%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/srv/detail/from_ll__type_support_c.cpp.o[0m
+[10.021s] [ 23%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/srv/detail/from_ll__type_support.c.o[0m
+[10.044s] [ 24%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/srv/detail/get_state__type_support.cpp.o[0m
+[10.060s] [ 24%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/srv/set_datum__type_support.cpp.o[0m
+[10.072s] [ 25%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/srv/set_datum__type_support.cpp.o[0m
+[10.200s] [ 26%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/srv/set_pose__type_support.cpp.o[0m
+[10.214s] [ 27%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/srv/detail/get_state__type_support.c.o[0m
+[10.326s] [ 28%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/srv/detail/dds_fastrtps/get_state__type_support.cpp.o[0m
+[10.358s] [ 29%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/srv/toggle_filter_processing__type_support.cpp.o[0m
+[10.421s] [ 30%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/srv/detail/set_datum__type_support.c.o[0m
+[10.492s] [ 31%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/srv/to_ll__type_support.cpp.o[0m
+[10.603s] [ 32%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/srv/detail/set_pose__type_support.c.o[0m
+[10.647s] [ 33%] [32m[1mLinking CXX shared library librobot_localization__rosidl_typesupport_c.so[0m
+[10.689s] [ 34%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/srv/detail/toggle_filter_processing__type_support.c.o[0m
+[10.792s] [ 34%] Built target robot_localization__rosidl_typesupport_c
+[10.804s] [ 36%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/srv/detail/set_datum__type_support.cpp.o[0m
+[10.804s] [ 36%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/srv/set_pose__type_support.cpp.o[0m
+[10.836s] [ 37%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/srv/detail/to_ll__type_support.c.o[0m
+[10.917s] [ 37%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/srv/detail/get_state__type_support_c.cpp.o[0m
+[10.980s] [ 38%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/srv/detail/set_datum__type_support_c.cpp.o[0m
+[11.057s] [ 39%] [32m[1mLinking C shared library librobot_localization__rosidl_typesupport_introspection_c.so[0m
+[11.117s] [ 40%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/srv/detail/set_pose__type_support.cpp.o[0m
+[11.158s] [ 40%] Built target robot_localization__rosidl_typesupport_introspection_c
+[11.174s] [ 41%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/srv/detail/dds_fastrtps/set_datum__type_support.cpp.o[0m
+[11.415s] [ 42%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/srv/toggle_filter_processing__type_support.cpp.o[0m
+[11.486s] [ 43%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/srv/detail/set_pose__type_support_c.cpp.o[0m
+[11.850s] [ 44%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/srv/detail/toggle_filter_processing__type_support.cpp.o[0m
+[11.918s] [ 44%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/srv/detail/to_ll__type_support.cpp.o[0m
+[12.037s] [ 45%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/srv/to_ll__type_support.cpp.o[0m
+[12.104s] [ 46%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/srv/detail/dds_fastrtps/set_pose__type_support.cpp.o[0m
+[12.201s] [ 47%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/srv/detail/dds_fastrtps/toggle_filter_processing__type_support.cpp.o[0m
+[12.332s] [ 48%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/srv/detail/dds_fastrtps/to_ll__type_support.cpp.o[0m
+[12.675s] [ 49%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/srv/detail/toggle_filter_processing__type_support_c.cpp.o[0m
+[12.781s] [ 50%] [32m[1mLinking CXX shared library librobot_localization__rosidl_typesupport_cpp.so[0m
+[12.804s] [ 51%] [32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/srv/detail/to_ll__type_support_c.cpp.o[0m
+[12.938s] [ 51%] Built target robot_localization__rosidl_typesupport_cpp
+[13.008s] [ 52%] [32mBuilding CXX object CMakeFiles/rl_lib.dir/src/ekf.cpp.o[0m
+[13.080s] [ 53%] [32m[1mLinking CXX shared library librobot_localization__rosidl_typesupport_introspection_cpp.so[0m
+[13.235s] [ 54%] [32mBuilding CXX object CMakeFiles/rl_lib.dir/src/ukf.cpp.o[0m
+[13.259s] [ 55%] [32mBuilding CXX object CMakeFiles/rl_lib.dir/src/filter_base.cpp.o[0m
+[13.304s] [ 55%] Built target robot_localization__rosidl_typesupport_introspection_cpp
+[13.324s] [ 56%] [32mBuilding CXX object CMakeFiles/rl_lib.dir/src/filter_utilities.cpp.o[0m
+[13.490s] [ 57%] [32m[1mLinking CXX shared library librobot_localization__rosidl_typesupport_fastrtps_cpp.so[0m
+[13.544s] [ 58%] [32mBuilding CXX object CMakeFiles/rl_lib.dir/src/navsat_transform.cpp.o[0m
+[13.688s] [ 59%] [32m[1mLinking CXX shared library librobot_localization__rosidl_typesupport_fastrtps_c.so[0m
+[13.776s] [ 59%] Built target robot_localization__rosidl_typesupport_fastrtps_cpp
+[13.802s] [ 60%] [32mBuilding CXX object CMakeFiles/rl_lib.dir/src/robot_localization_estimator.cpp.o[0m
+[13.967s] [ 60%] Built target robot_localization__rosidl_typesupport_fastrtps_c
+[14.029s] [ 60%] Built target robot_localization
+[14.091s] [ 61%] [34m[1mGenerating Python code for ROS interfaces[0m
+[16.286s] [ 61%] Built target robot_localization__py
+[16.342s] [ 62%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/srv/_from_ll_s.c.o[0m
+[16.904s] [ 62%] [32mBuilding CXX object CMakeFiles/rl_lib.dir/src/ros_filter.cpp.o[0m
+[16.945s] [ 63%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/srv/_get_state_s.c.o[0m
+[17.549s] [ 63%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/srv/_set_datum_s.c.o[0m
+[17.989s] [ 64%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/srv/_set_pose_s.c.o[0m
+[18.338s] [ 65%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/srv/_toggle_filter_processing_s.c.o[0m
+[19.407s] [ 66%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/srv/_to_ll_s.c.o[0m
+[19.745s] [ 67%] [32mBuilding CXX object CMakeFiles/rl_lib.dir/src/ros_filter_utilities.cpp.o[0m
+[19.772s] [ 68%] [32m[1mLinking C shared library rosidl_generator_py/robot_localization/librobot_localization__rosidl_generator_py.so[0m
+[19.960s] [ 68%] Built target robot_localization__rosidl_generator_py
+[20.022s] [ 69%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/robot_localization/_robot_localization_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[21.333s] [ 70%] [32m[1mLinking C shared library rosidl_generator_py/robot_localization/robot_localization_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[21.532s] [ 70%] Built target robot_localization__rosidl_typesupport_fastrtps_c__pyext
+[21.638s] [ 70%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/robot_localization/_robot_localization_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[22.550s] [ 71%] [32m[1mLinking C shared library rosidl_generator_py/robot_localization/robot_localization_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[23.030s] [ 71%] Built target robot_localization__rosidl_typesupport_introspection_c__pyext
+[23.126s] [ 72%] [32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_localization/_robot_localization_s.ep.rosidl_typesupport_c.c.o[0m
+[24.732s] [ 73%] [32m[1mLinking C shared library rosidl_generator_py/robot_localization/robot_localization_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[25.124s] [ 73%] Built target robot_localization__rosidl_typesupport_c__pyext
+[25.157s] [ 74%] [32mBuilding CXX object CMakeFiles/rl_lib.dir/src/ros_robot_localization_listener.cpp.o[0m
+[32.926s] [ 75%] [32m[1mLinking CXX static library libgtest.a[0m
+[33.254s] [ 75%] Built target gtest
+[150.980s] [ 76%] [32m[1mLinking CXX shared library librl_lib.so[0m
+[153.042s] /usr/bin/ld: /home/starry1n/.local/geographiclib/usr/lib/x86_64-linux-gnu/libGeographic.a(Math.o): warning: relocation against `_ZGVZN13GeographicLib4Math4tandIeEET_S2_E8overflow' in read-only section `.text._ZN13GeographicLib4Math4tandIeEET_S2_[_ZN13GeographicLib4Math4tandIeEET_S2_]'
+[154.241s] /usr/bin/ld: /home/starry1n/.local/geographiclib/usr/lib/x86_64-linux-gnu/libGeographic.a(Geocentric.o): relocation R_X86_64_PC32 against symbol `_ZTVN13GeographicLib13GeographicErrE' can not be used when making a shared object; recompile with -fPIC
+[154.245s] /usr/bin/ld: final link failed: bad value
+[154.313s] collect2: error: ld returned 1 exit status
+[154.314s] gmake[2]: *** [CMakeFiles/rl_lib.dir/build.make:370：librl_lib.so] 错误 1
+[154.315s] gmake[1]: *** [CMakeFiles/Makefile2:659：CMakeFiles/rl_lib.dir/all] 错误 2
+[154.315s] gmake: *** [Makefile:146：all] 错误 2
+[154.320s] Invoked command in '/home/starry1n/WUTA-FSD/build/robot_localization' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/starry1n/.local/cmake-3.30.5/bin/cmake --build /home/starry1n/WUTA-FSD/build/robot_localization -- -j8 -l8

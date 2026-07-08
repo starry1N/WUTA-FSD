@@ -1,0 +1,1 @@
+/home/starry1n/WUTA-FSD/build/autoware_msgs/rosidl_generator_py/autoware_msgs/msg/_command.py

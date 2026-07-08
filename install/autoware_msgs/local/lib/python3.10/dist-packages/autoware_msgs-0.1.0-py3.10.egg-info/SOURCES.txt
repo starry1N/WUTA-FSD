@@ -1,0 +1,1 @@
+/home/starry1n/WUTA-FSD/build/autoware_msgs/ament_cmake_python/autoware_msgs/autoware_msgs.egg-info/SOURCES.txt

@@ -1,0 +1,1 @@
+/home/starry1n/WUTA-FSD/ros2_ws/src/common/autoware_msgs/msg/Waypoint.msg

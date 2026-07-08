@@ -1,0 +1,19 @@
+[  7%] [32mBuilding CXX object kiss_icp/core/CMakeFiles/kiss_icp_core.dir/Registration.cpp.o[0m
+[ 14%] [32mBuilding CXX object kiss_icp/metrics/CMakeFiles/kiss_icp_metrics.dir/Metrics.cpp.o[0m
+[ 21%] [32mBuilding CXX object kiss_icp/core/CMakeFiles/kiss_icp_core.dir/VoxelUtils.cpp.o[0m
+[ 28%] [32mBuilding CXX object kiss_icp/core/CMakeFiles/kiss_icp_core.dir/Preprocessing.cpp.o[0m
+[ 35%] [32mBuilding CXX object kiss_icp/core/CMakeFiles/kiss_icp_core.dir/VoxelHashMap.cpp.o[0m
+[ 42%] [32mBuilding CXX object kiss_icp/core/CMakeFiles/kiss_icp_core.dir/Threshold.cpp.o[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/kiss_icp_node.dir/rclcpp_components/node_main_kiss_icp_node.cpp.o[0m
+[ 57%] [32m[1mLinking CXX executable kiss_icp_node[0m
+[ 57%] Built target kiss_icp_node
+[ 64%] [32m[1mLinking CXX static library libkiss_icp_core.a[0m
+[ 64%] Built target kiss_icp_core
+[ 71%] [32mBuilding CXX object kiss_icp/pipeline/CMakeFiles/kiss_icp_pipeline.dir/KissICP.cpp.o[0m
+[ 78%] [32m[1mLinking CXX static library libkiss_icp_pipeline.a[0m
+[ 78%] Built target kiss_icp_pipeline
+[ 85%] [32mBuilding CXX object CMakeFiles/odometry_component.dir/src/OdometryServer.cpp.o[0m
+[ 92%] [32m[1mLinking CXX static library libkiss_icp_metrics.a[0m
+[ 92%] Built target kiss_icp_metrics
+[100%] [32m[1mLinking CXX shared library libodometry_component.so[0m
+[100%] Built target odometry_component

@@ -1,0 +1,8 @@
+[0.025s] Invoking command in '/home/starry1n/WUTA-FSD/build/kiss_icp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/starry1n/WUTA-FSD/ros2_ws/src/localization/kiss-icp/ros -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/starry1n/WUTA-FSD/install/kiss_icp
+[0.254s] [31mCMake Error at /home/starry1n/WUTA-FSD/build/kiss_icp/_deps/sophus-src/CMakeLists.txt:1 (cmake_minimum_required):
+[0.254s]   CMake 3.24 or higher is required.  You are running version 3.22.1
+[0.254s] 
+[0.254s] [0m
+[0.255s] -- Configuring incomplete, errors occurred!
+[0.255s] See also "/home/starry1n/WUTA-FSD/build/kiss_icp/CMakeFiles/CMakeOutput.log".
+[0.255s] Invoked command in '/home/starry1n/WUTA-FSD/build/kiss_icp' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/starry1n/WUTA-FSD/ros2_ws/src/localization/kiss-icp/ros -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/starry1n/WUTA-FSD/install/kiss_icp

@@ -1,0 +1,1134 @@
+[0.000000] (-) TimerEvent: {}
+[0.002740] (-) JobUnselected: {'identifier': 'autoware_msgs'}
+[0.002823] (-) JobUnselected: {'identifier': 'boundary_detector'}
+[0.002836] (-) JobUnselected: {'identifier': 'camera_detection'}
+[0.002846] (-) JobUnselected: {'identifier': 'cone_map_builder'}
+[0.003586] (-) JobUnselected: {'identifier': 'controller'}
+[0.003689] (-) JobUnselected: {'identifier': 'detection_fusion'}
+[0.003707] (-) JobUnselected: {'identifier': 'kiss_icp'}
+[0.003721] (-) JobUnselected: {'identifier': 'kiss_icp_wrapper'}
+[0.003734] (-) JobUnselected: {'identifier': 'lidar_detection'}
+[0.003746] (-) JobUnselected: {'identifier': 'localization_manager'}
+[0.003783] (-) JobUnselected: {'identifier': 'mission_manager'}
+[0.003802] (-) JobUnselected: {'identifier': 'ndt_localization'}
+[0.003814] (-) JobUnselected: {'identifier': 'path_generator'}
+[0.003825] (-) JobUnselected: {'identifier': 'wuta_msgs'}
+[0.003836] (-) JobUnselected: {'identifier': 'wuta_tools'}
+[0.003856] (robot_localization) JobQueued: {'identifier': 'robot_localization', 'dependencies': OrderedDict()}
+[0.003877] (robot_localization) JobStarted: {'identifier': 'robot_localization'}
+[0.018841] (robot_localization) JobProgress: {'identifier': 'robot_localization', 'progress': 'cmake'}
+[0.019484] (robot_localization) Command: {'cmd': ['/home/starry1n/.local/cmake-3.30.5/bin/cmake', '/home/starry1n/WUTA-FSD/ros2_ws/src/localization/robot_localization', '-DCMAKE_MODULE_PATH=/home/starry1n/.local/cmake-modules', '-DAMENT_CMAKE_SYMLINK_INSTALL=1', '-DCMAKE_INSTALL_PREFIX=/home/starry1n/WUTA-FSD/install/robot_localization'], 'cwd': '/home/starry1n/WUTA-FSD/build/robot_localization', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'starry1n'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIT_EDITOR', ':'), ('GIO_MODULE_DIR', '/home/starry1n/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('COPILOT_AGENT', '1'), ('HOME', '/home/starry1n'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.127.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/248/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/starry1n/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/248/usr/share/code/code'), ('MANAGERPID', '2346'), ('SYSTEMD_EXEC_PID', '2539'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '33935'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'starry1n'), ('JOURNAL_STREAM', '8:30748'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'starry1n'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('PATH', '/home/starry1n/.local/cmake-3.30.5/bin:/opt/ros/humble/bin:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/starry1n-virtual-machine:@/tmp/.ICE-unix/2500,unix/starry1n-virtual-machine:/tmp/.ICE-unix/2500'), ('GTK_EXE_PREFIX', '/snap/code/248/usr'), ('INVOCATION_ID', '3f060483e22545889e39750c3d6894e0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/248/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/starry1n/snap/code/248/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.Z530R3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3eb47c7222.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/starry1n/snap/code/248/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/starry1n/WUTA-FSD/build/robot_localization'), ('GIT_MERGE_AUTOEDIT', 'no'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'c0f392c2b7a52ce0c66991ce69f2be80'), ('XDG_DATA_DIRS', '/home/starry1n/snap/code/248/.local/share:/home/starry1n/snap/code/248:/snap/code/248/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/starry1n/.local/ros-overlay/opt/ros/humble:/home/starry1n/.local/geographiclib/usr::/opt/ros/humble')]), 'shell': False}
+[0.099892] (-) TimerEvent: {}
+[0.151336] (robot_localization) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.200213] (-) TimerEvent: {}
+[0.286418] (robot_localization) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.300374] (-) TimerEvent: {}
+[0.315064] (robot_localization) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.400717] (-) TimerEvent: {}
+[0.469288] (robot_localization) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.501053] (-) TimerEvent: {}
+[0.503947] (robot_localization) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.504347] (robot_localization) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.505107] (robot_localization) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.518762] (robot_localization) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.601810] (-) TimerEvent: {}
+[0.702589] (-) TimerEvent: {}
+[0.709081] (robot_localization) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.743079] (robot_localization) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.743946] (robot_localization) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.744646] (robot_localization) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.745425] (robot_localization) StdoutLine: {'line': b"-- robot_localization: You did not request a specific build type: selecting 'RelWithDebInfo'.\n"}
+[0.748236] (robot_localization) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.802853] (-) TimerEvent: {}
+[0.903468] (-) TimerEvent: {}
+[1.004342] (-) TimerEvent: {}
+[1.052974] (robot_localization) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter\n'}
+[1.104502] (-) TimerEvent: {}
+[1.183990] (robot_localization) StdoutLine: {'line': b'-- Override CMake install command with custom implementation using symlinks instead of copying resources\n'}
+[1.204760] (-) TimerEvent: {}
+[1.248010] (robot_localization) StdoutLine: {'line': b'-- Found angles: 1.15.0 (/opt/ros/humble/share/angles/cmake)\n'}
+[1.253371] (robot_localization) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.304999] (-) TimerEvent: {}
+[1.345344] (robot_localization) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.357808] (robot_localization) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.377831] (robot_localization) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.405268] (-) TimerEvent: {}
+[1.409035] (robot_localization) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.452953] (robot_localization) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.505403] (-) TimerEvent: {}
+[1.559086] (robot_localization) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.564010] (robot_localization) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.606461] (-) TimerEvent: {}
+[1.707512] (-) TimerEvent: {}
+[1.790349] (robot_localization) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")\n'}
+[1.807719] (-) TimerEvent: {}
+[1.847192] (robot_localization) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include\n'}
+[1.907920] (-) TimerEvent: {}
+[1.929478] (robot_localization) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.943867] (robot_localization) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[2.008127] (-) TimerEvent: {}
+[2.103063] (robot_localization) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[2.106894] (robot_localization) StdoutLine: {'line': b'-- Found Threads: TRUE\n'}
+[2.108327] (-) TimerEvent: {}
+[2.208954] (-) TimerEvent: {}
+[2.264468] (robot_localization) StdoutLine: {'line': b'-- Found diagnostic_msgs: 4.9.1 (/opt/ros/humble/share/diagnostic_msgs/cmake)\n'}
+[2.294080] (robot_localization) StdoutLine: {'line': b'-- Found diagnostic_updater: 4.0.7 (/home/starry1n/.local/ros-overlay/opt/ros/humble/share/diagnostic_updater/cmake)\n'}
+[2.306927] (robot_localization) StdoutLine: {'line': b'-- Found geographic_msgs: 1.0.6 (/home/starry1n/.local/ros-overlay/opt/ros/humble/share/geographic_msgs/cmake)\n'}
+[2.309152] (-) TimerEvent: {}
+[2.409702] (-) TimerEvent: {}
+[2.426109] (robot_localization) StdoutLine: {'line': b'-- Found message_filters: 4.3.18 (/opt/ros/humble/share/message_filters/cmake)\n'}
+[2.435989] (robot_localization) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.1 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[2.493575] (robot_localization) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[2.510016] (-) TimerEvent: {}
+[2.527955] (robot_localization) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[2.576027] (robot_localization) StdoutLine: {'line': b'-- Found std_srvs: 4.9.1 (/opt/ros/humble/share/std_srvs/cmake)\n'}
+[2.603826] (robot_localization) StdoutLine: {'line': b'-- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)\n'}
+[2.610203] (-) TimerEvent: {}
+[2.624978] (robot_localization) StdoutLine: {'line': b'-- Found tf2_eigen: 0.25.20 (/opt/ros/humble/share/tf2_eigen/cmake)\n'}
+[2.710490] (-) TimerEvent: {}
+[2.823271] (-) TimerEvent: {}
+[2.898203] (robot_localization) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[2.915839] (robot_localization) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[2.918956] (robot_localization) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0")\n'}
+[2.919484] (robot_localization) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[2.923925] (-) TimerEvent: {}
+[2.928647] (robot_localization) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at CMakeLists.txt:34 (find_package):\n'}
+[2.929152] (robot_localization) StderrLine: {'line': b'  Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake\n'}
+[2.929254] (robot_localization) StderrLine: {'line': b'  --help-policy CMP0167" for policy details.  Use the cmake_policy command to\n'}
+[2.929301] (robot_localization) StderrLine: {'line': b'  set the policy and suppress this warning.\n'}
+[2.929367] (robot_localization) StderrLine: {'line': b'\n'}
+[2.929514] (robot_localization) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[2.929610] (robot_localization) StderrLine: {'line': b'\x1b[0m\n'}
+[2.941592] (robot_localization) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found version "1.74.0")\n'}
+[2.945564] (robot_localization) StdoutLine: {'line': b'-- Found yaml_cpp_vendor: 8.0.2 (/opt/ros/humble/share/yaml_cpp_vendor/cmake)\n'}
+[2.954130] (robot_localization) StdoutLine: {'line': b'-- Found GeographicLib: /home/starry1n/.local/geographiclib/usr/include\n'}
+[3.026181] (-) TimerEvent: {}
+[3.126778] (-) TimerEvent: {}
+[3.227413] (-) TimerEvent: {}
+[3.327884] (-) TimerEvent: {}
+[3.428580] (-) TimerEvent: {}
+[3.529131] (-) TimerEvent: {}
+[3.630922] (-) TimerEvent: {}
+[3.731549] (-) TimerEvent: {}
+[3.833984] (-) TimerEvent: {}
+[3.934597] (-) TimerEvent: {}
+[3.996303] (robot_localization) StdoutLine: {'line': b'-- Found ament_cmake_cppcheck: 0.12.15 (/opt/ros/humble/share/ament_cmake_cppcheck/cmake)\n'}
+[4.000221] (robot_localization) StdoutLine: {'line': b'-- Found ament_cmake_cpplint: 0.12.15 (/opt/ros/humble/share/ament_cmake_cpplint/cmake)\n'}
+[4.005958] (robot_localization) StdoutLine: {'line': b'-- Found ament_cmake_uncrustify: 0.12.15 (/opt/ros/humble/share/ament_cmake_uncrustify/cmake)\n'}
+[4.011119] (robot_localization) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[4.034799] (-) TimerEvent: {}
+[4.137407] (-) TimerEvent: {}
+[4.238325] (-) TimerEvent: {}
+[4.339000] (-) TimerEvent: {}
+[4.439584] (-) TimerEvent: {}
+[4.540108] (-) TimerEvent: {}
+[4.641199] (-) TimerEvent: {}
+[4.742437] (-) TimerEvent: {}
+[4.842982] (-) TimerEvent: {}
+[4.943815] (-) TimerEvent: {}
+[5.045231] (-) TimerEvent: {}
+[5.146013] (-) TimerEvent: {}
+[5.246659] (-) TimerEvent: {}
+[5.347335] (-) TimerEvent: {}
+[5.447710] (-) TimerEvent: {}
+[5.548035] (-) TimerEvent: {}
+[5.614620] (robot_localization) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[5.648192] (-) TimerEvent: {}
+[5.748569] (-) TimerEvent: {}
+[5.849095] (-) TimerEvent: {}
+[5.918284] (robot_localization) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[5.922298] (robot_localization) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):\n'}
+[5.922502] (robot_localization) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[5.922548] (robot_localization) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[5.922581] (robot_localization) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[5.922611] (robot_localization) StderrLine: {'line': b'\n'}
+[5.922639] (robot_localization) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[5.922665] (robot_localization) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[5.922691] (robot_localization) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[5.922718] (robot_localization) StderrLine: {'line': b'  CMakeLists.txt:43 (rosidl_generate_interfaces)\n'}
+[5.922742] (robot_localization) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[5.922767] (robot_localization) StderrLine: {'line': b'\x1b[0m\n'}
+[5.940273] (robot_localization) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6")\n'}
+[5.941926] (robot_localization) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[5.942578] (robot_localization) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):\n'}
+[5.942899] (robot_localization) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[5.943004] (robot_localization) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[5.943070] (robot_localization) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[5.943164] (robot_localization) StderrLine: {'line': b'\n'}
+[5.943314] (robot_localization) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[5.943428] (robot_localization) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)\n'}
+[5.943555] (robot_localization) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[5.943612] (robot_localization) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[5.943664] (robot_localization) StderrLine: {'line': b'  CMakeLists.txt:43 (rosidl_generate_interfaces)\n'}
+[5.943740] (robot_localization) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[5.943786] (robot_localization) StderrLine: {'line': b'\x1b[0m\n'}
+[5.949251] (-) TimerEvent: {}
+[5.959685] (robot_localization) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):\n'}
+[5.959977] (robot_localization) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[5.960039] (robot_localization) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[5.960091] (robot_localization) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[5.960191] (robot_localization) StderrLine: {'line': b'\n'}
+[5.960249] (robot_localization) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[5.960365] (robot_localization) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)\n'}
+[5.960435] (robot_localization) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[5.960492] (robot_localization) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[5.960540] (robot_localization) StderrLine: {'line': b'  CMakeLists.txt:43 (rosidl_generate_interfaces)\n'}
+[5.960586] (robot_localization) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[5.960627] (robot_localization) StderrLine: {'line': b'\x1b[0m\n'}
+[5.964955] (robot_localization) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5")\n'}
+[5.965338] (robot_localization) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[5.965463] (robot_localization) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[5.965504] (robot_localization) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[5.982804] (robot_localization) StdoutLine: {'line': b'-- Found PythonExtra: .so\n'}
+[6.049372] (-) TimerEvent: {}
+[6.056329] (robot_localization) StdoutLine: {'line': b'-- Found ament_cmake_flake8: 0.12.15 (/opt/ros/humble/share/ament_cmake_flake8/cmake)\n'}
+[6.058026] (robot_localization) StdoutLine: {'line': b'-- Found ament_cmake_pep257: 0.12.15 (/opt/ros/humble/share/ament_cmake_pep257/cmake)\n'}
+[6.149509] (-) TimerEvent: {}
+[6.239331] (robot_localization) StdoutLine: {'line': b'-- Found ament_cmake_lint_cmake: 0.12.15 (/opt/ros/humble/share/ament_cmake_lint_cmake/cmake)\n'}
+[6.240618] (robot_localization) StdoutLine: {'line': b'-- Found launch_testing_ament_cmake: 1.0.14 (/opt/ros/humble/share/launch_testing_ament_cmake/cmake)\n'}
+[6.248390] (robot_localization) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):\n'}
+[6.248833] (robot_localization) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[6.249079] (robot_localization) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[6.249185] (robot_localization) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[6.249336] (robot_localization) StderrLine: {'line': b'\n'}
+[6.249409] (robot_localization) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[6.249470] (robot_localization) StderrLine: {'line': b'  /opt/ros/humble/share/launch_testing_ament_cmake/cmake/launch_testing_ament_cmake-extras.cmake:18 (find_package)\n'}
+[6.249519] (-) TimerEvent: {}
+[6.249674] (robot_localization) StderrLine: {'line': b'  /opt/ros/humble/share/launch_testing_ament_cmake/cmake/launch_testing_ament_cmakeConfig.cmake:41 (include)\n'}
+[6.249772] (robot_localization) StderrLine: {'line': b'  CMakeLists.txt:172 (find_package)\n'}
+[6.249834] (robot_localization) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[6.249888] (robot_localization) StderrLine: {'line': b'\x1b[0m\n'}
+[6.272404] (robot_localization) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):\n'}
+[6.272605] (robot_localization) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[6.272692] (robot_localization) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[6.272778] (robot_localization) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[6.272817] (robot_localization) StderrLine: {'line': b'\n'}
+[6.272846] (robot_localization) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[6.272873] (robot_localization) StderrLine: {'line': b'  /opt/ros/humble/share/launch_testing_ament_cmake/cmake/launch_testing_ament_cmake-extras.cmake:18 (find_package)\n'}
+[6.272900] (robot_localization) StderrLine: {'line': b'  /opt/ros/humble/share/launch_testing_ament_cmake/cmake/launch_testing_ament_cmakeConfig.cmake:41 (include)\n'}
+[6.272926] (robot_localization) StderrLine: {'line': b'  CMakeLists.txt:172 (find_package)\n'}
+[6.272951] (robot_localization) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[6.272982] (robot_localization) StderrLine: {'line': b'\x1b[0m\n'}
+[6.273818] (robot_localization) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[6.274262] (robot_localization) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[6.274333] (robot_localization) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[6.276208] (robot_localization) StdoutLine: {'line': b"-- Found gtest sources under '/opt/ros/humble/src/gtest_vendor': C++ tests using 'Google Test' will be built\n"}
+[6.311974] (robot_localization) StdoutLine: {'line': b'-- Configuring done (6.3s)\n'}
+[6.349672] (-) TimerEvent: {}
+[6.450034] (-) TimerEvent: {}
+[6.450478] (robot_localization) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[6.480704] (robot_localization) StdoutLine: {'line': b'-- Build files have been written to: /home/starry1n/WUTA-FSD/build/robot_localization\n'}
+[6.495451] (robot_localization) CommandEnded: {'returncode': 0}
+[6.496040] (robot_localization) JobProgress: {'identifier': 'robot_localization', 'progress': 'build'}
+[6.497622] (robot_localization) Command: {'cmd': ['/home/starry1n/.local/cmake-3.30.5/bin/cmake', '--build', '/home/starry1n/WUTA-FSD/build/robot_localization', '--', '-j8', '-l8'], 'cwd': '/home/starry1n/WUTA-FSD/build/robot_localization', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('AI_AGENT', 'github_copilot_vscode_agent'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'starry1n'), ('FONTCONFIG_PATH', '/etc/fonts'), ('GIT_EDITOR', ':'), ('GIO_MODULE_DIR', '/home/starry1n/snap/code/common/.cache/gio-modules'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('GTK_EXE_PREFIX_VSCODE_SNAP_ORIG', ''), ('GDK_BACKEND_VSCODE_SNAP_ORIG', ''), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('COPILOT_AGENT', '1'), ('HOME', '/home/starry1n'), ('CHROME_DESKTOP', 'code.desktop'), ('LOCPATH_VSCODE_SNAP_ORIG', ''), ('TERM_PROGRAM_VERSION', '1.127.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GTK_PATH', '/snap/code/248/usr/lib/x86_64-linux-gnu/gtk-3.0'), ('XDG_DATA_HOME_VSCODE_SNAP_ORIG', ''), ('GTK_IM_MODULE_FILE', '/home/starry1n/snap/code/common/.cache/immodules/immodules.cache'), ('GIO_LAUNCHED_DESKTOP_FILE', '/var/lib/snapd/desktop/applications/code_code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('GSETTINGS_SCHEMA_DIR_VSCODE_SNAP_ORIG', ''), ('VSCODE_GIT_ASKPASS_MAIN', '/snap/code/248/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/snap/code/248/usr/share/code/code'), ('MANAGERPID', '2346'), ('SYSTEMD_EXEC_PID', '2539'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '33935'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'starry1n'), ('JOURNAL_STREAM', '8:30748'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_CONFIG_DIRS_VSCODE_SNAP_ORIG', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('XDG_SESSION_CLASS', 'user'), ('XDG_DATA_DIRS_VSCODE_SNAP_ORIG', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('USERNAME', 'starry1n'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('FC_FONTATIONS', '1'), ('ROS_LOCALHOST_ONLY', '0'), ('HISTCONTROL', 'ignorespace'), ('PATH', '/home/starry1n/.local/cmake-3.30.5/bin:/opt/ros/humble/bin:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/starry1n/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/starry1n-virtual-machine:@/tmp/.ICE-unix/2500,unix/starry1n-virtual-machine:/tmp/.ICE-unix/2500'), ('GTK_EXE_PREFIX', '/snap/code/248/usr'), ('INVOCATION_ID', '3f060483e22545889e39750c3d6894e0'), ('XDG_MENU_PREFIX', 'gnome-'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LOCPATH', '/snap/code/248/usr/lib/locale'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('GIO_MODULE_DIR_VSCODE_SNAP_ORIG', ''), ('XDG_DATA_HOME', '/home/starry1n/snap/code/248/.local/share'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.Z530R3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-3eb47c7222.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/starry1n/snap/code/248/.local/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/opt/ros/humble'), ('DEBIAN_FRONTEND', 'noninteractive'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('NO_AT_BRIDGE', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('GTK_PATH_VSCODE_SNAP_ORIG', ''), ('FONTCONFIG_FILE', '/etc/fonts/fonts.conf'), ('GTK_IM_MODULE_FILE_VSCODE_SNAP_ORIG', ''), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/starry1n/WUTA-FSD/build/robot_localization'), ('GIT_MERGE_AUTOEDIT', 'no'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('COPILOT_DEBUG_NONCE', 'c0f392c2b7a52ce0c66991ce69f2be80'), ('XDG_DATA_DIRS', '/home/starry1n/snap/code/248/.local/share:/home/starry1n/snap/code/248:/snap/code/248/usr/share:/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/starry1n/.local/ros-overlay/opt/ros/humble:/home/starry1n/.local/geographiclib/usr::/opt/ros/humble')]), 'shell': False}
+[6.528591] (robot_localization) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating Rust code for ROS interfaces\x1b[0m\n'}
+[6.538086] (robot_localization) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_symlink_robot_localization\n'}
+[6.547967] (robot_localization) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[6.550894] (-) TimerEvent: {}
+[6.559924] (robot_localization) StdoutLine: {'line': b'[  3%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[6.560873] (robot_localization) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o\x1b[0m\n'}
+[6.562424] (robot_localization) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o\x1b[0m\n'}
+[6.651135] (-) TimerEvent: {}
+[6.752197] (-) TimerEvent: {}
+[6.754314] (robot_localization) StdoutLine: {'line': b'running egg_info\n'}
+[6.754829] (robot_localization) StdoutLine: {'line': b'creating robot_localization.egg-info\n'}
+[6.754908] (robot_localization) StdoutLine: {'line': b'writing robot_localization.egg-info/PKG-INFO\n'}
+[6.754960] (robot_localization) StdoutLine: {'line': b'writing dependency_links to robot_localization.egg-info/dependency_links.txt\n'}
+[6.755027] (robot_localization) StdoutLine: {'line': b'writing top-level names to robot_localization.egg-info/top_level.txt\n'}
+[6.755074] (robot_localization) StdoutLine: {'line': b"writing manifest file 'robot_localization.egg-info/SOURCES.txt'\n"}
+[6.758236] (robot_localization) StdoutLine: {'line': b"reading manifest file 'robot_localization.egg-info/SOURCES.txt'\n"}
+[6.758482] (robot_localization) StdoutLine: {'line': b"writing manifest file 'robot_localization.egg-info/SOURCES.txt'\n"}
+[6.785120] (robot_localization) StdoutLine: {'line': b'[  5%] Built target robot_localization__rs\n'}
+[6.787642] (robot_localization) StdoutLine: {'line': b'[  5%] Built target ament_cmake_python_build_robot_localization_egg\n'}
+[6.852379] (-) TimerEvent: {}
+[6.954667] (-) TimerEvent: {}
+[7.055125] (-) TimerEvent: {}
+[7.075232] (robot_localization) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/srv/detail/from_ll__functions.c.o\x1b[0m\n'}
+[7.077323] (robot_localization) StdoutLine: {'line': b'[  6%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/srv/detail/get_state__functions.c.o\x1b[0m\n'}
+[7.081244] (robot_localization) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/srv/detail/set_datum__functions.c.o\x1b[0m\n'}
+[7.090891] (robot_localization) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/srv/detail/toggle_filter_processing__functions.c.o\x1b[0m\n'}
+[7.091270] (robot_localization) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/srv/detail/set_pose__functions.c.o\x1b[0m\n'}
+[7.155248] (-) TimerEvent: {}
+[7.216255] (robot_localization) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_c.dir/rosidl_generator_c/robot_localization/srv/detail/to_ll__functions.c.o\x1b[0m\n'}
+[7.250575] (robot_localization) StdoutLine: {'line': b'[ 10%] Built target robot_localization__cpp\n'}
+[7.255362] (-) TimerEvent: {}
+[7.260614] (robot_localization) StdoutLine: {'line': b'[ 11%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[7.269743] (robot_localization) StdoutLine: {'line': b'[ 11%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[7.293332] (robot_localization) StdoutLine: {'line': b'[ 12%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[7.355523] (-) TimerEvent: {}
+[7.421412] (robot_localization) StdoutLine: {'line': b'[ 13%] \x1b[32m\x1b[1mLinking C shared library librobot_localization__rosidl_generator_c.so\x1b[0m\n'}
+[7.455678] (-) TimerEvent: {}
+[7.474869] (robot_localization) StdoutLine: {'line': b'[ 13%] Built target robot_localization__rosidl_generator_c\n'}
+[7.485008] (robot_localization) StdoutLine: {'line': b'[ 13%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[7.486796] (robot_localization) StdoutLine: {'line': b'[ 14%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[7.491228] (robot_localization) StdoutLine: {'line': b'[ 15%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[7.496756] (robot_localization) StdoutLine: {'line': b'[ 16%] \x1b[32m\x1b[1mLinking CXX static library libgtest_main.a\x1b[0m\n'}
+[7.555851] (-) TimerEvent: {}
+[7.602707] (robot_localization) StdoutLine: {'line': b'[ 16%] Built target gtest_main\n'}
+[7.657225] (-) TimerEvent: {}
+[7.736078] (robot_localization) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/srv/from_ll__type_support.cpp.o\x1b[0m\n'}
+[7.741793] (robot_localization) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/srv/get_state__type_support.cpp.o\x1b[0m\n'}
+[7.757445] (-) TimerEvent: {}
+[7.796609] (robot_localization) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/srv/detail/from_ll__type_support.cpp.o\x1b[0m\n'}
+[7.857553] (-) TimerEvent: {}
+[7.959271] (-) TimerEvent: {}
+[7.966431] (robot_localization) StdoutLine: {'line': b'[ 19%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/srv/detail/dds_fastrtps/from_ll__type_support.cpp.o\x1b[0m\n'}
+[8.059455] (-) TimerEvent: {}
+[8.114630] (robot_localization) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/srv/detail/dds_fastrtps/get_state__type_support.cpp.o\x1b[0m\n'}
+[8.116003] (robot_localization) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/srv/detail/from_ll__type_support_c.cpp.o\x1b[0m\n'}
+[8.116176] (robot_localization) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/srv/detail/from_ll__type_support.c.o\x1b[0m\n'}
+[8.135204] (robot_localization) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/srv/from_ll__type_support.cpp.o\x1b[0m\n'}
+[8.159563] (-) TimerEvent: {}
+[8.181200] (robot_localization) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/srv/get_state__type_support.cpp.o\x1b[0m\n'}
+[8.207238] (robot_localization) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/srv/set_datum__type_support.cpp.o\x1b[0m\n'}
+[8.224209] (robot_localization) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/srv/detail/get_state__type_support.c.o\x1b[0m\n'}
+[8.225489] (robot_localization) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/srv/detail/get_state__type_support.cpp.o\x1b[0m\n'}
+[8.242296] (robot_localization) StdoutLine: {'line': b'[ 27%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/srv/set_datum__type_support.cpp.o\x1b[0m\n'}
+[8.259691] (-) TimerEvent: {}
+[8.291360] (robot_localization) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/srv/set_pose__type_support.cpp.o\x1b[0m\n'}
+[8.335184] (robot_localization) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/srv/toggle_filter_processing__type_support.cpp.o\x1b[0m\n'}
+[8.350707] (robot_localization) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_c.dir/rosidl_typesupport_c/robot_localization/srv/to_ll__type_support.cpp.o\x1b[0m\n'}
+[8.353869] (robot_localization) StdoutLine: {'line': b'[ 31%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/srv/detail/set_datum__type_support.c.o\x1b[0m\n'}
+[8.359801] (-) TimerEvent: {}
+[8.400003] (robot_localization) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/srv/detail/set_pose__type_support.c.o\x1b[0m\n'}
+[8.409306] (robot_localization) StdoutLine: {'line': b'[ 33%] \x1b[32m\x1b[1mLinking CXX shared library librobot_localization__rosidl_typesupport_c.so\x1b[0m\n'}
+[8.412130] (robot_localization) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/srv/detail/get_state__type_support_c.cpp.o\x1b[0m\n'}
+[8.459950] (-) TimerEvent: {}
+[8.469500] (robot_localization) StdoutLine: {'line': b'[ 34%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/srv/set_pose__type_support.cpp.o\x1b[0m\n'}
+[8.469788] (robot_localization) StdoutLine: {'line': b'[ 34%] Built target robot_localization__rosidl_typesupport_c\n'}
+[8.476285] (robot_localization) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/srv/detail/toggle_filter_processing__type_support.c.o\x1b[0m\n'}
+[8.476828] (robot_localization) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/srv/detail/set_datum__type_support_c.cpp.o\x1b[0m\n'}
+[8.487370] (robot_localization) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/srv/detail/set_pose__type_support_c.cpp.o\x1b[0m\n'}
+[8.532744] (robot_localization) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robot_localization/srv/detail/to_ll__type_support.c.o\x1b[0m\n'}
+[8.560057] (-) TimerEvent: {}
+[8.617617] (robot_localization) StdoutLine: {'line': b'[ 39%] \x1b[32m\x1b[1mLinking C shared library librobot_localization__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[8.664241] (robot_localization) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/srv/detail/dds_fastrtps/set_datum__type_support.cpp.o\x1b[0m\n'}
+[8.664505] (-) TimerEvent: {}
+[8.701332] (robot_localization) StdoutLine: {'line': b'[ 40%] Built target robot_localization__rosidl_typesupport_introspection_c\n'}
+[8.719950] (robot_localization) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/srv/toggle_filter_processing__type_support.cpp.o\x1b[0m\n'}
+[8.761205] (robot_localization) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robot_localization/srv/to_ll__type_support.cpp.o\x1b[0m\n'}
+[8.764605] (-) TimerEvent: {}
+[8.810403] (robot_localization) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/srv/detail/set_datum__type_support.cpp.o\x1b[0m\n'}
+[8.864769] (-) TimerEvent: {}
+[8.894283] (robot_localization) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/srv/detail/toggle_filter_processing__type_support_c.cpp.o\x1b[0m\n'}
+[8.896663] (robot_localization) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/srv/detail/dds_fastrtps/set_pose__type_support.cpp.o\x1b[0m\n'}
+[8.965588] (-) TimerEvent: {}
+[8.975875] (robot_localization) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robot_localization/srv/detail/to_ll__type_support_c.cpp.o\x1b[0m\n'}
+[9.067212] (-) TimerEvent: {}
+[9.124954] (robot_localization) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/srv/detail/dds_fastrtps/toggle_filter_processing__type_support.cpp.o\x1b[0m\n'}
+[9.167622] (-) TimerEvent: {}
+[9.238627] (robot_localization) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robot_localization/srv/detail/dds_fastrtps/to_ll__type_support.cpp.o\x1b[0m\n'}
+[9.239683] (robot_localization) StdoutLine: {'line': b'[ 49%] \x1b[32m\x1b[1mLinking CXX shared library librobot_localization__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[9.267729] (-) TimerEvent: {}
+[9.323687] (robot_localization) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/srv/detail/set_pose__type_support.cpp.o\x1b[0m\n'}
+[9.333604] (robot_localization) StdoutLine: {'line': b'[ 50%] Built target robot_localization__rosidl_typesupport_cpp\n'}
+[9.344968] (robot_localization) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/srv/detail/toggle_filter_processing__type_support.cpp.o\x1b[0m\n'}
+[9.365827] (robot_localization) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/robot_localization__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robot_localization/srv/detail/to_ll__type_support.cpp.o\x1b[0m\n'}
+[9.373255] (-) TimerEvent: {}
+[9.473679] (-) TimerEvent: {}
+[9.486614] (robot_localization) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/rl_lib.dir/src/ekf.cpp.o\x1b[0m\n'}
+[9.525405] (robot_localization) StdoutLine: {'line': b'[ 53%] \x1b[32m\x1b[1mLinking CXX shared library librobot_localization__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[9.573781] (-) TimerEvent: {}
+[9.674118] (-) TimerEvent: {}
+[9.677278] (robot_localization) StdoutLine: {'line': b'[ 53%] Built target robot_localization__rosidl_typesupport_fastrtps_c\n'}
+[9.679532] (robot_localization) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/rl_lib.dir/src/ukf.cpp.o\x1b[0m\n'}
+[9.688790] (robot_localization) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/rl_lib.dir/src/filter_base.cpp.o\x1b[0m\n'}
+[9.774247] (-) TimerEvent: {}
+[9.779567] (robot_localization) StdoutLine: {'line': b'[ 56%] \x1b[32m\x1b[1mLinking CXX shared library librobot_localization__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[9.839301] (robot_localization) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/rl_lib.dir/src/filter_utilities.cpp.o\x1b[0m\n'}
+[9.866294] (robot_localization) StdoutLine: {'line': b'[ 58%] \x1b[32mBuilding CXX object CMakeFiles/rl_lib.dir/src/navsat_transform.cpp.o\x1b[0m\n'}
+[9.874402] (-) TimerEvent: {}
+[9.888549] (robot_localization) StdoutLine: {'line': b'[ 59%] \x1b[32m\x1b[1mLinking CXX shared library librobot_localization__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[9.973524] (robot_localization) StdoutLine: {'line': b'[ 59%] Built target robot_localization__rosidl_typesupport_fastrtps_cpp\n'}
+[9.974467] (-) TimerEvent: {}
+[9.981073] (robot_localization) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/rl_lib.dir/src/robot_localization_estimator.cpp.o\x1b[0m\n'}
+[9.992784] (robot_localization) StdoutLine: {'line': b'[ 60%] Built target robot_localization__rosidl_typesupport_introspection_cpp\n'}
+[9.993087] (robot_localization) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/rl_lib.dir/src/ros_filter.cpp.o\x1b[0m\n'}
+[10.074623] (-) TimerEvent: {}
+[10.176632] (-) TimerEvent: {}
+[10.283661] (-) TimerEvent: {}
+[10.384107] (-) TimerEvent: {}
+[10.485657] (-) TimerEvent: {}
+[10.588703] (-) TimerEvent: {}
+[10.689211] (-) TimerEvent: {}
+[10.790598] (-) TimerEvent: {}
+[10.892242] (-) TimerEvent: {}
+[10.992866] (-) TimerEvent: {}
+[11.093351] (-) TimerEvent: {}
+[11.193735] (-) TimerEvent: {}
+[11.297324] (-) TimerEvent: {}
+[11.398179] (-) TimerEvent: {}
+[11.421755] (robot_localization) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/rl_lib.dir/src/ros_filter_utilities.cpp.o\x1b[0m\n'}
+[11.498306] (-) TimerEvent: {}
+[11.605076] (-) TimerEvent: {}
+[11.705419] (-) TimerEvent: {}
+[11.805858] (-) TimerEvent: {}
+[11.907179] (-) TimerEvent: {}
+[12.015320] (-) TimerEvent: {}
+[12.115769] (-) TimerEvent: {}
+[12.216207] (-) TimerEvent: {}
+[12.318294] (-) TimerEvent: {}
+[12.420394] (-) TimerEvent: {}
+[12.520833] (-) TimerEvent: {}
+[12.621131] (-) TimerEvent: {}
+[12.723213] (-) TimerEvent: {}
+[12.825440] (-) TimerEvent: {}
+[12.930244] (-) TimerEvent: {}
+[13.030648] (-) TimerEvent: {}
+[13.136204] (-) TimerEvent: {}
+[13.236521] (-) TimerEvent: {}
+[13.336882] (-) TimerEvent: {}
+[13.437457] (-) TimerEvent: {}
+[13.538559] (-) TimerEvent: {}
+[13.641255] (-) TimerEvent: {}
+[13.741685] (-) TimerEvent: {}
+[13.842127] (-) TimerEvent: {}
+[13.942544] (-) TimerEvent: {}
+[14.042845] (-) TimerEvent: {}
+[14.144245] (-) TimerEvent: {}
+[14.245344] (-) TimerEvent: {}
+[14.345947] (-) TimerEvent: {}
+[14.446440] (-) TimerEvent: {}
+[14.548540] (-) TimerEvent: {}
+[14.648965] (-) TimerEvent: {}
+[14.749309] (-) TimerEvent: {}
+[14.852249] (-) TimerEvent: {}
+[14.952662] (-) TimerEvent: {}
+[15.053010] (-) TimerEvent: {}
+[15.153619] (-) TimerEvent: {}
+[15.254257] (-) TimerEvent: {}
+[15.359424] (-) TimerEvent: {}
+[15.460472] (-) TimerEvent: {}
+[15.484742] (robot_localization) StdoutLine: {'line': b'[ 62%] \x1b[32mBuilding CXX object CMakeFiles/rl_lib.dir/src/ros_robot_localization_listener.cpp.o\x1b[0m\n'}
+[15.560587] (-) TimerEvent: {}
+[15.662381] (-) TimerEvent: {}
+[15.763011] (-) TimerEvent: {}
+[15.864986] (-) TimerEvent: {}
+[15.985561] (-) TimerEvent: {}
+[16.086310] (-) TimerEvent: {}
+[16.189634] (-) TimerEvent: {}
+[16.290002] (-) TimerEvent: {}
+[16.390516] (-) TimerEvent: {}
+[16.414311] (robot_localization) StdoutLine: {'line': b'[ 62%] Built target robot_localization\n'}
+[16.437887] (robot_localization) StdoutLine: {'line': b'[ 63%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[16.490619] (-) TimerEvent: {}
+[16.594239] (-) TimerEvent: {}
+[16.694770] (-) TimerEvent: {}
+[16.795195] (-) TimerEvent: {}
+[16.896239] (-) TimerEvent: {}
+[16.996904] (-) TimerEvent: {}
+[17.098673] (-) TimerEvent: {}
+[17.200252] (-) TimerEvent: {}
+[17.302691] (-) TimerEvent: {}
+[17.323912] (robot_localization) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX static library libgtest.a\x1b[0m\n'}
+[17.402811] (-) TimerEvent: {}
+[17.454290] (robot_localization) StdoutLine: {'line': b'[ 64%] Built target robot_localization__py\n'}
+[17.459390] (robot_localization) StdoutLine: {'line': b'[ 64%] Built target gtest\n'}
+[17.494802] (robot_localization) StdoutLine: {'line': b'[ 65%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/srv/_get_state_s.c.o\x1b[0m\n'}
+[17.497052] (robot_localization) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/srv/_from_ll_s.c.o\x1b[0m\n'}
+[17.502924] (-) TimerEvent: {}
+[17.603220] (-) TimerEvent: {}
+[17.703572] (-) TimerEvent: {}
+[17.775025] (robot_localization) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/srv/_set_datum_s.c.o\x1b[0m\n'}
+[17.784261] (robot_localization) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/srv/_set_pose_s.c.o\x1b[0m\n'}
+[17.807255] (-) TimerEvent: {}
+[17.813186] (robot_localization) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/srv/_toggle_filter_processing_s.c.o\x1b[0m\n'}
+[17.907380] (-) TimerEvent: {}
+[17.981352] (robot_localization) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_generator_py.dir/rosidl_generator_py/robot_localization/srv/_to_ll_s.c.o\x1b[0m\n'}
+[18.007495] (-) TimerEvent: {}
+[18.107860] (-) TimerEvent: {}
+[18.133229] (robot_localization) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/robot_localization/librobot_localization__rosidl_generator_py.so\x1b[0m\n'}
+[18.182454] (robot_localization) StdoutLine: {'line': b'[ 70%] Built target robot_localization__rosidl_generator_py\n'}
+[18.197753] (robot_localization) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/robot_localization/_robot_localization_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[18.200617] (robot_localization) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/robot_localization/_robot_localization_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[18.209253] (-) TimerEvent: {}
+[18.217967] (robot_localization) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding C object CMakeFiles/robot_localization__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/robot_localization/_robot_localization_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[18.309398] (-) TimerEvent: {}
+[18.409827] (-) TimerEvent: {}
+[18.510189] (-) TimerEvent: {}
+[18.523199] (robot_localization) StdoutLine: {'line': b'[ 73%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/robot_localization/robot_localization_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[18.566318] (robot_localization) StdoutLine: {'line': b'[ 74%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/robot_localization/robot_localization_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[18.582050] (robot_localization) StdoutLine: {'line': b'[ 74%] Built target robot_localization__rosidl_typesupport_c__pyext\n'}
+[18.609257] (robot_localization) StdoutLine: {'line': b'[ 75%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/robot_localization/robot_localization_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\x1b[0m\n'}
+[18.611170] (-) TimerEvent: {}
+[18.613039] (robot_localization) StdoutLine: {'line': b'[ 75%] Built target robot_localization__rosidl_typesupport_introspection_c__pyext\n'}
+[18.649759] (robot_localization) StdoutLine: {'line': b'[ 75%] Built target robot_localization__rosidl_typesupport_fastrtps_c__pyext\n'}
+[18.711678] (-) TimerEvent: {}
+[18.812500] (-) TimerEvent: {}
+[18.913044] (-) TimerEvent: {}
+[19.013398] (-) TimerEvent: {}
+[19.114079] (-) TimerEvent: {}
+[19.214833] (-) TimerEvent: {}
+[19.315641] (-) TimerEvent: {}
+[19.416308] (-) TimerEvent: {}
+[19.517252] (-) TimerEvent: {}
+[19.617833] (-) TimerEvent: {}
+[19.718262] (-) TimerEvent: {}
+[19.818647] (-) TimerEvent: {}
+[19.919534] (-) TimerEvent: {}
+[20.019944] (-) TimerEvent: {}
+[20.120500] (-) TimerEvent: {}
+[20.220912] (-) TimerEvent: {}
+[20.321269] (-) TimerEvent: {}
+[20.421700] (-) TimerEvent: {}
+[20.522244] (-) TimerEvent: {}
+[20.622667] (-) TimerEvent: {}
+[20.723364] (-) TimerEvent: {}
+[20.823813] (-) TimerEvent: {}
+[20.924653] (-) TimerEvent: {}
+[21.025319] (-) TimerEvent: {}
+[21.125870] (-) TimerEvent: {}
+[21.245631] (-) TimerEvent: {}
+[21.346440] (-) TimerEvent: {}
+[21.446793] (-) TimerEvent: {}
+[21.547208] (-) TimerEvent: {}
+[21.648256] (-) TimerEvent: {}
+[21.749101] (-) TimerEvent: {}
+[21.850048] (-) TimerEvent: {}
+[21.950513] (-) TimerEvent: {}
+[22.051508] (-) TimerEvent: {}
+[22.151955] (-) TimerEvent: {}
+[22.252355] (-) TimerEvent: {}
+[22.352716] (-) TimerEvent: {}
+[22.453353] (-) TimerEvent: {}
+[22.554541] (-) TimerEvent: {}
+[22.655087] (-) TimerEvent: {}
+[22.755502] (-) TimerEvent: {}
+[22.855969] (-) TimerEvent: {}
+[22.956361] (-) TimerEvent: {}
+[23.056863] (-) TimerEvent: {}
+[23.157282] (-) TimerEvent: {}
+[23.258006] (-) TimerEvent: {}
+[23.358486] (-) TimerEvent: {}
+[23.458810] (-) TimerEvent: {}
+[23.559198] (-) TimerEvent: {}
+[23.659577] (-) TimerEvent: {}
+[23.760001] (-) TimerEvent: {}
+[23.860497] (-) TimerEvent: {}
+[23.960957] (-) TimerEvent: {}
+[24.061367] (-) TimerEvent: {}
+[24.161739] (-) TimerEvent: {}
+[24.262255] (-) TimerEvent: {}
+[24.362829] (-) TimerEvent: {}
+[24.463306] (-) TimerEvent: {}
+[24.563759] (-) TimerEvent: {}
+[24.664399] (-) TimerEvent: {}
+[24.765333] (-) TimerEvent: {}
+[24.865856] (-) TimerEvent: {}
+[24.966385] (-) TimerEvent: {}
+[25.066837] (-) TimerEvent: {}
+[25.167302] (-) TimerEvent: {}
+[25.267756] (-) TimerEvent: {}
+[25.368218] (-) TimerEvent: {}
+[25.468587] (-) TimerEvent: {}
+[25.568933] (-) TimerEvent: {}
+[25.669276] (-) TimerEvent: {}
+[25.770123] (-) TimerEvent: {}
+[25.870733] (-) TimerEvent: {}
+[25.971373] (-) TimerEvent: {}
+[26.071952] (-) TimerEvent: {}
+[26.172482] (-) TimerEvent: {}
+[26.272905] (-) TimerEvent: {}
+[26.373333] (-) TimerEvent: {}
+[26.473905] (-) TimerEvent: {}
+[26.574484] (-) TimerEvent: {}
+[26.675128] (-) TimerEvent: {}
+[26.775724] (-) TimerEvent: {}
+[26.876288] (-) TimerEvent: {}
+[26.976824] (-) TimerEvent: {}
+[27.077292] (-) TimerEvent: {}
+[27.177810] (-) TimerEvent: {}
+[27.278272] (-) TimerEvent: {}
+[27.378702] (-) TimerEvent: {}
+[27.479653] (-) TimerEvent: {}
+[27.580140] (-) TimerEvent: {}
+[27.681377] (-) TimerEvent: {}
+[27.782231] (-) TimerEvent: {}
+[27.883062] (-) TimerEvent: {}
+[27.983624] (-) TimerEvent: {}
+[28.084281] (-) TimerEvent: {}
+[28.186330] (-) TimerEvent: {}
+[28.287197] (-) TimerEvent: {}
+[28.387554] (-) TimerEvent: {}
+[28.488038] (-) TimerEvent: {}
+[28.589018] (-) TimerEvent: {}
+[28.689489] (-) TimerEvent: {}
+[28.789953] (-) TimerEvent: {}
+[28.891408] (-) TimerEvent: {}
+[28.992774] (-) TimerEvent: {}
+[29.093169] (-) TimerEvent: {}
+[29.193590] (-) TimerEvent: {}
+[29.294085] (-) TimerEvent: {}
+[29.394637] (-) TimerEvent: {}
+[29.495043] (-) TimerEvent: {}
+[29.602104] (-) TimerEvent: {}
+[29.706615] (-) TimerEvent: {}
+[29.808492] (-) TimerEvent: {}
+[29.909887] (-) TimerEvent: {}
+[30.010376] (-) TimerEvent: {}
+[30.111021] (-) TimerEvent: {}
+[30.211722] (-) TimerEvent: {}
+[30.312509] (-) TimerEvent: {}
+[30.413506] (-) TimerEvent: {}
+[30.514044] (-) TimerEvent: {}
+[30.614588] (-) TimerEvent: {}
+[30.715437] (-) TimerEvent: {}
+[30.817269] (-) TimerEvent: {}
+[30.917917] (-) TimerEvent: {}
+[31.018851] (-) TimerEvent: {}
+[31.119372] (-) TimerEvent: {}
+[31.219852] (-) TimerEvent: {}
+[31.320391] (-) TimerEvent: {}
+[31.420917] (-) TimerEvent: {}
+[31.521483] (-) TimerEvent: {}
+[31.621948] (-) TimerEvent: {}
+[31.722610] (-) TimerEvent: {}
+[31.823865] (-) TimerEvent: {}
+[31.925013] (-) TimerEvent: {}
+[32.025582] (-) TimerEvent: {}
+[32.126756] (-) TimerEvent: {}
+[32.227243] (-) TimerEvent: {}
+[32.327924] (-) TimerEvent: {}
+[32.428683] (-) TimerEvent: {}
+[32.529215] (-) TimerEvent: {}
+[32.629952] (-) TimerEvent: {}
+[32.730501] (-) TimerEvent: {}
+[32.832020] (-) TimerEvent: {}
+[32.932803] (-) TimerEvent: {}
+[33.033835] (-) TimerEvent: {}
+[33.134612] (-) TimerEvent: {}
+[33.234988] (-) TimerEvent: {}
+[33.335383] (-) TimerEvent: {}
+[33.435797] (-) TimerEvent: {}
+[33.536956] (-) TimerEvent: {}
+[33.637974] (-) TimerEvent: {}
+[33.739007] (-) TimerEvent: {}
+[33.840280] (-) TimerEvent: {}
+[33.940980] (-) TimerEvent: {}
+[34.041994] (-) TimerEvent: {}
+[34.143671] (-) TimerEvent: {}
+[34.245604] (-) TimerEvent: {}
+[34.346944] (-) TimerEvent: {}
+[34.447618] (-) TimerEvent: {}
+[34.548326] (-) TimerEvent: {}
+[34.649066] (-) TimerEvent: {}
+[34.750161] (-) TimerEvent: {}
+[34.850562] (-) TimerEvent: {}
+[34.951398] (-) TimerEvent: {}
+[35.052534] (-) TimerEvent: {}
+[35.153054] (-) TimerEvent: {}
+[35.253445] (-) TimerEvent: {}
+[35.353988] (-) TimerEvent: {}
+[35.454483] (-) TimerEvent: {}
+[35.555015] (-) TimerEvent: {}
+[35.655448] (-) TimerEvent: {}
+[35.758059] (-) TimerEvent: {}
+[35.858791] (-) TimerEvent: {}
+[35.959458] (-) TimerEvent: {}
+[36.060077] (-) TimerEvent: {}
+[36.160541] (-) TimerEvent: {}
+[36.261567] (-) TimerEvent: {}
+[36.363497] (-) TimerEvent: {}
+[36.463899] (-) TimerEvent: {}
+[36.564968] (-) TimerEvent: {}
+[36.665655] (-) TimerEvent: {}
+[36.767264] (-) TimerEvent: {}
+[36.867940] (-) TimerEvent: {}
+[36.968710] (-) TimerEvent: {}
+[37.069240] (-) TimerEvent: {}
+[37.169863] (-) TimerEvent: {}
+[37.273984] (-) TimerEvent: {}
+[37.374469] (-) TimerEvent: {}
+[37.475305] (-) TimerEvent: {}
+[37.576229] (-) TimerEvent: {}
+[37.676782] (-) TimerEvent: {}
+[37.777126] (-) TimerEvent: {}
+[37.877591] (-) TimerEvent: {}
+[37.978062] (-) TimerEvent: {}
+[38.078467] (-) TimerEvent: {}
+[38.178997] (-) TimerEvent: {}
+[38.279529] (-) TimerEvent: {}
+[38.380025] (-) TimerEvent: {}
+[38.480476] (-) TimerEvent: {}
+[38.581048] (-) TimerEvent: {}
+[38.682856] (-) TimerEvent: {}
+[38.783776] (-) TimerEvent: {}
+[38.884323] (-) TimerEvent: {}
+[38.984765] (-) TimerEvent: {}
+[39.085086] (-) TimerEvent: {}
+[39.185432] (-) TimerEvent: {}
+[39.285750] (-) TimerEvent: {}
+[39.386306] (-) TimerEvent: {}
+[39.487121] (-) TimerEvent: {}
+[39.588182] (-) TimerEvent: {}
+[39.688797] (-) TimerEvent: {}
+[39.789324] (-) TimerEvent: {}
+[39.889680] (-) TimerEvent: {}
+[39.990408] (-) TimerEvent: {}
+[40.090781] (-) TimerEvent: {}
+[40.191236] (-) TimerEvent: {}
+[40.291775] (-) TimerEvent: {}
+[40.392467] (-) TimerEvent: {}
+[40.492985] (-) TimerEvent: {}
+[40.593532] (-) TimerEvent: {}
+[40.694050] (-) TimerEvent: {}
+[40.794634] (-) TimerEvent: {}
+[40.895431] (-) TimerEvent: {}
+[40.996152] (-) TimerEvent: {}
+[41.097274] (-) TimerEvent: {}
+[41.199307] (-) TimerEvent: {}
+[41.299841] (-) TimerEvent: {}
+[41.400528] (-) TimerEvent: {}
+[41.501091] (-) TimerEvent: {}
+[41.601484] (-) TimerEvent: {}
+[41.701994] (-) TimerEvent: {}
+[41.802360] (-) TimerEvent: {}
+[41.902812] (-) TimerEvent: {}
+[42.003232] (-) TimerEvent: {}
+[42.103677] (-) TimerEvent: {}
+[42.204245] (-) TimerEvent: {}
+[42.304686] (-) TimerEvent: {}
+[42.405113] (-) TimerEvent: {}
+[42.505545] (-) TimerEvent: {}
+[42.606367] (-) TimerEvent: {}
+[42.706822] (-) TimerEvent: {}
+[42.807519] (-) TimerEvent: {}
+[42.908213] (-) TimerEvent: {}
+[43.008636] (-) TimerEvent: {}
+[43.109071] (-) TimerEvent: {}
+[43.209749] (-) TimerEvent: {}
+[43.310324] (-) TimerEvent: {}
+[43.411154] (-) TimerEvent: {}
+[43.511635] (-) TimerEvent: {}
+[43.612215] (-) TimerEvent: {}
+[43.712932] (-) TimerEvent: {}
+[43.813718] (-) TimerEvent: {}
+[43.914112] (-) TimerEvent: {}
+[44.014751] (-) TimerEvent: {}
+[44.115209] (-) TimerEvent: {}
+[44.215601] (-) TimerEvent: {}
+[44.316947] (-) TimerEvent: {}
+[44.417892] (-) TimerEvent: {}
+[44.518852] (-) TimerEvent: {}
+[44.619974] (-) TimerEvent: {}
+[44.720741] (-) TimerEvent: {}
+[44.821495] (-) TimerEvent: {}
+[44.922123] (-) TimerEvent: {}
+[45.022741] (-) TimerEvent: {}
+[45.123081] (-) TimerEvent: {}
+[45.223452] (-) TimerEvent: {}
+[45.323935] (-) TimerEvent: {}
+[45.424255] (-) TimerEvent: {}
+[45.524609] (-) TimerEvent: {}
+[45.625055] (-) TimerEvent: {}
+[45.725623] (-) TimerEvent: {}
+[45.826116] (-) TimerEvent: {}
+[45.926568] (-) TimerEvent: {}
+[46.027033] (-) TimerEvent: {}
+[46.127510] (-) TimerEvent: {}
+[46.227862] (-) TimerEvent: {}
+[46.328756] (-) TimerEvent: {}
+[46.429372] (-) TimerEvent: {}
+[46.529758] (-) TimerEvent: {}
+[46.630250] (-) TimerEvent: {}
+[46.730725] (-) TimerEvent: {}
+[46.831270] (-) TimerEvent: {}
+[46.931638] (-) TimerEvent: {}
+[47.032030] (-) TimerEvent: {}
+[47.132418] (-) TimerEvent: {}
+[47.232808] (-) TimerEvent: {}
+[47.637106] (-) TimerEvent: {}
+[47.737503] (-) TimerEvent: {}
+[47.838025] (-) TimerEvent: {}
+[47.938592] (-) TimerEvent: {}
+[48.038971] (-) TimerEvent: {}
+[48.139460] (-) TimerEvent: {}
+[48.239893] (-) TimerEvent: {}
+[48.340232] (-) TimerEvent: {}
+[48.440587] (-) TimerEvent: {}
+[48.540915] (-) TimerEvent: {}
+[48.641286] (-) TimerEvent: {}
+[48.745384] (-) TimerEvent: {}
+[48.845784] (-) TimerEvent: {}
+[48.946153] (-) TimerEvent: {}
+[49.047509] (-) TimerEvent: {}
+[49.147933] (-) TimerEvent: {}
+[49.248432] (-) TimerEvent: {}
+[49.348944] (-) TimerEvent: {}
+[49.449603] (-) TimerEvent: {}
+[49.550110] (-) TimerEvent: {}
+[49.651043] (-) TimerEvent: {}
+[49.751779] (-) TimerEvent: {}
+[49.852781] (-) TimerEvent: {}
+[49.953523] (-) TimerEvent: {}
+[50.054215] (-) TimerEvent: {}
+[50.154744] (-) TimerEvent: {}
+[50.255313] (-) TimerEvent: {}
+[50.355815] (-) TimerEvent: {}
+[50.456280] (-) TimerEvent: {}
+[50.556962] (-) TimerEvent: {}
+[50.657643] (-) TimerEvent: {}
+[50.758710] (-) TimerEvent: {}
+[50.859309] (-) TimerEvent: {}
+[50.960031] (-) TimerEvent: {}
+[51.061701] (-) TimerEvent: {}
+[51.162215] (-) TimerEvent: {}
+[51.262679] (-) TimerEvent: {}
+[51.363549] (-) TimerEvent: {}
+[51.464839] (-) TimerEvent: {}
+[51.565301] (-) TimerEvent: {}
+[51.665655] (-) TimerEvent: {}
+[51.766033] (-) TimerEvent: {}
+[51.866533] (-) TimerEvent: {}
+[51.967021] (-) TimerEvent: {}
+[52.067670] (-) TimerEvent: {}
+[52.168128] (-) TimerEvent: {}
+[52.268586] (-) TimerEvent: {}
+[52.368947] (-) TimerEvent: {}
+[52.469328] (-) TimerEvent: {}
+[52.570321] (-) TimerEvent: {}
+[52.670953] (-) TimerEvent: {}
+[52.771957] (-) TimerEvent: {}
+[52.872760] (-) TimerEvent: {}
+[52.973165] (-) TimerEvent: {}
+[53.073819] (-) TimerEvent: {}
+[53.174677] (-) TimerEvent: {}
+[53.276645] (-) TimerEvent: {}
+[53.377437] (-) TimerEvent: {}
+[53.478765] (-) TimerEvent: {}
+[53.579835] (-) TimerEvent: {}
+[53.680740] (-) TimerEvent: {}
+[53.782417] (-) TimerEvent: {}
+[53.883268] (-) TimerEvent: {}
+[53.983788] (-) TimerEvent: {}
+[54.084273] (-) TimerEvent: {}
+[54.184676] (-) TimerEvent: {}
+[54.285019] (-) TimerEvent: {}
+[54.385402] (-) TimerEvent: {}
+[54.485956] (-) TimerEvent: {}
+[54.586667] (-) TimerEvent: {}
+[54.687017] (-) TimerEvent: {}
+[54.787366] (-) TimerEvent: {}
+[54.887758] (-) TimerEvent: {}
+[54.988084] (-) TimerEvent: {}
+[55.088515] (-) TimerEvent: {}
+[55.189256] (-) TimerEvent: {}
+[55.289768] (-) TimerEvent: {}
+[55.390483] (-) TimerEvent: {}
+[55.490969] (-) TimerEvent: {}
+[55.591665] (-) TimerEvent: {}
+[55.692185] (-) TimerEvent: {}
+[55.792619] (-) TimerEvent: {}
+[55.892955] (-) TimerEvent: {}
+[55.993356] (-) TimerEvent: {}
+[56.093893] (-) TimerEvent: {}
+[56.194840] (-) TimerEvent: {}
+[56.295296] (-) TimerEvent: {}
+[56.395690] (-) TimerEvent: {}
+[56.496150] (-) TimerEvent: {}
+[56.596512] (-) TimerEvent: {}
+[56.696999] (-) TimerEvent: {}
+[56.797495] (-) TimerEvent: {}
+[56.898009] (-) TimerEvent: {}
+[56.998568] (-) TimerEvent: {}
+[57.098969] (-) TimerEvent: {}
+[57.199341] (-) TimerEvent: {}
+[57.299671] (-) TimerEvent: {}
+[57.400277] (-) TimerEvent: {}
+[57.500666] (-) TimerEvent: {}
+[57.601024] (-) TimerEvent: {}
+[57.701368] (-) TimerEvent: {}
+[57.801712] (-) TimerEvent: {}
+[57.902131] (-) TimerEvent: {}
+[58.002624] (-) TimerEvent: {}
+[58.102957] (-) TimerEvent: {}
+[58.203366] (-) TimerEvent: {}
+[58.303799] (-) TimerEvent: {}
+[58.404603] (-) TimerEvent: {}
+[58.505576] (-) TimerEvent: {}
+[58.606260] (-) TimerEvent: {}
+[58.706670] (-) TimerEvent: {}
+[58.807094] (-) TimerEvent: {}
+[58.907527] (-) TimerEvent: {}
+[59.008002] (-) TimerEvent: {}
+[59.108665] (-) TimerEvent: {}
+[59.210263] (-) TimerEvent: {}
+[59.310888] (-) TimerEvent: {}
+[59.411456] (-) TimerEvent: {}
+[59.511940] (-) TimerEvent: {}
+[59.612495] (-) TimerEvent: {}
+[59.713177] (-) TimerEvent: {}
+[59.813633] (-) TimerEvent: {}
+[59.914109] (-) TimerEvent: {}
+[60.014912] (-) TimerEvent: {}
+[60.115472] (-) TimerEvent: {}
+[60.216267] (-) TimerEvent: {}
+[60.316681] (-) TimerEvent: {}
+[60.417062] (-) TimerEvent: {}
+[60.517670] (-) TimerEvent: {}
+[60.617994] (-) TimerEvent: {}
+[60.718442] (-) TimerEvent: {}
+[60.818803] (-) TimerEvent: {}
+[60.919146] (-) TimerEvent: {}
+[61.020153] (-) TimerEvent: {}
+[61.120747] (-) TimerEvent: {}
+[61.221361] (-) TimerEvent: {}
+[61.321795] (-) TimerEvent: {}
+[61.422237] (-) TimerEvent: {}
+[61.522729] (-) TimerEvent: {}
+[61.623172] (-) TimerEvent: {}
+[61.723589] (-) TimerEvent: {}
+[61.824045] (-) TimerEvent: {}
+[61.924386] (-) TimerEvent: {}
+[62.024744] (-) TimerEvent: {}
+[62.125099] (-) TimerEvent: {}
+[62.225456] (-) TimerEvent: {}
+[62.325812] (-) TimerEvent: {}
+[62.426184] (-) TimerEvent: {}
+[62.526690] (-) TimerEvent: {}
+[62.627142] (-) TimerEvent: {}
+[62.727490] (-) TimerEvent: {}
+[62.828082] (-) TimerEvent: {}
+[62.928668] (-) TimerEvent: {}
+[63.029045] (-) TimerEvent: {}
+[63.129626] (-) TimerEvent: {}
+[63.230024] (-) TimerEvent: {}
+[63.330403] (-) TimerEvent: {}
+[63.430803] (-) TimerEvent: {}
+[63.531279] (-) TimerEvent: {}
+[63.631704] (-) TimerEvent: {}
+[63.732141] (-) TimerEvent: {}
+[63.832563] (-) TimerEvent: {}
+[63.932949] (-) TimerEvent: {}
+[64.033454] (-) TimerEvent: {}
+[64.133929] (-) TimerEvent: {}
+[64.234437] (-) TimerEvent: {}
+[64.334855] (-) TimerEvent: {}
+[64.435239] (-) TimerEvent: {}
+[64.535652] (-) TimerEvent: {}
+[64.636081] (-) TimerEvent: {}
+[64.736914] (-) TimerEvent: {}
+[64.837514] (-) TimerEvent: {}
+[64.938317] (-) TimerEvent: {}
+[65.038850] (-) TimerEvent: {}
+[65.139261] (-) TimerEvent: {}
+[65.239769] (-) TimerEvent: {}
+[65.340271] (-) TimerEvent: {}
+[65.440652] (-) TimerEvent: {}
+[65.540989] (-) TimerEvent: {}
+[65.641368] (-) TimerEvent: {}
+[65.741768] (-) TimerEvent: {}
+[65.842113] (-) TimerEvent: {}
+[65.942454] (-) TimerEvent: {}
+[66.042788] (-) TimerEvent: {}
+[66.143103] (-) TimerEvent: {}
+[66.243441] (-) TimerEvent: {}
+[66.343954] (-) TimerEvent: {}
+[66.444367] (-) TimerEvent: {}
+[66.544696] (-) TimerEvent: {}
+[66.645010] (-) TimerEvent: {}
+[66.745378] (-) TimerEvent: {}
+[66.845679] (-) TimerEvent: {}
+[66.945995] (-) TimerEvent: {}
+[67.046418] (-) TimerEvent: {}
+[67.147005] (-) TimerEvent: {}
+[67.247380] (-) TimerEvent: {}
+[67.347709] (-) TimerEvent: {}
+[67.448063] (-) TimerEvent: {}
+[67.548398] (-) TimerEvent: {}
+[67.648738] (-) TimerEvent: {}
+[67.749082] (-) TimerEvent: {}
+[67.849514] (-) TimerEvent: {}
+[67.949902] (-) TimerEvent: {}
+[68.050230] (-) TimerEvent: {}
+[68.150555] (-) TimerEvent: {}
+[68.250889] (-) TimerEvent: {}
+[68.351224] (-) TimerEvent: {}
+[68.451516] (-) TimerEvent: {}
+[68.551831] (-) TimerEvent: {}
+[68.652124] (-) TimerEvent: {}
+[68.752431] (-) TimerEvent: {}
+[68.852732] (-) TimerEvent: {}
+[68.953071] (-) TimerEvent: {}
+[69.053396] (-) TimerEvent: {}
+[69.153777] (-) TimerEvent: {}
+[69.254242] (-) TimerEvent: {}
+[69.354546] (-) TimerEvent: {}
+[69.454897] (-) TimerEvent: {}
+[69.555404] (-) TimerEvent: {}
+[69.655764] (-) TimerEvent: {}
+[69.756097] (-) TimerEvent: {}
+[69.856450] (-) TimerEvent: {}
+[69.956837] (-) TimerEvent: {}
+[70.057204] (-) TimerEvent: {}
+[70.157537] (-) TimerEvent: {}
+[70.257872] (-) TimerEvent: {}
+[70.358225] (-) TimerEvent: {}
+[70.458560] (-) TimerEvent: {}
+[70.558901] (-) TimerEvent: {}
+[70.659238] (-) TimerEvent: {}
+[70.759542] (-) TimerEvent: {}
+[70.859918] (-) TimerEvent: {}
+[70.960461] (-) TimerEvent: {}
+[71.061005] (-) TimerEvent: {}
+[71.161422] (-) TimerEvent: {}
+[71.261883] (-) TimerEvent: {}
+[71.362862] (-) TimerEvent: {}
+[71.463331] (-) TimerEvent: {}
+[71.563840] (-) TimerEvent: {}
+[71.664409] (-) TimerEvent: {}
+[71.764735] (-) TimerEvent: {}
+[71.865112] (-) TimerEvent: {}
+[71.965637] (-) TimerEvent: {}
+[72.066040] (-) TimerEvent: {}
+[72.166384] (-) TimerEvent: {}
+[72.266705] (-) TimerEvent: {}
+[72.367721] (-) TimerEvent: {}
+[72.468121] (-) TimerEvent: {}
+[72.568526] (-) TimerEvent: {}
+[72.669128] (-) TimerEvent: {}
+[72.769605] (-) TimerEvent: {}
+[72.870008] (-) TimerEvent: {}
+[72.970347] (-) TimerEvent: {}
+[73.070678] (-) TimerEvent: {}
+[73.171050] (-) TimerEvent: {}
+[73.271469] (-) TimerEvent: {}
+[73.372040] (-) TimerEvent: {}
+[73.472434] (-) TimerEvent: {}
+[73.572827] (-) TimerEvent: {}
+[73.673210] (-) TimerEvent: {}
+[73.773687] (-) TimerEvent: {}
+[73.874026] (-) TimerEvent: {}
+[73.974441] (-) TimerEvent: {}
+[74.074760] (-) TimerEvent: {}
+[74.175209] (-) TimerEvent: {}
+[74.275706] (-) TimerEvent: {}
+[74.376027] (-) TimerEvent: {}
+[74.476389] (-) TimerEvent: {}
+[74.576764] (-) TimerEvent: {}
+[74.677324] (-) TimerEvent: {}
+[74.778102] (-) TimerEvent: {}
+[74.878429] (-) TimerEvent: {}
+[74.978836] (-) TimerEvent: {}
+[75.079192] (-) TimerEvent: {}
+[75.179551] (-) TimerEvent: {}
+[75.279931] (-) TimerEvent: {}
+[75.380312] (-) TimerEvent: {}
+[75.480648] (-) TimerEvent: {}
+[75.581044] (-) TimerEvent: {}
+[75.681453] (-) TimerEvent: {}
+[75.782162] (-) TimerEvent: {}
+[75.882670] (-) TimerEvent: {}
+[75.983234] (-) TimerEvent: {}
+[76.083615] (-) TimerEvent: {}
+[76.184026] (-) TimerEvent: {}
+[76.284468] (-) TimerEvent: {}
+[76.384852] (-) TimerEvent: {}
+[76.485166] (-) TimerEvent: {}
+[76.585513] (-) TimerEvent: {}
+[76.685903] (-) TimerEvent: {}
+[76.786444] (-) TimerEvent: {}
+[76.886981] (-) TimerEvent: {}
+[76.987365] (-) TimerEvent: {}
+[77.087803] (-) TimerEvent: {}
+[77.188219] (-) TimerEvent: {}
+[77.288580] (-) TimerEvent: {}
+[77.388963] (-) TimerEvent: {}
+[77.489736] (-) TimerEvent: {}
+[77.590064] (-) TimerEvent: {}
+[77.690532] (-) TimerEvent: {}
+[77.791011] (-) TimerEvent: {}
+[77.891331] (-) TimerEvent: {}
+[77.991888] (-) TimerEvent: {}
+[78.092221] (-) TimerEvent: {}
+[78.192591] (-) TimerEvent: {}
+[78.292907] (-) TimerEvent: {}
+[78.393267] (-) TimerEvent: {}
+[78.493599] (-) TimerEvent: {}
+[78.593922] (-) TimerEvent: {}
+[78.694284] (-) TimerEvent: {}
+[78.794687] (-) TimerEvent: {}
+[78.895155] (-) TimerEvent: {}
+[78.995505] (-) TimerEvent: {}
+[79.095897] (-) TimerEvent: {}
+[79.196254] (-) TimerEvent: {}
+[79.296592] (-) TimerEvent: {}
+[79.396918] (-) TimerEvent: {}
+[79.497325] (-) TimerEvent: {}
+[79.597753] (-) TimerEvent: {}
+[79.698149] (-) TimerEvent: {}
+[79.798480] (-) TimerEvent: {}
+[79.898812] (-) TimerEvent: {}
+[79.999140] (-) TimerEvent: {}
+[80.099487] (-) TimerEvent: {}
+[80.199838] (-) TimerEvent: {}
+[80.300219] (-) TimerEvent: {}
+[80.400744] (-) TimerEvent: {}
+[80.501475] (-) TimerEvent: {}
+[80.601964] (-) TimerEvent: {}
+[80.702342] (-) TimerEvent: {}
+[80.802667] (-) TimerEvent: {}
+[80.903040] (-) TimerEvent: {}
+[81.003507] (-) TimerEvent: {}
+[81.103941] (-) TimerEvent: {}
+[81.204293] (-) TimerEvent: {}
+[81.304680] (-) TimerEvent: {}
+[81.405118] (-) TimerEvent: {}
+[81.505573] (-) TimerEvent: {}
+[81.606037] (-) TimerEvent: {}
+[81.706550] (-) TimerEvent: {}
+[81.807051] (-) TimerEvent: {}
+[81.907618] (-) TimerEvent: {}
+[82.008056] (-) TimerEvent: {}
+[82.108549] (-) TimerEvent: {}
+[82.209042] (-) TimerEvent: {}
+[82.311559] (-) TimerEvent: {}
+[82.413099] (-) TimerEvent: {}
+[82.513597] (-) TimerEvent: {}
+[82.613969] (-) TimerEvent: {}
+[82.714372] (-) TimerEvent: {}
+[82.814789] (-) TimerEvent: {}
+[82.915230] (-) TimerEvent: {}
+[83.015604] (-) TimerEvent: {}
+[83.116012] (-) TimerEvent: {}
+[83.216442] (-) TimerEvent: {}
+[83.316829] (-) TimerEvent: {}
+[83.417271] (-) TimerEvent: {}
+[83.517736] (-) TimerEvent: {}
+[83.618176] (-) TimerEvent: {}
+[83.719290] (-) TimerEvent: {}
+[83.819760] (-) TimerEvent: {}
+[83.920123] (-) TimerEvent: {}
+[84.020631] (-) TimerEvent: {}
+[84.055893] (robot_localization) StdoutLine: {'line': b'[ 76%] \x1b[32m\x1b[1mLinking CXX shared library librl_lib.so\x1b[0m\n'}
+[84.120797] (-) TimerEvent: {}
+[84.221231] (-) TimerEvent: {}
+[84.321618] (-) TimerEvent: {}
+[84.422112] (-) TimerEvent: {}
+[84.522600] (-) TimerEvent: {}
+[84.623050] (-) TimerEvent: {}
+[84.723502] (-) TimerEvent: {}
+[84.824404] (-) TimerEvent: {}
+[84.924771] (-) TimerEvent: {}
+[85.025296] (-) TimerEvent: {}
+[85.125814] (-) TimerEvent: {}
+[85.226261] (-) TimerEvent: {}
+[85.305378] (robot_localization) StderrLine: {'line': b"/usr/bin/ld: /home/starry1n/.local/geographiclib/usr/lib/x86_64-linux-gnu/libGeographic.a(Math.o): warning: relocation against `_ZGVZN13GeographicLib4Math4tandIeEET_S2_E8overflow' in read-only section `.text._ZN13GeographicLib4Math4tandIeEET_S2_[_ZN13GeographicLib4Math4tandIeEET_S2_]'\n"}
+[85.326503] (-) TimerEvent: {}
+[85.426974] (-) TimerEvent: {}
+[85.528034] (-) TimerEvent: {}
+[85.629112] (-) TimerEvent: {}
+[85.729602] (-) TimerEvent: {}
+[85.830028] (-) TimerEvent: {}
+[85.931508] (-) TimerEvent: {}
+[86.031979] (-) TimerEvent: {}
+[86.092093] (robot_localization) StderrLine: {'line': b"/usr/bin/ld: /home/starry1n/.local/geographiclib/usr/lib/x86_64-linux-gnu/libGeographic.a(Geocentric.o): relocation R_X86_64_PC32 against symbol `_ZTVN13GeographicLib13GeographicErrE' can not be used when making a shared object; recompile with -fPIC\n"}
+[86.095509] (robot_localization) StderrLine: {'line': b'/usr/bin/ld: final link failed: bad value\n'}
+[86.132159] (-) TimerEvent: {}
+[86.137008] (robot_localization) StderrLine: {'line': b'collect2: error: ld returned 1 exit status\n'}
+[86.138483] (robot_localization) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/rl_lib.dir/build.make:370\xef\xbc\x9alibrl_lib.so] \xe9\x94\x99\xe8\xaf\xaf 1\n'}
+[86.138954] (robot_localization) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:659\xef\xbc\x9aCMakeFiles/rl_lib.dir/all] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[86.139154] (robot_localization) StderrLine: {'line': b'gmake: *** [Makefile:146\xef\xbc\x9aall] \xe9\x94\x99\xe8\xaf\xaf 2\n'}
+[86.141382] (robot_localization) CommandEnded: {'returncode': 2}
+[86.150622] (robot_localization) JobEnded: {'identifier': 'robot_localization', 'rc': 2}
+[86.161656] (-) EventReactorShutdown: {}

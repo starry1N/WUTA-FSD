@@ -1,0 +1,1 @@
+/home/starry1n/WUTA-FSD/build/wuta_msgs/rosidl_generator_rs/wuta_msgs/rust/src/lib.rs

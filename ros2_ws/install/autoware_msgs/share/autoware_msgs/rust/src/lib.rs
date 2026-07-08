@@ -1,1 +1,0 @@
-/home/wuta/WUTA/WUTA-FSD/ros2_ws/build/autoware_msgs/rosidl_generator_rs/autoware_msgs/rust/src/lib.rs

@@ -1,0 +1,144 @@
+[0.047s] Invoking command in '/home/starry1n/WUTA-FSD/build/lidar_detection': AMENT_PREFIX_PATH=/home/starry1n/WUTA-FSD/install/wuta_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/starry1n/WUTA-FSD/install/wuta_msgs:/home/starry1n/.local/ros-overlay/opt/ros/humble:/home/starry1n/.local/geographiclib/usr:/opt/ros/humble LD_LIBRARY_PATH=/home/starry1n/WUTA-FSD/install/wuta_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /home/starry1n/.local/cmake-3.30.5/bin/cmake /home/starry1n/WUTA-FSD/ros2_ws/src/perception/lidar_detection -DCMAKE_MODULE_PATH=/home/starry1n/.local/cmake-modules -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/starry1n/WUTA-FSD/install/lidar_detection
+[0.882s] -- The C compiler identification is GNU 11.4.0
+[0.882s] -- The CXX compiler identification is GNU 11.4.0
+[0.882s] -- Detecting C compiler ABI info
+[0.883s] -- Detecting C compiler ABI info - done
+[0.883s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.883s] -- Detecting C compile features
+[0.883s] -- Detecting C compile features - done
+[0.883s] -- Detecting CXX compiler ABI info
+[0.883s] -- Detecting CXX compiler ABI info - done
+[0.883s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.883s] -- Detecting CXX compile features
+[0.883s] -- Detecting CXX compile features - done
+[0.883s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.949s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[1.019s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.059s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[1.115s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.121s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.132s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.148s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.169s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.227s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.229s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.367s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")
+[1.402s] -- Found FastRTPS: /opt/ros/humble/include
+[1.450s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.462s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.550s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.552s] -- Found Threads: TRUE
+[1.636s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[1.683s] -- Found visualization_msgs: 4.9.1 (/opt/ros/humble/share/visualization_msgs/cmake)
+[1.718s] -- Found wuta_msgs: 1.0.0 (/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake)
+[1.755s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:146 (find_package):
+[1.755s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[1.755s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[1.755s]   cmake_policy command to set the policy and suppress this warning.
+[1.755s] 
+[1.755s]   CMake variable EIGEN_ROOT is set to:
+[1.755s] 
+[1.755s]     /usr/include/eigen3
+[1.755s] 
+[1.755s]   For compatibility, find_package is ignoring the variable, but code in a
+[1.755s]   .cmake module might still use it.
+[1.756s] Call Stack (most recent call first):
+[1.756s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:299 (find_eigen)
+[1.756s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[1.756s]   CMakeLists.txt:11 (find_package)
+[1.756s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.756s] [0m
+[1.762s] -- Checking for module 'eigen3'
+[1.785s] --   Found eigen3, version 3.4.0
+[1.841s] -- Found Eigen: /usr/include/eigen3 (Required is at least version "3.1")
+[1.841s] -- Eigen found (include: /usr/include/eigen3, version: 3.4.0)
+[1.842s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:128 (find_package):
+[1.842s]   Policy CMP0167 is not set: The FindBoost module is removed.  Run "cmake
+[1.842s]   --help-policy CMP0167" for policy details.  Use the cmake_policy command to
+[1.842s]   set the policy and suppress this warning.
+[1.842s] 
+[1.842s] Call Stack (most recent call first):
+[1.842s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:297 (find_boost)
+[1.842s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[1.842s]   CMakeLists.txt:11 (find_package)
+[1.842s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.842s] [0m
+[1.885s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.74.0/BoostConfig.cmake (found suitable version "1.74.0", minimum required is "1.65.0") found components: system filesystem date_time iostreams serialization
+[1.929s] -- Found GLEW: /usr/lib/x86_64-linux-gnu/libGLEW.so
+[1.935s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL GLX
+[2.117s] -- Found MPI_C: /usr/lib/x86_64-linux-gnu/libmpi.so (found version "3.1")
+[2.117s] -- Found MPI: TRUE (found version "3.1") found components: C
+[2.119s] -- Found JsonCpp: /usr/lib/x86_64-linux-gnu/libjsoncpp.so (found suitable version "1.9.5", minimum required is "0.7.0")
+[2.137s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.2.11")
+[2.164s] -- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.37")
+[2.192s] -- Found Eigen3: /usr/include/eigen3 (found version "3.4.0")
+[2.354s] -- Found X11: /usr/include
+[2.354s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[2.431s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[2.432s] -- Looking for gethostbyname
+[2.501s] -- Looking for gethostbyname - found
+[2.501s] -- Looking for connect
+[2.571s] -- Looking for connect - found
+[2.571s] -- Looking for remove
+[2.646s] -- Looking for remove - found
+[2.646s] -- Looking for shmat
+[2.717s] -- Looking for shmat - found
+[2.717s] -- Looking for IceConnectionNumber in ICE
+[2.788s] -- Looking for IceConnectionNumber in ICE - found
+[2.940s] -- Found EXPAT: /usr/lib/x86_64-linux-gnu/libexpat.so (found version "2.4.7")
+[2.942s] -- Found double-conversion: /usr/lib/x86_64-linux-gnu/libdouble-conversion.so
+[2.946s] -- Found LZ4: /usr/lib/x86_64-linux-gnu/liblz4.so (found version "1.9.3")
+[2.947s] -- Found LZMA: /usr/lib/x86_64-linux-gnu/liblzma.so (found version "5.2.5")
+[2.964s] -- Found JPEG: /usr/lib/x86_64-linux-gnu/libjpeg.so (found version "80")
+[2.978s] -- Found TIFF: /usr/lib/x86_64-linux-gnu/libtiff.so (found version "4.3.0")
+[2.983s] -- Found Freetype: /usr/lib/x86_64-linux-gnu/libfreetype.so (found version "2.11.1")
+[2.988s] -- Found utf8cpp: /usr/include/utf8cpp
+[3.273s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:44 (find_package):
+[3.273s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[3.273s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[3.273s]   cmake_policy command to set the policy and suppress this warning.
+[3.273s] 
+[3.273s]   CMake variable FLANN_ROOT is set to:
+[3.273s] 
+[3.273s]     /usr
+[3.273s] 
+[3.273s]   For compatibility, find_package is ignoring the variable, but code in a
+[3.273s]   .cmake module might still use it.
+[3.273s] Call Stack (most recent call first):
+[3.274s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:256 (find_package)
+[3.274s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:301 (find_flann)
+[3.274s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:543 (find_external_library)
+[3.274s]   CMakeLists.txt:11 (find_package)
+[3.274s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[3.274s] [0m
+[3.287s] -- Checking for module 'flann'
+[3.307s] --   Found flann, version 1.9.1
+[3.363s] -- Found FLANN: /usr/lib/x86_64-linux-gnu/libflann_cpp.so
+[3.363s] -- FLANN found (include: /usr/include, lib: /usr/lib/x86_64-linux-gnu/libflann_cpp.so)
+[3.364s] -- looking for PCL_COMMON
+[3.365s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so
+[3.366s] -- looking for PCL_SAMPLE_CONSENSUS
+[3.367s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so
+[3.367s] -- looking for PCL_OCTREE
+[3.367s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so
+[3.368s] -- looking for PCL_FILTERS
+[3.369s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so
+[3.369s] -- looking for PCL_GEOMETRY
+[3.369s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.12
+[3.369s] -- looking for PCL_2D
+[3.369s] -- Found PCL_2D: /usr/include/pcl-1.12
+[3.369s] -- looking for PCL_FEATURES
+[3.371s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so
+[3.372s] -- looking for PCL_ML
+[3.372s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so
+[3.372s] -- looking for PCL_SEGMENTATION
+[3.373s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so
+[3.373s] -- looking for PCL_SEARCH
+[3.373s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so
+[3.374s] -- looking for PCL_KDTREE
+[3.374s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so
+[3.375s] -- Found PCL: pcl_common;pcl_sample_consensus;pcl_octree;pcl_filters;pcl_features;pcl_ml;pcl_segmentation;pcl_search;pcl_kdtree;Boost::system;Boost::filesystem;Boost::date_time;Boost::iostreams;Boost::serialization;VTK::ChartsCore;VTK::CommonColor;VTK::CommonComputationalGeometry;VTK::CommonCore;VTK::CommonDataModel;VTK::CommonExecutionModel;VTK::CommonMath;VTK::CommonMisc;VTK::CommonTransforms;VTK::FiltersCore;VTK::FiltersExtraction;VTK::FiltersGeneral;VTK::FiltersGeometry;VTK::FiltersModeling;VTK::FiltersSources;VTK::ImagingCore;VTK::ImagingSources;VTK::InteractionImage;VTK::InteractionStyle;VTK::InteractionWidgets;VTK::IOCore;VTK::IOGeometry;VTK::IOImage;VTK::IOLegacy;VTK::IOPLY;VTK::RenderingAnnotation;VTK::RenderingCore;VTK::RenderingContext2D;VTK::RenderingLOD;VTK::RenderingFreeType;VTK::ViewsCore;VTK::ViewsContext2D;VTK::RenderingOpenGL2;VTK::GUISupportQt;FLANN::FLANN
+[3.376s] -- Found pcl_conversions: 2.4.5 (/opt/ros/humble/share/pcl_conversions/cmake)
+[3.487s] -- Configuring done (3.4s)
+[3.533s] -- Generating done (0.0s)
+[3.537s] -- Build files have been written to: /home/starry1n/WUTA-FSD/build/lidar_detection

@@ -1,1 +1,0 @@
-/home/wuta/WUTA/WUTA-FSD/ros2_ws/build/wuta_msgs/ament_cmake_core/wuta_msgsConfig-version.cmake

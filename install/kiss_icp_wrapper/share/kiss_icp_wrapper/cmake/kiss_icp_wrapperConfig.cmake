@@ -1,0 +1,1 @@
+/home/starry1n/WUTA-FSD/build/kiss_icp_wrapper/ament_cmake_core/kiss_icp_wrapperConfig.cmake

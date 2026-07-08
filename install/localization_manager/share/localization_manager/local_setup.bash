@@ -1,0 +1,1 @@
+/home/starry1n/WUTA-FSD/build/localization_manager/ament_cmake_environment_hooks/local_setup.bash

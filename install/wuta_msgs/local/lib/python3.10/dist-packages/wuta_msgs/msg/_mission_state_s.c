@@ -1,0 +1,1 @@
+/home/starry1n/WUTA-FSD/build/wuta_msgs/rosidl_generator_py/wuta_msgs/msg/_mission_state_s.c

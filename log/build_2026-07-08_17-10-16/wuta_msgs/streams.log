@@ -1,0 +1,309 @@
+[0.020s] Invoking command in '/home/starry1n/WUTA-FSD/build/wuta_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/starry1n/.local/cmake-3.30.5/bin/cmake /home/starry1n/WUTA-FSD/ros2_ws/src/common/wuta_msgs -DCMAKE_MODULE_PATH=/home/starry1n/.local/cmake-modules -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/starry1n/WUTA-FSD/install/wuta_msgs
+[0.081s] -- The C compiler identification is GNU 11.4.0
+[0.143s] -- The CXX compiler identification is GNU 11.4.0
+[0.157s] -- Detecting C compiler ABI info
+[0.231s] -- Detecting C compiler ABI info - done
+[0.249s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.249s] -- Detecting C compile features
+[0.249s] -- Detecting C compile features - done
+[0.255s] -- Detecting CXX compiler ABI info
+[0.351s] -- Detecting CXX compiler ABI info - done
+[0.371s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.371s] -- Detecting CXX compile features
+[0.371s] -- Detecting CXX compile features - done
+[0.373s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.599s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.610s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.611s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.615s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.651s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.690s] -- Found std_msgs: 4.9.1 (/opt/ros/humble/share/std_msgs/cmake)
+[0.725s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[1.259s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.847s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.620s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.623s] [33mCMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):
+[2.624s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[2.624s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[2.624s]   the cmake_policy command to set the policy and suppress this warning.
+[2.624s] 
+[2.624s] Call Stack (most recent call first):
+[2.624s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[2.624s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[2.624s]   CMakeLists.txt:9 (rosidl_generate_interfaces)
+[2.624s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.624s] [0m
+[2.651s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[2.652s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):
+[2.652s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[2.652s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[2.652s]   the cmake_policy command to set the policy and suppress this warning.
+[2.652s] 
+[2.652s] Call Stack (most recent call first):
+[2.652s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[2.652s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[2.652s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[2.652s]   CMakeLists.txt:9 (rosidl_generate_interfaces)
+[2.652s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.652s] [0m
+[2.675s] [33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):
+[2.675s]   Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+[2.676s]   are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+[2.676s]   the cmake_policy command to set the policy and suppress this warning.
+[2.676s] 
+[2.676s] Call Stack (most recent call first):
+[2.676s]   /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)
+[2.676s]   /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)
+[2.676s]   /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)
+[2.676s]   CMakeLists.txt:9 (rosidl_generate_interfaces)
+[2.676s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[2.676s] [0m
+[2.677s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.679s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[2.679s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[2.946s] -- Configuring done (2.9s)
+[3.031s] -- Generating done (0.1s)
+[3.044s] -- Build files have been written to: /home/starry1n/WUTA-FSD/build/wuta_msgs
+[3.058s] Invoked command in '/home/starry1n/WUTA-FSD/build/wuta_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/starry1n/.local/cmake-3.30.5/bin/cmake /home/starry1n/WUTA-FSD/ros2_ws/src/common/wuta_msgs -DCMAKE_MODULE_PATH=/home/starry1n/.local/cmake-modules -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/starry1n/WUTA-FSD/install/wuta_msgs
+[3.060s] Invoking command in '/home/starry1n/WUTA-FSD/build/wuta_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/starry1n/.local/cmake-3.30.5/bin/cmake --build /home/starry1n/WUTA-FSD/build/wuta_msgs -- -j8 -l8
+[3.106s] [  1%] [32mBuilding C object CMakeFiles/wuta_msgs__rosidl_generator_c.dir/rosidl_generator_c/wuta_msgs/msg/detail/cone__functions.c.o[0m
+[3.107s] [  3%] [32mBuilding C object CMakeFiles/wuta_msgs__rosidl_generator_c.dir/rosidl_generator_c/wuta_msgs/msg/detail/cone_array__functions.c.o[0m
+[3.112s] [  5%] Built target wuta_msgs__rs
+[3.116s] [  7%] [32mBuilding C object CMakeFiles/wuta_msgs__rosidl_generator_c.dir/rosidl_generator_c/wuta_msgs/msg/detail/cone_map__functions.c.o[0m
+[3.123s] [  8%] Built target wuta_msgs__cpp
+[3.123s] [ 10%] [32mBuilding C object CMakeFiles/wuta_msgs__rosidl_generator_c.dir/rosidl_generator_c/wuta_msgs/msg/detail/mission_state__functions.c.o[0m
+[3.124s] [ 10%] Built target ament_cmake_python_symlink_wuta_msgs
+[3.177s] [ 12%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/wuta_msgs/msg/detail/cone__type_support.cpp.o[0m
+[3.187s] [ 14%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/wuta_msgs/msg/cone__type_support.cpp.o[0m
+[3.199s] [ 16%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/wuta_msgs/msg/detail/dds_fastrtps/cone__type_support.cpp.o[0m
+[3.201s] [ 17%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/wuta_msgs/msg/cone_array__type_support.cpp.o[0m
+[3.218s] [ 19%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/wuta_msgs/msg/detail/cone_array__type_support.cpp.o[0m
+[3.235s] [ 21%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/wuta_msgs/msg/cone_map__type_support.cpp.o[0m
+[3.274s] [ 23%] [32m[1mLinking C shared library libwuta_msgs__rosidl_generator_c.so[0m
+[3.410s] [ 25%] Built target wuta_msgs__rosidl_generator_c
+[3.425s] [ 26%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/wuta_msgs/msg/detail/dds_fastrtps/cone_array__type_support.cpp.o[0m
+[3.775s] running egg_info
+[3.776s] writing wuta_msgs.egg-info/PKG-INFO
+[3.778s] writing dependency_links to wuta_msgs.egg-info/dependency_links.txt
+[3.778s] writing top-level names to wuta_msgs.egg-info/top_level.txt
+[3.785s] reading manifest file 'wuta_msgs.egg-info/SOURCES.txt'
+[3.786s] writing manifest file 'wuta_msgs.egg-info/SOURCES.txt'
+[3.836s] [ 26%] Built target ament_cmake_python_build_wuta_msgs_egg
+[3.841s] [ 28%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/wuta_msgs/msg/detail/cone_map__type_support.cpp.o[0m
+[3.841s] [ 30%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/wuta_msgs/msg/mission_state__type_support.cpp.o[0m
+[3.873s] [ 32%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/wuta_msgs/msg/detail/dds_fastrtps/cone_map__type_support.cpp.o[0m
+[3.946s] [ 33%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/wuta_msgs/msg/detail/mission_state__type_support.cpp.o[0m
+[4.073s] [ 35%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/wuta_msgs/msg/detail/cone__type_support_c.cpp.o[0m
+[4.272s] [ 37%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/wuta_msgs/msg/detail/dds_fastrtps/mission_state__type_support.cpp.o[0m
+[4.398s] [ 39%] [32m[1mLinking CXX shared library libwuta_msgs__rosidl_typesupport_cpp.so[0m
+[4.503s] [ 41%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/wuta_msgs/msg/detail/cone_array__type_support_c.cpp.o[0m
+[4.528s] [ 42%] Built target wuta_msgs__rosidl_typesupport_cpp
+[4.528s] [ 44%] [32mBuilding C object CMakeFiles/wuta_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/wuta_msgs/msg/detail/cone__type_support.c.o[0m
+[4.597s] [ 46%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/wuta_msgs/msg/cone__type_support.cpp.o[0m
+[4.619s] [ 48%] [32mBuilding C object CMakeFiles/wuta_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/wuta_msgs/msg/detail/cone_array__type_support.c.o[0m
+[4.739s] [ 50%] [32mBuilding C object CMakeFiles/wuta_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/wuta_msgs/msg/detail/cone_map__type_support.c.o[0m
+[4.756s] [ 51%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/wuta_msgs/msg/cone_array__type_support.cpp.o[0m
+[4.862s] [ 53%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/wuta_msgs/msg/cone_map__type_support.cpp.o[0m
+[4.898s] [ 55%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/wuta_msgs/msg/detail/cone_map__type_support_c.cpp.o[0m
+[4.907s] [ 57%] [32mBuilding C object CMakeFiles/wuta_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/wuta_msgs/msg/detail/mission_state__type_support.c.o[0m
+[4.947s] [ 58%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/wuta_msgs/msg/mission_state__type_support.cpp.o[0m
+[4.989s] [ 60%] [32m[1mLinking C shared library libwuta_msgs__rosidl_typesupport_introspection_c.so[0m
+[4.999s] [ 62%] [32mBuilding CXX object CMakeFiles/wuta_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/wuta_msgs/msg/detail/mission_state__type_support_c.cpp.o[0m
+[5.056s] [ 64%] [32m[1mLinking CXX shared library libwuta_msgs__rosidl_typesupport_c.so[0m
+[5.092s] [ 66%] Built target wuta_msgs__rosidl_typesupport_introspection_c
+[5.113s] [ 67%] [32m[1mLinking CXX shared library libwuta_msgs__rosidl_typesupport_introspection_cpp.so[0m
+[5.171s] [ 69%] Built target wuta_msgs__rosidl_typesupport_c
+[5.296s] [ 71%] Built target wuta_msgs__rosidl_typesupport_introspection_cpp
+[5.383s] [ 73%] [32m[1mLinking CXX shared library libwuta_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+[5.483s] [ 75%] Built target wuta_msgs__rosidl_typesupport_fastrtps_cpp
+[5.588s] [ 76%] [32m[1mLinking CXX shared library libwuta_msgs__rosidl_typesupport_fastrtps_c.so[0m
+[5.692s] [ 78%] Built target wuta_msgs__rosidl_typesupport_fastrtps_c
+[5.710s] [ 78%] Built target wuta_msgs
+[5.732s] [ 80%] Built target wuta_msgs__py
+[5.752s] [ 82%] [32mBuilding C object CMakeFiles/wuta_msgs__rosidl_generator_py.dir/rosidl_generator_py/wuta_msgs/msg/_cone_s.c.o[0m
+[5.752s] [ 83%] [32mBuilding C object CMakeFiles/wuta_msgs__rosidl_generator_py.dir/rosidl_generator_py/wuta_msgs/msg/_cone_array_s.c.o[0m
+[5.757s] [ 85%] [32mBuilding C object CMakeFiles/wuta_msgs__rosidl_generator_py.dir/rosidl_generator_py/wuta_msgs/msg/_cone_map_s.c.o[0m
+[5.757s] [ 87%] [32mBuilding C object CMakeFiles/wuta_msgs__rosidl_generator_py.dir/rosidl_generator_py/wuta_msgs/msg/_mission_state_s.c.o[0m
+[5.919s] [ 89%] [32m[1mLinking C shared library rosidl_generator_py/wuta_msgs/libwuta_msgs__rosidl_generator_py.so[0m
+[5.966s] [ 89%] Built target wuta_msgs__rosidl_generator_py
+[5.985s] [ 91%] [32mBuilding C object CMakeFiles/wuta_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/wuta_msgs/_wuta_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[5.988s] [ 92%] [32mBuilding C object CMakeFiles/wuta_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/wuta_msgs/_wuta_msgs_s.ep.rosidl_typesupport_c.c.o[0m
+[5.989s] [ 94%] [32mBuilding C object CMakeFiles/wuta_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/wuta_msgs/_wuta_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[6.105s] [ 96%] [32m[1mLinking C shared library rosidl_generator_py/wuta_msgs/wuta_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.108s] [ 98%] [32m[1mLinking C shared library rosidl_generator_py/wuta_msgs/wuta_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.117s] [100%] [32m[1mLinking C shared library rosidl_generator_py/wuta_msgs/wuta_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[6.149s] [100%] Built target wuta_msgs__rosidl_typesupport_c__pyext
+[6.152s] [100%] Built target wuta_msgs__rosidl_typesupport_fastrtps_c__pyext
+[6.162s] [100%] Built target wuta_msgs__rosidl_typesupport_introspection_c__pyext
+[6.171s] Invoked command in '/home/starry1n/WUTA-FSD/build/wuta_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/starry1n/.local/cmake-3.30.5/bin/cmake --build /home/starry1n/WUTA-FSD/build/wuta_msgs -- -j8 -l8
+[6.173s] Invoking command in '/home/starry1n/WUTA-FSD/build/wuta_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/starry1n/.local/cmake-3.30.5/bin/cmake --install /home/starry1n/WUTA-FSD/build/wuta_msgs
+[6.177s] -- Install configuration: ""
+[6.178s] -- Execute custom install script
+[6.178s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/ament_index/resource_index/rosidl_interfaces/wuta_msgs
+[6.179s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/cone.h
+[6.179s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/cone_array.h
+[6.179s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/cone_map.h
+[6.179s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__functions.h
+[6.179s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__struct.h
+[6.179s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__type_support.h
+[6.179s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__functions.h
+[6.179s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__struct.h
+[6.179s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__type_support.h
+[6.180s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__functions.h
+[6.180s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__struct.h
+[6.180s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__type_support.h
+[6.180s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__functions.h
+[6.180s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__struct.h
+[6.180s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__type_support.h
+[6.180s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/mission_state.h
+[6.181s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/rosidl_generator_c__visibility_control.h
+[6.181s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/environment/library_path.sh
+[6.181s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/environment/library_path.dsv
+[6.181s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__rosidl_typesupport_fastrtps_c.h
+[6.181s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__rosidl_typesupport_fastrtps_c.h
+[6.181s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__rosidl_typesupport_fastrtps_c.h
+[6.182s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__rosidl_typesupport_fastrtps_c.h
+[6.182s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[6.182s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__rosidl_typesupport_introspection_c.h
+[6.182s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__rosidl_typesupport_introspection_c.h
+[6.182s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__rosidl_typesupport_introspection_c.h
+[6.182s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__rosidl_typesupport_introspection_c.h
+[6.182s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[6.182s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/cone.hpp
+[6.183s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/cone_array.hpp
+[6.184s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/cone_map.hpp
+[6.184s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__builder.hpp
+[6.184s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__struct.hpp
+[6.184s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__traits.hpp
+[6.184s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__type_support.hpp
+[6.184s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__builder.hpp
+[6.184s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__struct.hpp
+[6.185s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__traits.hpp
+[6.185s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__type_support.hpp
+[6.185s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__builder.hpp
+[6.185s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__struct.hpp
+[6.185s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__traits.hpp
+[6.185s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__type_support.hpp
+[6.186s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__builder.hpp
+[6.186s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__struct.hpp
+[6.186s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__traits.hpp
+[6.186s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__type_support.hpp
+[6.186s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/mission_state.hpp
+[6.187s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[6.187s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__rosidl_typesupport_fastrtps_cpp.hpp
+[6.187s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__rosidl_typesupport_fastrtps_cpp.hpp
+[6.187s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__rosidl_typesupport_fastrtps_cpp.hpp
+[6.187s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__rosidl_typesupport_fastrtps_cpp.hpp
+[6.187s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[6.187s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone__rosidl_typesupport_introspection_cpp.hpp
+[6.187s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_array__rosidl_typesupport_introspection_cpp.hpp
+[6.188s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/cone_map__rosidl_typesupport_introspection_cpp.hpp
+[6.188s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/include/wuta_msgs/wuta_msgs/msg/detail/mission_state__rosidl_typesupport_introspection_cpp.hpp
+[6.189s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/environment/pythonpath.sh
+[6.189s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/environment/pythonpath.dsv
+[6.189s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs-1.0.0-py3.10.egg-info/PKG-INFO
+[6.189s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs-1.0.0-py3.10.egg-info/SOURCES.txt
+[6.190s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs-1.0.0-py3.10.egg-info/dependency_links.txt
+[6.190s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs-1.0.0-py3.10.egg-info/top_level.txt
+[6.191s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/__init__.py
+[6.191s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/_wuta_msgs_s.ep.rosidl_typesupport_c.c
+[6.191s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/_wuta_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[6.191s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/_wuta_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[6.191s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/libwuta_msgs__rosidl_generator_py.so
+[6.192s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/__init__.py
+[6.192s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_cone.py
+[6.192s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_cone_array.py
+[6.192s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_cone_array_s.c
+[6.192s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_cone_map.py
+[6.192s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_cone_map_s.c
+[6.192s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_cone_s.c
+[6.192s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_mission_state.py
+[6.192s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg/_mission_state_s.c
+[6.192s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/wuta_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.192s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/wuta_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.193s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/wuta_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.193s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/wuta_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[6.193s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/wuta_msgs_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[6.193s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/wuta_msgs_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[6.193s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/ament_index/resource_index/rust_packages/wuta_msgs
+[6.194s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/rust/Cargo.toml
+[6.194s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/rust/build.rs
+[6.194s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/rust/src/lib.rs
+[6.194s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/rust/src/msg.rs
+[6.194s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/rust/src/msg/rmw.rs
+[6.194s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/msg/Cone.idl
+[6.195s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/msg/ConeArray.idl
+[6.195s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/msg/ConeMap.idl
+[6.195s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/msg/MissionState.idl
+[6.195s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/msg/Cone.msg
+[6.196s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/msg/ConeArray.msg
+[6.196s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/msg/ConeMap.msg
+[6.196s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/msg/MissionState.msg
+[6.196s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/ament_index/resource_index/package_run_dependencies/wuta_msgs
+[6.196s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/ament_index/resource_index/parent_prefix_path/wuta_msgs
+[6.196s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/environment/ament_prefix_path.sh
+[6.197s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/environment/ament_prefix_path.dsv
+[6.197s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/environment/path.sh
+[6.197s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/environment/path.dsv
+[6.198s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/local_setup.bash
+[6.198s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/local_setup.sh
+[6.198s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/local_setup.zsh
+[6.198s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/local_setup.dsv
+[6.198s] -- Symlinking: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/package.dsv
+[6.203s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/ament_index/resource_index/packages/wuta_msgs
+[6.203s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/rosidl_cmake-extras.cmake
+[6.204s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[6.204s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[6.204s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[6.204s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[6.205s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[6.205s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[6.205s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[6.205s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgsConfig.cmake
+[6.205s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgsConfig-version.cmake
+[6.206s] -- Up-to-date symlink: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/package.xml
+[6.206s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_generator_c.so
+[6.206s] -- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_generator_c.so" to ""
+[6.207s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_fastrtps_c.so
+[6.207s] -- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_fastrtps_c.so" to ""
+[6.207s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_introspection_c.so
+[6.208s] -- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_introspection_c.so" to ""
+[6.208s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_c.so
+[6.208s] -- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_c.so" to ""
+[6.209s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_fastrtps_cpp.so
+[6.209s] -- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""
+[6.209s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_introspection_cpp.so
+[6.209s] -- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_introspection_cpp.so" to ""
+[6.210s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_cpp.so
+[6.210s] -- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_typesupport_cpp.so" to ""
+[6.243s] Listing '/home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs'...
+[6.243s] Compiling '/home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/__init__.py'...
+[6.243s] Listing '/home/starry1n/WUTA-FSD/install/wuta_msgs/local/lib/python3.10/dist-packages/wuta_msgs/msg'...
+[6.248s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_generator_py.so
+[6.248s] -- Set non-toolchain portion of runtime path of "/home/starry1n/WUTA-FSD/install/wuta_msgs/lib/libwuta_msgs__rosidl_generator_py.so" to ""
+[6.248s] -- Old export file "/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_generator_cExport.cmake" will be replaced.  Removing files [/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_generator_cExport-noconfig.cmake].
+[6.249s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_generator_cExport.cmake
+[6.249s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_generator_cExport-noconfig.cmake
+[6.249s] -- Old export file "/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_typesupport_fastrtps_cExport.cmake" will be replaced.  Removing files [/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake].
+[6.249s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[6.250s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[6.250s] -- Old export file "/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_introspection_cExport.cmake" will be replaced.  Removing files [/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake].
+[6.251s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_introspection_cExport.cmake
+[6.251s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[6.251s] -- Old export file "/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_cExport.cmake" will be replaced.  Removing files [/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_cExport-noconfig.cmake].
+[6.251s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_cExport.cmake
+[6.251s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[6.251s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_generator_cppExport.cmake
+[6.252s] -- Old export file "/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_typesupport_fastrtps_cppExport.cmake" will be replaced.  Removing files [/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake].
+[6.252s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[6.252s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[6.252s] -- Old export file "/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_introspection_cppExport.cmake" will be replaced.  Removing files [/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake].
+[6.252s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[6.252s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[6.252s] -- Old export file "/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_cppExport.cmake" will be replaced.  Removing files [/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_cppExport-noconfig.cmake].
+[6.252s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_cppExport.cmake
+[6.252s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/wuta_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[6.252s] -- Old export file "/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_generator_pyExport.cmake" will be replaced.  Removing files [/home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_generator_pyExport-noconfig.cmake].
+[6.253s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_generator_pyExport.cmake
+[6.253s] -- Installing: /home/starry1n/WUTA-FSD/install/wuta_msgs/share/wuta_msgs/cmake/export_wuta_msgs__rosidl_generator_pyExport-noconfig.cmake
+[6.256s] Invoked command in '/home/starry1n/WUTA-FSD/build/wuta_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/starry1n/.local/cmake-3.30.5/bin/cmake --install /home/starry1n/WUTA-FSD/build/wuta_msgs

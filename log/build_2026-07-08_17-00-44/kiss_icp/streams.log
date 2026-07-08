@@ -1,0 +1,20 @@
+[0.024s] Invoking command in '/home/starry1n/WUTA-FSD/build/kiss_icp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /home/starry1n/.local/cmake-3.30.5/bin/cmake --build /home/starry1n/WUTA-FSD/build/kiss_icp -- -j8 -l8
+[0.066s] [  7%] [32mBuilding CXX object kiss_icp/core/CMakeFiles/kiss_icp_core.dir/Registration.cpp.o[0m
+[0.067s] [ 14%] [32mBuilding CXX object kiss_icp/metrics/CMakeFiles/kiss_icp_metrics.dir/Metrics.cpp.o[0m
+[0.068s] [ 21%] [32mBuilding CXX object kiss_icp/core/CMakeFiles/kiss_icp_core.dir/VoxelUtils.cpp.o[0m
+[0.071s] [ 28%] [32mBuilding CXX object kiss_icp/core/CMakeFiles/kiss_icp_core.dir/Preprocessing.cpp.o[0m
+[0.071s] [ 35%] [32mBuilding CXX object kiss_icp/core/CMakeFiles/kiss_icp_core.dir/VoxelHashMap.cpp.o[0m
+[0.079s] [ 42%] [32mBuilding CXX object kiss_icp/core/CMakeFiles/kiss_icp_core.dir/Threshold.cpp.o[0m
+[0.079s] [ 50%] [32mBuilding CXX object CMakeFiles/kiss_icp_node.dir/rclcpp_components/node_main_kiss_icp_node.cpp.o[0m
+[7.273s] [ 57%] [32m[1mLinking CXX executable kiss_icp_node[0m
+[7.385s] [ 57%] Built target kiss_icp_node
+[9.357s] [ 64%] [32m[1mLinking CXX static library libkiss_icp_core.a[0m
+[9.388s] [ 64%] Built target kiss_icp_core
+[9.401s] [ 71%] [32mBuilding CXX object kiss_icp/pipeline/CMakeFiles/kiss_icp_pipeline.dir/KissICP.cpp.o[0m
+[10.815s] [ 78%] [32m[1mLinking CXX static library libkiss_icp_pipeline.a[0m
+[10.838s] [ 78%] Built target kiss_icp_pipeline
+[10.851s] [ 85%] [32mBuilding CXX object CMakeFiles/odometry_component.dir/src/OdometryServer.cpp.o[0m
+[14.821s] [ 92%] [32m[1mLinking CXX static library libkiss_icp_metrics.a[0m
+[14.842s] [ 92%] Built target kiss_icp_metrics
+[26.599s] [100%] [32m[1mLinking CXX shared library libodometry_component.so[0m
+[26.769s] [100%] Built target odometry_component
