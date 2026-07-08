@@ -13,6 +13,19 @@ def generate_launch_description():
         description='Raw point cloud topic from Hesai 128-line LiDAR'
     )
 
+    lidar_frame_arg = DeclareLaunchArgument(
+        'lidar_frame',
+        default_value='lidar',
+        description='LiDAR frame ID used by KISS-ICP and TF tree'
+    )
+
+    lidar_x_arg = DeclareLaunchArgument('lidar_x', default_value='0.0')
+    lidar_y_arg = DeclareLaunchArgument('lidar_y', default_value='0.0')
+    lidar_z_arg = DeclareLaunchArgument('lidar_z', default_value='0.0')
+    lidar_roll_arg = DeclareLaunchArgument('lidar_roll', default_value='0.0')
+    lidar_pitch_arg = DeclareLaunchArgument('lidar_pitch', default_value='0.0')
+    lidar_yaw_arg = DeclareLaunchArgument('lidar_yaw', default_value='0.0')
+
     kiss_icp_config = PathJoinSubstitution([
         FindPackageShare('kiss_icp_wrapper'), 'config', 'kiss_icp_hesai128.yaml'
     ])
@@ -50,8 +63,33 @@ def generate_launch_description():
         output='screen',
     )
 
+    static_lidar_tf = Node(
+        package='tf2_ros',
+        executable='static_transform_publisher',
+        name='base_link_to_lidar_tf',
+        arguments=[
+            LaunchConfiguration('lidar_x'),
+            LaunchConfiguration('lidar_y'),
+            LaunchConfiguration('lidar_z'),
+            LaunchConfiguration('lidar_roll'),
+            LaunchConfiguration('lidar_pitch'),
+            LaunchConfiguration('lidar_yaw'),
+            'base_link',
+            LaunchConfiguration('lidar_frame'),
+        ],
+        output='screen',
+    )
+
     return LaunchDescription([
         pointcloud_topic_arg,
+        lidar_frame_arg,
+        lidar_x_arg,
+        lidar_y_arg,
+        lidar_z_arg,
+        lidar_roll_arg,
+        lidar_pitch_arg,
+        lidar_yaw_arg,
+        static_lidar_tf,
         kiss_icp_node,
         ekf_node,
         localization_manager_node,

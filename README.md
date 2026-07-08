@@ -148,3 +148,5 @@ ros2 topic pub /system/mission_mode_cmd std_msgs/msg/String "data: 'trackdrive'"
 | 相机感知 + 融合 | ⏳ 待相机型号确认 |
 
 详细进度和待确认事项见 [REFACTOR.md](REFACTOR.md)。
+
+编译修复过程与实车调试所需数据见 [编译修复与实车调试数据清单.md](编译修复与实车调试数据清单.md)。

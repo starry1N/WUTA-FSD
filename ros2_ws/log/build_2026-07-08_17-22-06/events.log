@@ -1,0 +1,20 @@
+[0.000000] (-) TimerEvent: {}
+[0.000511] (-) JobUnselected: {'identifier': 'autoware_msgs'}
+[0.000555] (-) JobUnselected: {'identifier': 'boundary_detector'}
+[0.000574] (-) JobUnselected: {'identifier': 'camera_detection'}
+[0.000586] (-) JobUnselected: {'identifier': 'cone_map_builder'}
+[0.000597] (-) JobUnselected: {'identifier': 'controller'}
+[0.000701] (-) JobUnselected: {'identifier': 'detection_fusion'}
+[0.000749] (-) JobUnselected: {'identifier': 'kiss_icp'}
+[0.000792] (-) JobUnselected: {'identifier': 'kiss_icp_wrapper'}
+[0.000808] (-) JobUnselected: {'identifier': 'lidar_detection'}
+[0.000821] (-) JobUnselected: {'identifier': 'mission_manager'}
+[0.000830] (-) JobUnselected: {'identifier': 'ndt_localization'}
+[0.000842] (-) JobUnselected: {'identifier': 'path_generator'}
+[0.000850] (-) JobUnselected: {'identifier': 'robot_localization'}
+[0.000859] (-) JobUnselected: {'identifier': 'wuta_msgs'}
+[0.000890] (-) JobUnselected: {'identifier': 'wuta_tools'}
+[0.000930] (localization_manager) JobQueued: {'identifier': 'localization_manager', 'dependencies': OrderedDict([('kiss_icp', '/home/starry1n/WUTA-FSD/ros2_ws/install/kiss_icp'), ('robot_localization', '/home/starry1n/WUTA-FSD/ros2_ws/install/robot_localization'), ('wuta_msgs', '/home/starry1n/WUTA-FSD/ros2_ws/install/wuta_msgs')])}
+[0.000958] (localization_manager) JobStarted: {'identifier': 'localization_manager'}
+[0.010772] (localization_manager) JobEnded: {'identifier': 'localization_manager', 'rc': 1}
+[0.011450] (-) EventReactorShutdown: {}
